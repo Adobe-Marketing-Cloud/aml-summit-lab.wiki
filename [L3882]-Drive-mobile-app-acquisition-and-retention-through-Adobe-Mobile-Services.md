@@ -1,9 +1,9 @@
 ## Lab Activities
 ###Beginner
 * Task 1
-** Objective of Task 1
+* * Objective of Task 1
 * Task 2
-** Objective of Task 2
+* * Objective of Task 2
 * Task 3
 
 ###Intermediate

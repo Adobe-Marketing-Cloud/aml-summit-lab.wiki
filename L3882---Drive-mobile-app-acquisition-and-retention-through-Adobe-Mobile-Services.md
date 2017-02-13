@@ -1,17 +1,20 @@
 ## Lab Objectives
-#Beginner
+###Beginner
 * Task 1
 * Task 2
 * Task 3
-#Intermediate
+
+###Intermediate
 * Task 4
 * Task 5
 * Task 6
-#Advanced
+
+###Advanced
 * Task 7
 * Task 8
 * Task 9
-#Expert
+
+###Expert
 * Task 10
 * Task 11
 * Task 12

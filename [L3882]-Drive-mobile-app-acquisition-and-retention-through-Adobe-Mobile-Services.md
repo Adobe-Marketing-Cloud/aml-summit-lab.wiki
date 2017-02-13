@@ -1,4 +1,4 @@
-## Lab Activities
+## Lab Exercises
 ###Beginner
 * [Task 1 - Something Easy](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-1)
   * Objective of Task 1

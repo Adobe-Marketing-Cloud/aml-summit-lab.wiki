@@ -1,4 +1,4 @@
-Welcome to the aml-summit-lab wiki!
+## Welcome to Adobe Marketing Summit 2017
 
 Go to lab: L3881 - Increase mobile app engagement with messaging and location data
 

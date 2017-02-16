@@ -2,6 +2,7 @@
 
 Throughout the lab, you can navigate back to your lab's home page by using the sidebar on the right of the page.
 
+<hr>
 Go to lab: [L3881 - Increase mobile app engagement with messaging and location data](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Increase-mobile-app-engagement-with-messaging-and-location-data)
 
 The average user has 33 apps on his or her device. Learn how to keep users engaged with your app and stand out above the rest. Get hands-on experience with a strategy that focuses on using both push notifications and in-app messages while leveraging a user's location data when relevant.

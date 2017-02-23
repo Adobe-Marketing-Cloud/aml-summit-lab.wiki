@@ -7,7 +7,7 @@
   * [Add custom tracking of States, Actions, and Locations.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)
   * [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)
   * [Configure Points of Interest for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Points-of-Interest-for-your-app.)
-  * Configure an In-app messages to target poor tippers.
+  * [Configure an In-app messages to target poor tippers.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-app-messages-to-target-poor-tippers.)
   * Configure an In-App Message to target users who travel to the bar.
   * See our new messages in action.
 

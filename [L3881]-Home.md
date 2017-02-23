@@ -1,22 +1,22 @@
 ## Lab Exercises
-###Beginner
-* [Task 1 - Something Easy](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-1)
-  * Objective of Task 1
-* Task 2
-  * Objective of Task 2
-* Task 3
+###Basic Lessons
+* [Targeting users in real-time with in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-1)
+  * Enable the collection of Lifecycle data in the Application Delegate.
+  * Add custom tracking of States, Actions, and Locations.
+  * Log in to the Mobile Services UI.
+  * Configure Points of Interest for your app.
+  * Configure an In-app messages to target poor tippers.
+  * Configure an In-App Message to target users who travel to the bar.
+  * See our new messages in action.
 
-###Intermediate
-* Task 4
-* Task 5
-* Task 6
+* [Re-engaging your users with push messages]()
+  * Configure Push Services for your app.
+  * Update the app to enable push messaging.
+  * Creating a push message
+  * Push Creation – Audience, Experience and Schedule
+  * Push Reporting
+  * Messaging Reporting
 
-###Advanced
-* Task 7
-* Task 8
-* Task 9
-
-###Expert
-* Task 10
-* Task 11
-* Task 12
+###Advanced Lessons
+* Using postbacks
+* Using custom payload 

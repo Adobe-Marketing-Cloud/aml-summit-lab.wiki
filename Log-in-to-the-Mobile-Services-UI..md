@@ -10,3 +10,7 @@
 * -- Insert screenshot --
 * Once you have logged in, select your assigned app from the app dropdown.
 * -- Insert screenshot --
+
+
+## Next Steps
+On To [Configure Points of Interest for your app.] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Points-of-Interest-for-your-app.)

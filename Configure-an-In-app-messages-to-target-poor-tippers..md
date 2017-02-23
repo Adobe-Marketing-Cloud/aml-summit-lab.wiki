@@ -1,0 +1,13 @@
+* Navigate to the Manage Messages page under the Messaging menu
+* Click on the Create Message button
+* Click on the Create In-App button
+* Configure the Audience Trigger for “Action equals SetTipAmount” and “tipAmount equals ”
+* Configure the Experience
+ * Name – y u no tip?
+ * Message Type – Fullscreen
+ * Title – Y U NO TIP?
+ * Click-Through Button - Not tipping, proud of it!
+ * Click-Through URL - http://bfy.tw/4Y83
+ * Cancel Button - Sorry, let me try again...
+ * Image URL - http://www.cfgfactory.com/images/i/52c00fe6b35d0_Y-U-NO-GUY.png
+* Click the Save & Activate button

@@ -11,7 +11,7 @@
   * [Configure an In-App Message to target users who travel to the bar.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.)
   * [See our new messages in action.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/See-our-new-messages-in-action.)
 
-* [Re-engaging your users with push messages]()
+* [Re-engaging your users with push messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Re-engaging-your-users-with-push-messages)
   * [Configure Push Services for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Push-Services-for-your-app.)
   * Update the app to enable push messaging.
   * Creating a push message

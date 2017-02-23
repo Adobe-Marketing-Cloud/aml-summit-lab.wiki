@@ -6,3 +6,6 @@
 * -- Insert screenshot --
 * Add tracking to collect when the user selects a tip amount (~line 51)
 * -- Insert screenshot --
+
+## Next Steps
+On to [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)

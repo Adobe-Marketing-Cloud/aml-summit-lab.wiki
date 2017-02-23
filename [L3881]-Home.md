@@ -17,7 +17,7 @@
   * [Creating a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)
   * [Push Creation – Audience, Experience and Schedule](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93-Audience,-Experience-and-Schedule)
   * [Push Reporting](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting)
-  * Messaging Reporting
+  * [Messaging Reporting](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Messaging-Reporting)
 
 ###Advanced Lessons
 * Using postbacks

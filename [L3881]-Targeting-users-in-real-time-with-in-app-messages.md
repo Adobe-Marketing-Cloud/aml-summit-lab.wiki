@@ -1,16 +1,12 @@
 # Task Title
 
 ## Overview/Objective
-What is the main goal for this exercise?  What will they learn, what features will they implement?
-
-## Setup/Pre-requisites
-If another exercise is required, or something specific in the setup is required, make sure you outline that.  Also good to link to documentation we have around topics covered in this exercise.
-
-## Implementation steps
-Including screenshots wherever they may be helpful.
-
-## Run It
-Let them see their work in action.  This may include running something in the simulator, clicking on a deeplink to see the redirect work properly, or verifying a change in AMS.
+In this exercise, you will:
+* Get acquainted with the lab application
+* Implement some basic tracking using the Adobe Marketing Cloud SDK
+* Log in to the Mobile Services UI in order to:
+ * Engage with your users who aren’t tipping
+ * Configure Points of Interest and engage users that travel to specific locations
 
 ## Next steps
 On to [Task 2]()

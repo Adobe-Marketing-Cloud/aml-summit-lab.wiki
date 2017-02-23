@@ -14,7 +14,7 @@
 * [Re-engaging your users with push messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Re-engaging-your-users-with-push-messages)
   * [Configure Push Services for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Push-Services-for-your-app.)
   * [Update the app to enable push messaging.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Update-the-app-to-enable-push-messaging.)
-  * Creating a push message
+  * [Creating a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)
   * Push Creation – Audience, Experience and Schedule
   * Push Reporting
   * Messaging Reporting

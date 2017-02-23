@@ -1,6 +1,6 @@
 ## Lab Exercises
 ###Basic Lessons
-* [Targeting users in real-time with in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-1)
+* [Targeting users in real-time with in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Targeting-users-in-real-time-with-in-app-messages)
   * Enable the collection of Lifecycle data in the Application Delegate.
   * Add custom tracking of States, Actions, and Locations.
   * Log in to the Mobile Services UI.

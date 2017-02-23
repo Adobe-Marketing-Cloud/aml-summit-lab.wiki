@@ -1,5 +1,3 @@
-# In app messages
-
 ## Overview/Objective
 In this exercise, you will:
 * Get acquainted with the lab application

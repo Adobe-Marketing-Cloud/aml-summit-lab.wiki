@@ -1,4 +1,4 @@
-# Targeting users in real time with in app messages
+# In app messages
 
 ## Overview/Objective
 In this exercise, you will:

@@ -9,3 +9,6 @@
  * Content – Don’t you have a lab or session you should be attending?
  * Cancel Button – Maybe…
  * Click the Save & Activate button
+
+## Next Steps
+On to [See our new messages in action.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/See-our-new-messages-in-action.)

@@ -7,4 +7,4 @@ In this exercise, you will:
  * Configure Points of Interest and engage users that travel to specific locations
 
 ## Next steps
-On to [Task 2]()
+On to [Enable the collection of Lifecycle data in the Application Delegate]()

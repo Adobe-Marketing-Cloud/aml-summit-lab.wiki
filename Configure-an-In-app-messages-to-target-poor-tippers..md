@@ -11,3 +11,6 @@
  * Cancel Button - Sorry, let me try again...
  * Image URL - http://www.cfgfactory.com/images/i/52c00fe6b35d0_Y-U-NO-GUY.png
 * Click the Save & Activate button
+
+## Next Steps
+On to [Configure an In-App Message to target users who travel to the bar](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.)

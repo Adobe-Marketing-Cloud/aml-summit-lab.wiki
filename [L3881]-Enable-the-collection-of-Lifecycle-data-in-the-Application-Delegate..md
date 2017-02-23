@@ -8,4 +8,4 @@
 Let them see their work in action.  This may include running something in the simulator, clicking on a deeplink to see the redirect work properly, or verifying a change in AMS.
 
 ## Next steps
-On to [Task 2]()
+On to [Add custom tracking of States, Actions, and Locations.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)

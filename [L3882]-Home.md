@@ -1,5 +1,8 @@
 # Drive mobile app acquisition and retention through Adobe Mobile Services
 
+## Getting Started
+Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Getting-Started) page for instructions on setting up your environment to complete the lab exercises.
+
 ## Lab Exercises
 
 ###Beginner

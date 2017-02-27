@@ -4,3 +4,5 @@ Download and run the app
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/git_project_page.jpg)
 
+2) Double click the downloaded zipped file and you will see an xcode project file named "SummitMobileLab.xcodeproj".]()
+---- insert proj-folder image on this link ----

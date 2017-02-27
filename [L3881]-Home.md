@@ -2,7 +2,7 @@
 
 ## Lab Exercises
 ### Sample App
-[Download the sample demo app for this lab.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Download-the-sample-app)
+[Download and setup the sample demo app for this lab.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Download-the-sample-app)
 
 ###Basic Lessons
 * [Targeting users in real-time with in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Targeting-users-in-real-time-with-in-app-messages)

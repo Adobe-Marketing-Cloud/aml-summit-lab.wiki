@@ -1,15 +1,14 @@
 * Open your browser to mobilemarketing.adobe.com
-* -- Insert screenshot --
+* -- Insert mobile-ui-link jpeg --
 * Click on the “Sign in with Analytics account” link.
-* -- Insert screenshot --
 * Enter "Adobe Summit Mobile" into the Company field.
 * -- Insert screenshot --
-* Enter "lab" into the Username field.
-* -- Insert screenshot --
-* Enter "summit2016" into the Password field.
-* -- Insert screenshot --
+* Enter <USER_NAME> into the Username field.
+* Enter <PASSWORD> into the Password field.
+---- insert ams login image ----
+Note: Most people sign in with their Analytics account, but you can sign in with your AdobeID once your company is provisioned for Marketing Cloud.
 * Once you have logged in, select your assigned app from the app dropdown.
-* -- Insert screenshot --
+* -- Insert screenshot of selected app here --
 
 
 ## Next Steps

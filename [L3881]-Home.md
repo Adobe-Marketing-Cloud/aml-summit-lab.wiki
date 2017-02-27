@@ -4,6 +4,10 @@
 ### Sample App
 [Download the sample demo app for this lab.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Download-the-sample-app)
 
+### [Double click the downloaded zipped file and you will see an xcode project file named "SummitMobileLab.xcodeproj".]()
+< insert proj-folder image on this link >
+
+
 ###Basic Lessons
 * [Targeting users in real-time with in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Targeting-users-in-real-time-with-in-app-messages)
   * [Enable the collection of Lifecycle data in the Application Delegate.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.)

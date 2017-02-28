@@ -5,7 +5,7 @@
 3. Change the Simulator type to iPhone 7
 4. Hit the Run button
 
-The simulator should automatically start and launch the sample app.  If the size of the simulator is too large or too small, you can change the size by pressing _⌘ + 1_ (largest) to _⌘ + 5_ (smallest).
+The simulator should automatically start and launch the sample app.  If the size of the simulator is too large or too small, you can change the size by pressing **_⌘1_** (largest) to **_⌘5_** (smallest).
 
 The login screen does not do any actual authentication, and you can simply press the "Begin Trip" button to get started.  Click around through the app to get familiar with what it does.
 

@@ -17,7 +17,7 @@ In this session:
 
 <hr>
 **L3882 - Drive mobile app acquisition and retention through Adobe Mobile Services**  
-_Thursday, Mar 23, 10:00 AM - 11:30 AM_  
+_Thursday, Mar 23, 10:00 AM - 11:30 AM (Murano 3306)_  
 [Go to L3882 Home Page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Home)
 
 Practice using the Adobe Mobile SDK to create acquisition campaigns. Learn to target and acquire users who will install and find meaningful engagement in your mobile apps. Use a sample app to configure the SDK to run and track acquisition and engagement campaigns using Adobe acquisition links and deep links. 

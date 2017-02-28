@@ -6,5 +6,8 @@
 ![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/import-app-delegate.jpg)
 * Snippet #2 – Enable lifecycle metrics and enable debug logging (~line 34)
 ![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/track-trip.jpg)
+
+
+
 ## Next Steps
 On to [Add custom tracking of States, Actions, and Locations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)

@@ -12,7 +12,23 @@
 
 * Snippet #2 – Enable lifecycle metrics and enable debug logging (~line 34)
 
-![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/track-trip.jpg)
+```Objective-C
+- (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+	/* Adobe Analytics
+	 *
+	 * 1. turn debug logging on so we can see activity in the Xcode console
+	 * 2. collect lifecycle data with additional data reporting the year
+	 */
+	[ADBMobile setDebugLogging:YES];
+	[ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2016"}];
+	
+	// initialize our fake data for the app
+    [self loadDestinations];
+    [self loadTransportationModes];
+    
+    return YES;
+}
+```
 
 
 

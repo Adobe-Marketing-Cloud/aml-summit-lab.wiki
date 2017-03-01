@@ -4,4 +4,4 @@
 * Reporting options for messaging
 
 ## Next steps
-On to [Configure-Push-Services-for-your-app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Push-Services-for-your-app)
+On to [Configure-Push-Services-for-your-app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Push-Services-for-your-app.)

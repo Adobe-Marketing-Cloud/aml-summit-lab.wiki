@@ -7,8 +7,12 @@
 ![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/app-delegate.jpg)
 
 * Snippet #1 – Import the ADBMobile.h header file (~line 17)
-
-![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/import-app-delegate.jpg)
+```Objective-C
+#import "AppDelegate.h"
+#import "TransportationMode.h"
+#import "Destination.h"
+#import "ADBMobile.h"
+```
 
 * Snippet #2 – Enable lifecycle metrics and enable debug logging (~line 34)
 

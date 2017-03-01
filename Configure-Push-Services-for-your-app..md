@@ -12,3 +12,6 @@ Based on which App Store your app is in, you need to upload the certificates or 
  * Click Save and after it is done saving, you should see this confirmation:
 
 Note: Another pre-requisite of Push Messaging is to enable the Visitor ID Service for your app. This is done simply by logging in with your Adobe ID to Mobile Services and selecting your Marketing Cloud Organization.  For the lab walkthrough, we have already done this for you on the app
+
+## Next steps
+On to [Update-the-app-to-enable-push-messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Update-the-app-to-enable-push-messaging.)

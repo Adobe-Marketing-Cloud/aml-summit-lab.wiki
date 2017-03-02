@@ -9,41 +9,19 @@ We will be using the Sample app for this lab exercise.  If you need help, please
 For this exercise, it is helpful to have a good understanding of how Marketing Links work. To learn more about Marketing Links, complete the [lab exercise on creating an acquisition link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services).
 
 ## Implementation steps
-### Enable Acquisition Tracking in the SDK
-1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/navigation.png" width="400" />
+1. Register for the AdobeDataCallback in the SDK
 
-2. Copy the following lines of code into your config file:
+        [ADBMobile registerAdobeDataCallback:^(ADBMobileDataEvent event, NSDictionary * _Nullable adobeData) {
+		
+	}];
 
-        "acquisition": {
-            "server": "c00.adobe.com",
-            "appid": "799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e"
-        },
+2. Check the ADBMobileDataEvent to make sure it is an ADBMobileDataEventAcquisitionLaunch.  If it is, set our acquisitionData variable for use later.
 
-  <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/acquisitionConfig.png" width="600" />
+        if (event == ADBMobileDataEventAcquisitionLaunch) {
+		_acquisitionData = adobeData;	
+        }
 
-3. In your config file, change the value of `referrerTimeout` from 0 to 5.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png" width="400" />
-
-### Simulate an install based on an Acquisition click-through
-1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/deleteApp.png" width="300" />
-
-2. Launch Safari in your iOS Simulator.
-
-3. Copy and paste the following Acquisition URL into Safari and hit enter:
-
-        https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?a_dl=58b85f818c07717805f435cf
-
-  * Clicking an acquisition link will first take you to an Adobe server.  You will then be auto-redirected to the destination we set up in Adobe Mobile Services.  
-  * **Note** - This acquisition link is configured to take the user to the Bea[rd]cons app in the Apple App Store.   On an iOS Simulator, there is no "App Store", so Safari will give you a message saying the address is invalid.  You can ignore this message.
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/safariError.png" width="300" />
-
-4. In Xcode, Run the app.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/runButton.png" width="400" />
-
-5. Verify that your lifecycle hit contains acquisition data in the console log.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/lifecycleWithAcquisitionData.png" width="800" />
+3. 
 
 ## Related documentation
 Read more about Mobile App Acquisition [in the iOS SDK documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/acquisition.html).

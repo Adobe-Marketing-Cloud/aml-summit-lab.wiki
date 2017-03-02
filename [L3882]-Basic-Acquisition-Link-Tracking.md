@@ -9,6 +9,7 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 ## Implementation steps
 ### Enable Acquisition Tracking in the SDK
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
+![Navigation](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/navigation.png)
 
 2. Copy the following lines of code into your config file:
 
@@ -17,7 +18,10 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
             "appid": "799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e"
         },
 
+![Acquisition Config](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/acquisitionConfig.png)
+
 3. In your config file, change the value of `referrerTimeout` from 0 to 5.
+![Referrer Config](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png)
 
 ### Simulate an install based on an Acquisition click-through
 1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.

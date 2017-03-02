@@ -9,3 +9,6 @@ The audience is to whom the message will be sent to.  You define the audience by
  * Analytics Segments: A list of all available Analytics segments for your company.
  * Custom Segments: A custom segment builder that uses metrics and variables from your current report suite to build out a custom segment for this push message.
 * Click Next to move onto the next section
+
+## Next steps
+On to [Push Reporting.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting)

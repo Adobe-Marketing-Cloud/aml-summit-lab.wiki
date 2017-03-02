@@ -50,3 +50,7 @@
 	[ADBMobile setPushIdentifier:nil];
 }
 ```
+
+
+## Next steps
+On to [Create a push message.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)

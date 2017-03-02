@@ -24,7 +24,8 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png" width="400" />
 
 ### Simulate an install based on an Acquisition click-through
-1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.
+1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/deleteApp.png" width="400" />
 
 2. Launch Safari in your iOS Simulator.
 

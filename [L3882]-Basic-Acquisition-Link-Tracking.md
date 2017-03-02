@@ -30,13 +30,13 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 
   * Clicking an acquisition link will first take you to an Adobe server.  You will then be auto-redirected to the destination we set up in Adobe Mobile Services.  
   * **Note** - This acquisition link is configured to take the user to the Bea[rd]cons app in the Apple App Store.   On an iOS Simulator, there is no "App Store", so Safari will give you a message saying the address is invalid.  You can ignore this message.
-![Safari Alert](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/safariError.png)
+![Safari alert](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/safariError.png)
 
 4. In Xcode, Run the app. 
-(https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/runButton.png)
+![Run button](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/runButton.png)
 
 5. Verify that your lifecycle hit contains acquisition data in the console log.
-(https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/lifecycleWithAcquisitionData.png)
+![Lifecycle hit in console log](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/lifecycleWithAcquisitionData.png)
 
 ## Related documentation
 Read more about Mobile App Acquisition [in our documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/acquisition.html).

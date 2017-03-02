@@ -25,6 +25,8 @@ While not required, a basic understanding of [Apple Search Ads](http://searchads
 
 8. Verify in the console log in Xcode that your app has received Apple Search Ad attribution data.
 
+**Note** - Apple Search Ad data is available to you programmatically via `ADBMobileDataEventAcquisitionLaunch` and `ADBMobileDataEventAcquisitionInstall` events.  For more information about getting access to your acquisition data at runtime, see the lab exercise on [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App).
+
 ## Reporting on Apple Search Ad data
 On an app install, the SDK will check for the value `"iad-attribution" = true;` in the API response from iOS.  If this line exists, all of the `iad-*` properties and values will be automatically included on the lifecycle install hit.
 

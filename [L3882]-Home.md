@@ -8,8 +8,8 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 ###Beginner
 1. [Creating a Marketing Link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services) - adam
   * Learn how to use Adobe Mobile Services to create a Marketing Link for your app
-2. [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) - steve
-  * Show how a marketer can build a link that can go to either app store and they can attach custom meta data
+2. [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking)
+  * Learn the minimum required steps in the SDK to report installs from an acquisition link, and simulate an install using the sample app.
 3. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) - steve
 4. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK) - steve
 

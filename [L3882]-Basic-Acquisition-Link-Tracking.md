@@ -9,6 +9,8 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 ## Implementation steps
 ### Enable Acquisition Tracking in the SDK
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/navigation.png" width="200" />
+
 ![Navigation](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/navigation.png)
 
 2. Copy the following lines of code into your config file:

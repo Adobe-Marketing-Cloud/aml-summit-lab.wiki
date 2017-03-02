@@ -12,13 +12,13 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 ### Save the data to a variable in your app
 1. Navigate to _AppDelegate.m_  
 
-2. In the _application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions_ method, add code to register for the AdobeDataCallback in the SDK.
+2. In the `application:didFinishLaunchingWithOptions:` method, add code to register for the AdobeDataCallback in the SDK.
 
         [ADBMobile registerAdobeDataCallback:^(ADBMobileDataEvent event, NSDictionary * _Nullable adobeData) {
 
         }];
 
-3. Inside of the callback, check the ADBMobileDataEvent to make sure it is an ADBMobileDataEventAcquisitionLaunch. If it is, set our acquisitionData variable for use later.
+3. Inside of the callback, check the `ADBMobileDataEvent` to make sure it is an `ADBMobileDataEventAcquisitionLaunch`. If it is, set our `acquisitionData` variable for use later.
 
         if (event == ADBMobileDataEventAcquisitionLaunch) {
             _acquisitionData = adobeData;   
@@ -27,7 +27,7 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 ### Use acquisition data to target a specific audience
 1. Navigate to _TipDriverViewController.m_  
 
-2. Let's show a coupon for a free drink to users acquired from our acquisition campaign.  In the _viewWillAppear:(BOOL)animated_ method, modify the _trackState_ call to include the destination and acquisition source in contextData.
+2. Let's show a coupon for a free drink to users acquired from our acquisition campaign.  In the `viewWillAppear:` method, modify the `trackState:data:` call to include the destination and acquisition source in contextData.
 
         NSDictionary *contextData = @{
             @"trip.destination":_user.trip.destination.name,

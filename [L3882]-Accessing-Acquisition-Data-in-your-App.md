@@ -30,9 +30,9 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 2. Let's show a coupon for a free drink to users acquired from our acquisition campaign.  In the _viewWillAppear:(BOOL)animated_ method, modify the _trackState_ call to include the destination and acquisition source in contextData.
 
         NSDictionary *contextData = @{
-								  @"location":_user.trip.destination.name,
-								  @"acquisitionCampaign":[AppDelegate acquisitionData][@"a.referrer.campaign"]
-								  };
+		@"trip.destination":_user.trip.destination.name,
+		@"acquisitionCampaign":[[AppDelegate acquisitionData] objectForKey:@"a.referrer.campaign.name"]
+	};
 	[ADBMobile trackState:@"Tip Driver" data:contextData];  
 
 3. Run the app.  

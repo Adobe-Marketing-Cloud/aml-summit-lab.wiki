@@ -4,6 +4,8 @@
 In this exercise, we will learn about the minimum SDK requirements to enable acquisition link tracking.  We will then demonstrate an app install using the click-through of an acquisition link, and show the resulting data.
 
 ## Pre-requisites
+We will be using the Sample app for this lab exercise.  If you need help, please see the [Download the Sample App section of the Getting started page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Getting-Started).
+
 For this exercise, it is helpful to have a good understanding of how Marketing Links work. To learn more about Marketing Links, complete the [lab exercise on creating an acquisition link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services).
 
 ## Implementation steps

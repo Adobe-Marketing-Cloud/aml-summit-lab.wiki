@@ -19,7 +19,7 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
             "appid": "799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e"
         },
 
-3. Change the value in "referrerTimeout" from 0 to 5.
+3. In your config file, change the value of `referrerTimeout` from 0 to 5.
 
 ### Simulate an install based on an Acquisition click-through
 1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.

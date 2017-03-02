@@ -40,10 +40,10 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/runButton.png" width="400" />
 
 5. Verify that your lifecycle hit contains acquisition data in the console log.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/lifecycleWithAcquisitionData.png" width="600" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/lifecycleWithAcquisitionData.png" width="800" />
 
 ## Related documentation
-Read more about Mobile App Acquisition [in our documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/acquisition.html).
+Read more about Mobile App Acquisition [in the iOS SDK documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/acquisition.html).
 
 ## Next steps
 [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)

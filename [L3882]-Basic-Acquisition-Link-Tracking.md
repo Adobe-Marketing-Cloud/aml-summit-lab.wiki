@@ -29,5 +29,8 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
   * **Note** - On an iOS Simulator, there is no "App Store", so this link is set up to redirect to the Adobe Summit Homepage for demonstration purposes.  In your implementation, the redirect will likely take your users to the App Store so they can install your app.
 4. In Xcode, verify that your lifecycle hit contains acquisition data in the console log.
 
+## Related documentation
+Read more about Mobile App Acquisition [in our documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/acquisition.html).
+
 ## Next steps
 [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)

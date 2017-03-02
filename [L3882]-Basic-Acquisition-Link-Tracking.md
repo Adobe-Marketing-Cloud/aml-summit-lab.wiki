@@ -23,7 +23,7 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 2. Launch Safari in your iOS Simulator.
 3. Copy and paste the following Acquisition URL into Safari and hit enter:
 
-        somelink.com/suchacquisition
+        https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?a_dl=58b85f818c07717805f435cf
 
   * Clicking an acquisition link will first take you to an Adobe server.  You will then be auto-redirected to the destination we set up in Adobe Mobile Services.  
   * **Note** - On an iOS Simulator, there is no "App Store", so this link is set up to redirect to the Adobe Summit Homepage for demonstration purposes.  In your implementation, the redirect will likely take your users to the App Store so they can install your app.

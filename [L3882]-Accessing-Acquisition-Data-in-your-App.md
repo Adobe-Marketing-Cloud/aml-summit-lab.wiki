@@ -9,19 +9,35 @@ We will be using the Sample app for this lab exercise.  If you need help, please
 For this exercise, you need to have completed the [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) lab exercise.
 
 ## Implementation steps
-1. Register for the AdobeDataCallback in the SDK.
+### Save the data to a variable in your app
+1. Navigate to _AppDelegate.m_  
+
+2. In the _application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions_ method, add code to register for the AdobeDataCallback in the SDK.
 
         [ADBMobile registerAdobeDataCallback:^(ADBMobileDataEvent event, NSDictionary * _Nullable adobeData) {
 
         }];
 
-2. Inside of the callback, check the ADBMobileDataEvent to make sure it is an ADBMobileDataEventAcquisitionLaunch. If it is, set our acquisitionData variable for use later.
+3. Inside of the callback, check the ADBMobileDataEvent to make sure it is an ADBMobileDataEventAcquisitionLaunch. If it is, set our acquisitionData variable for use later.
 
         if (event == ADBMobileDataEventAcquisitionLaunch) {
             _acquisitionData = adobeData;   
         }
 
-3. 
+### Use acquisition data to target a specific audience
+1. Navigate to _TipDriverViewController.m_  
+
+2. Let's show a coupon for a free drink to users acquired from our acquisition campaign.  In the _viewWillAppear:(BOOL)animated_ method, modify the _trackState_ call to include the destination and acquisition source in contextData.
+
+        NSDictionary *contextData = @{
+								  @"location":_user.trip.destination.name,
+								  @"acquisitionCampaign":[AppDelegate acquisitionData][@"a.referrer.campaign"]
+								  };
+	[ADBMobile trackState:@"Tip Driver" data:contextData];  
+
+3. Run the app.  
+
+4. Click through and travel to the bar.  Enjoy your free drink!
 
 ## Next steps
 On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)

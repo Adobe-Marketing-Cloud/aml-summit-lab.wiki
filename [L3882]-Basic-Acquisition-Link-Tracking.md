@@ -18,9 +18,9 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
             "appid": "799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e"
         },
 
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/acquisitionConfig.png" width="400" />
+  <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/acquisitionConfig.png" width="600" />
 
-3. In your config file, change the value of `referrerTimeout` from 0 to 5.
+3. In your config file, change the value of `referrerTimeout` from 0 to 5.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png" width="400" />
 
 ### Simulate an install based on an Acquisition click-through
@@ -34,13 +34,13 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 
   * Clicking an acquisition link will first take you to an Adobe server.  You will then be auto-redirected to the destination we set up in Adobe Mobile Services.  
   * **Note** - This acquisition link is configured to take the user to the Bea[rd]cons app in the Apple App Store.   On an iOS Simulator, there is no "App Store", so Safari will give you a message saying the address is invalid.  You can ignore this message.
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/safariError.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/safariError.png" width="300" />
 
-4. In Xcode, Run the app. 
+4. In Xcode, Run the app.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/runButton.png" width="400" />
 
-5. Verify that your lifecycle hit contains acquisition data in the console log.
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/lifecycleWithAcquisitionData.png" width="400" />
+5. Verify that your lifecycle hit contains acquisition data in the console log.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/BasicAcquisitionLinkTracking/lifecycleWithAcquisitionData.png" width="600" />
 
 ## Related documentation
 Read more about Mobile App Acquisition [in our documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/acquisition.html).

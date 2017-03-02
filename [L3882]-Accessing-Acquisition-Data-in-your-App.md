@@ -12,7 +12,7 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 ### Save the data to a variable in your app
 1. Navigate to _AppDelegate.m_  
 
-2. In the `application:didFinishLaunchingWithOptions:` method, add code to register for the AdobeDataCallback in the SDK.
+2. In the `application:didFinishLaunchingWithOptions:` method, add code to register for AdobeDataCallback events in the SDK.
 
         [ADBMobile registerAdobeDataCallback:^(ADBMobileDataEvent event, NSDictionary * _Nullable adobeData) {
 

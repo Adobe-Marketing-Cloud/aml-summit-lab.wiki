@@ -26,15 +26,14 @@ While not required, a basic understanding of [Apple Search Ads](http://searchads
 8. Verify in the console log in Xcode that your app has received Apple Search Ad attribution data.
 
 ## Reporting on Apple Search Ad data
-Apple Search Ads attribution data are provided in acquisition name, source, and term values.
-If attribution = true, all of the "iad-*" fields will be included in the lifecycle hit.
+On an app install, the SDK will check for the value `"iad-attribution" = true;` in the API response from iOS.  If this line exists, all of the `iad-*` properties and values will be automatically included on the lifecycle install hit.
 
-In addition, we will map the following values from the "iad" dictionary to our normal acquisition context data fields (which will make them available in our standard reporting):
+In addition, we will map the following `iad` values into our normal acquisition context data fields (which will make them available in our standard reporting):
 
-  * "iad-campaign-id" (maps to) "a.referrer.campaign.trackingcode"
-  * "iad-campaign-name" (maps to) "a.referrer.campaign.name"
-  * "iad-adgroup-id" (maps to) "a.referrer.campaign.content"
-  * "iad-keyword" (maps to) "a.referrer.campaign.term"  
+  * `iad-campaign-id` == maps to == `a.referrer.campaign.trackingcode`
+  * `iad-campaign-name` == maps to == `a.referrer.campaign.name`
+  * `iad-adgroup-id` == maps to == `a.referrer.campaign.content`
+  * `iad-keyword` == maps to == `a.referrer.campaign.term`  
 
 ## Related Documentation
 For more information on Apple Search Ads, [see their website](http://searchads.apple.com/).  

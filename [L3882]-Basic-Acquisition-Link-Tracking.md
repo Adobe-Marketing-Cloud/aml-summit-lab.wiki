@@ -10,10 +10,12 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 ### Enable Acquisition Tracking in the SDK
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
 2. Copy the following lines of code into your config file:
+    
     "acquisition": {
-    "server": "c00.adobe.com",
-    "appid": "799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e"
-  },
+        "server": "c00.adobe.com",
+        "appid": "799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e"
+    },
+
 3. Change the value in "referrerTimeout" from 0 to 5.
 
 ### Simulate an install based on an Acquisition click-through

@@ -6,9 +6,6 @@ In this exercise, we will learn about the minimum SDK requirements to enable acq
 ## Pre-requisites
 For this exercise, it is helpful to have a good understanding of how Marketing Links work. To learn more about Marketing Links, complete the [lab exercise on creating an acquisition link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services).
 
-    code block test
-    multiple lines
-
 ## Implementation steps
 ### Enable Acquisition Tracking in the SDK
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
@@ -25,7 +22,9 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.
 2. Launch Safari in your iOS Simulator.
 3. Copy and paste the following Acquisition URL into Safari and hit enter:
+
         somelink.com/suchacquisition
+
   * Clicking an acquisition link will first take you to an Adobe server.  You will then be auto-redirected to the destination we set up in Adobe Mobile Services.  
   * **Note** - On an iOS Simulator, there is no "App Store", so this link is set up to redirect to the Adobe Summit Homepage for demonstration purposes.  In your implementation, the redirect will likely take your users to the App Store so they can install your app.
 4. In Xcode, verify that your lifecycle hit contains acquisition data in the console log.

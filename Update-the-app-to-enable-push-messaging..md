@@ -1,5 +1,7 @@
 * Navigate to AppDelegate.m located within the SummitMobileLab2016 folder in Xcode.
 
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/app-delegate.jpg)
+
 * Collect the device’s push token (~line 68)
 ```Objective-c
 - (void) application:(UIApplication *)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData *)deviceToken {

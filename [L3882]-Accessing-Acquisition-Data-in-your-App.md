@@ -37,7 +37,7 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 
 3. Run the app.  
 
-4. Click through and travel to the bar.  Enjoy your free drink!
+4. Click through the app and travel to the bar.  Enjoy your free drink!
 
 ## Next steps
-On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)
+[Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK)

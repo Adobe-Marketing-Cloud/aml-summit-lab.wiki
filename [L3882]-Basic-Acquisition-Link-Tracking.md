@@ -6,6 +6,8 @@ In this exercise, we will learn about the minimum SDK requirements to enable acq
 ## Pre-requisites
 For this exercise, it is helpful to have a good understanding of how Marketing Links work. To learn more about Marketing Links, complete the [lab exercise on creating an acquisition link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services).
 
+    code block test
+
 ## Implementation steps
 ### Enable Acquisition Tracking in the SDK
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json

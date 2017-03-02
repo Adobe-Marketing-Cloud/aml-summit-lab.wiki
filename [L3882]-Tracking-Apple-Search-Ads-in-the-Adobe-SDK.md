@@ -1,16 +1,44 @@
 # Tracking Apple Search Ads in the Adobe SDK
 
-## Overview/Objective
-What is the main goal for this exercise?  What will they learn, what features will they implement?
+## Objective
+So you're thinking about buying some Apple Search Ads, but you're reluctant because you don't want your acquisition data fragmented.  Worry not!  With a very simple integration, the Adobe SDK can collect your Apple Search Ad data, and convert it into data that will report the same way as the Adobe Marketing Links you know and love.
 
-## Setup/Pre-requisites
-If another exercise is required, or something specific in the setup is required, make sure you outline that.  Also good to link to documentation we have around topics covered in this exercise.
+## Pre-requisites
+We will be using the Sample app for this lab exercise.  If you need help, please see the [Download the Sample App section of the Getting started page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Getting-Started).
+
+While not required, a basic understanding of [Apple Search Ads](http://searchads.apple.com/) will be helpful in understanding this lab exercise.
 
 ## Implementation steps
-Including screenshots wherever they may be helpful.
+1. Click on the _SummitMobileLab_ project.  
 
-## Run It
-Let them see their work in action.  This may include running something in the simulator, clicking on a deeplink to see the redirect work properly, or verifying a change in AMS.
+2. Select the _SummitMobileLab_ Target.
+
+3. Click the _General_ tab.
+
+4. Click the + button in the section titled _Linked Frameworks and Libraries_.
+
+5. Select _iAd.framework_ and hit the _Add_ button.
+
+6. Delete the _SummitMobileLab_ app from your iOS Simulator.
+
+7. Run the app.
+
+8. Verify in the console log in Xcode that your app has received Apple Search Ad attribution data.
+
+## Reporting on Apple Search Ad data
+Apple Search Ads attribution data are provided in acquisition name, source, and term values.
+If attribution = true, all of the "iad-*" fields will be included in the lifecycle hit.
+
+In addition, we will map the following values from the "iad" dictionary to our normal acquisition context data fields (which will make them available in our standard reporting):
+
+  * "iad-campaign-id" (maps to) "a.referrer.campaign.trackingcode"
+  * "iad-campaign-name" (maps to) "a.referrer.campaign.name"
+  * "iad-adgroup-id" (maps to) "a.referrer.campaign.content"
+  * "iad-keyword" (maps to) "a.referrer.campaign.term"  
+
+## Related Documentation
+For more information on Apple Search Ads, [see their website](http://searchads.apple.com/).  
+For more information on Apple Search Ad integration in the Mobile SDK, [please see the documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_apple-search-ads.html).
 
 ## Next steps
 On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)

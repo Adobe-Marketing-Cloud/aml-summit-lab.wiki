@@ -1,7 +1,9 @@
-1) Open the Code tab and click on ‘Download ZIP’ as highlighted in the image below. Make sure you're on the right branch (L3881)
+1) Download the source for the sample app here: https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/archive/L3881.zip
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/git_project_page.jpg)
-
-2) Double click the downloaded zipped file and you will see an xcode project file named "SummitMobileLab.xcodeproj".
+2) Open the zip file and double-click on SummitMobileLab.xcodeproj.  This will launch Xcode and open our sample app
+  * You may be asked if you want to trust the project since it is downloaded from the internet.  If prompted hit the "Open" button
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/proj-folder.jpg)
+
+3. Change the Simulator type to iPhone 7
+4. Hit the Run button

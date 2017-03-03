@@ -1,11 +1,11 @@
 # Increase mobile app engagement with messaging and location data
 
-## Lab Exercises
-### Sample App
-[Download and setup the sample demo app for this lab.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Download-the-sample-app)
+## Getting Started
+[Download and setup the sample demo app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Download-the-sample-app)
 
+## Lab Exercises
 ###Basic Lessons
-* [Targeting users in real-time with in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Targeting-users-in-real-time-with-in-app-messages)
+* [Targeting users in real-time with in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Targeting-users-in-real-time-with-in-app-messages) - Prerna Vij
  * Enable the collection of Lifecycle data in the Application Delegate.  
  * Add custom tracking of States, Actions, and Locations.
  * Log in to the Mobile Services UI.
@@ -14,7 +14,7 @@
  * Configure an In-App Message to target users who travel to the bar.  
  * See our new messages in action.
 
-* [Re-engaging your users with push messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Re-engaging-your-users-with-push-messages)
+* [Re-engaging your users with push messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Re-engaging-your-users-with-push-messages) - Jared Butterfield
   * Configure Push Services for your app.
   * Update the app to enable push messaging.
   * Creating a push message.

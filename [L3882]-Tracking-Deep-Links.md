@@ -7,10 +7,53 @@ In this lab exercise, you will learn how to track a deep link in the SDK.  When 
 If another exercise is required, or something specific in the setup is required, make sure you outline that.  Also good to link to documentation we have around topics covered in this exercise.
 
 ## Implementation steps
+### Review pre-configured setup for handling custom URLs in your app
+1. Click on _SummitMobileLab_ project in the Project Navigator.
 
+2. Select the TARGET named _SummitMobileLab_.
 
-## Run It
-Let them see their work in action.  This may include running something in the simulator, clicking on a deeplink to see the redirect work properly, or verifying a change in AMS.
+3. Select the _Info_ tab on the top.
+
+4. Expand the section near the bottom called _URL Types_.
+  * With this configuration, we have informed the Operating System that we want our app to respond to the custom URL scheme `com.adobe.summitlab`.  Whenever the OS needs to open a link with our URL scheme, it will ask the user if they want to open our app to handle the link.
+
+### Pass the Deep Link to the SDK and enable the secret lounge
+1. Navigate to _AppDelegate.m_
+
+2. In the `application:openURL:options:` method, copy in the following code:
+
+        if ([[url scheme] isEqualToString:@"com.adobe.summitlab"]) {
+            /* Adobe Analytics
+             *
+             * 1. track the deep link used as an entry point to the app
+             */
+             [ADBMobile trackAdobeDeepLink:url];
+				
+             _hasSpecialOffer = YES;
+             return YES;
+         }  
+         return NO;  
+
+3. Navigate to _MapViewController.m_
+
+4. Implement our method to check for a secret offer:
+
+        - (void) checkForSecretOffer:(NSNotification *)notification {
+            // only show secret lounge if they opened from a deeplink
+            [_btnSecretLounge setHidden:![AppDelegate hasSpecialOffer]];
+        }
+
+5. Run the app
+
+6. Go back to the home screen and open Safari on the Simulator
+
+7. Enter in the following URL and navigate to it:
+
+        com.adobe.summitlab://secretOffer
+
+8. Allow iOS to open the page in SummitMobileLab app by hitting the _Open_ button
+
+9. Enjoy your complimentary trips to and from the _**Secret Lounge**_!
 
 ## Next steps
 On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)

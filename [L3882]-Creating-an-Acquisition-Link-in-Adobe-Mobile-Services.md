@@ -7,17 +7,17 @@ In this exercise, we will use the Adobe Mobile Services UI to set up your app fo
 
 1. To get started, we'll need to log in to Adobe Mobile Services. You should have been provided with login information. Follow those instructions. Once you've logged in, select the app you've been provided from the dropdown in the top-right corner.
 
-![Select your App](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/all-apps.png)
+    ![Select your App](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/all-apps.png)
 
 2. Now that you have your app selected, we need to configure the app for acquisition. Click **Manage App Settings** in the left pane and scroll down to the **SDK Acquisition Options** and enable it.
 
-![Enabling Acquisition](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/acquisition_options.png)
+    ![Enabling Acquisition](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/acquisition_options.png)
 
 3. Now, before we save, let's add a couple of apps to link to. Scroll to the **Add App Store Button**. It should be just below the first section in the settings:
 
-![AddAppStore](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new_app.png)
+    ![AddAppStore](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new_app.png)
 
-Let's start by adding an iOS App Store App. From the **Search by Name** field. Search for an app. We chose to add Bea[rd]cons, but any app will do. Click the **Add** button to add the app.
+    Let's start by adding an iOS App Store App. From the **Search by Name** field. Search for an app. We chose to add Bea[rd]cons, but any app will do. Click the **Add** button to add the app.
 
 4. Now let's add an Google Play App. Again, use the **Search by Name** field to search for an app and click the **Add** button.
 
@@ -31,7 +31,7 @@ Let's start by adding an iOS App Store App. From the **Search by Name** field. S
 
 2. Now click the **Create New** button. You should now see the following interface:
 
-![Link Builder](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new%20marketing%20link.png)
+    ![Link Builder](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new%20marketing%20link.png)
 
 3. Fill out the **Marketing Link Name** and generate a **Tracking Code**.
 
@@ -41,19 +41,19 @@ Let's start by adding an iOS App Store App. From the **Search by Name** field. S
 
 6. That's everything we need for now. We'll go into more advanced options later. Click **Next** to continue on to the Destination page:
 
-### Setup the Link Destination
+    ![DestTree](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new%20marketing%20link%20destination.png)
 
-![DestTree](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new%20marketing%20link%20destination.png)
+### Setup the Link Destination
 
 1. We now want to tell our link where to redirect users to for different platforms. Click the ![Diamond](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_decision.png) to add a decision point.
 
 2. From the dialog, let's click **Add Path**:
 
-![Decision Point](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/decision_location.png)
+    ![Decision Point](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/decision_location.png)
 
 3. Let's do our iOS link first. So click the **Operating System** button and choose iOS from the list and **Save**
 
-![OS](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/decision_type.png)
+    ![OS](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/decision_type.png)
 
 4. To add an Android destination, click the first ![Diamond](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_decision.png) and follow steps 2 & 3, selecting Android from the **Operating System** list this time.
 
@@ -61,7 +61,7 @@ Let's start by adding an iOS App Store App. From the **Search by Name** field. S
 
 6. From the **Destination Type** modal, choose **App Store**.
 
-![DestinationType](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_square.png)
+    ![DestinationType](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/destination_type.png)
 
 7. Now choose the iOS app from the list and hit **Save**.
 

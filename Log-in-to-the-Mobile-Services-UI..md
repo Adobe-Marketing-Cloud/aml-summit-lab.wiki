@@ -2,10 +2,9 @@
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/mobile-ui-link.jpg)
 
-* Click on the “Sign in with Analytics account” link.
-* Enter "Adobe Summit Mobile" into the Company field.
+* Click on the “Sign in with Adobe id” link.
 * -- Insert screenshot --
-* Enter <USER_NAME> into the Username field.
+* Enter the user name  into the Username field.
 * Enter <PASSWORD> into the Password field.
 ---- insert ams login image ----
 Note: Most people sign in with their Analytics account, but you can sign in with your AdobeID once your company is provisioned for Marketing Cloud.

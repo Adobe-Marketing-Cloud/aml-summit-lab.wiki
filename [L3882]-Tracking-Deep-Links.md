@@ -1,13 +1,13 @@
-# Facebook Ad Tracking
+# Tracking Deep Links
 
-## Overview/Objective
-What is the main goal for this exercise?  What will they learn, what features will they implement?
+## Objective
+In this lab exercise, you will learn how to track a deep link in the SDK.  When users of the app click-through the deep link to open the app, they will be presented with an exclusive destination to travel to.
 
-## Setup/Pre-requisites
+## Pre-requisites
 If another exercise is required, or something specific in the setup is required, make sure you outline that.  Also good to link to documentation we have around topics covered in this exercise.
 
 ## Implementation steps
-Including screenshots wherever they may be helpful.
+
 
 ## Run It
 Let them see their work in action.  This may include running something in the simulator, clicking on a deeplink to see the redirect work properly, or verifying a change in AMS.

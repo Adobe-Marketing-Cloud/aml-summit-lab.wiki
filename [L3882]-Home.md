@@ -23,11 +23,11 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 2. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial) - adam  
 
-3. [Tracking Deep Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Deep-Links) - steve  
+3. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - adam  
 
-4. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
+4. [Tracking Deep Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Deep-Links) - steve  
 
-5. [Using Marketing Links with Smart Banners](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Marketing-Links-with-Smart-Banners) - adam  
+5. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
 
 ###Advanced
 1. [App-to-App Acquisition](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - adam  

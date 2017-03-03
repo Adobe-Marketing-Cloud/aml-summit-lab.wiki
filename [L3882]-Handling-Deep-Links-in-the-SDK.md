@@ -1,4 +1,4 @@
-# Tracking Deep Links
+# Handling Deep Links in the SDK
 
 ## Objective
 In this lab exercise, you will learn how to track a deep link in the SDK.  When users of the app click-through the deep link to open the app, they will be presented with an exclusive destination to travel to.

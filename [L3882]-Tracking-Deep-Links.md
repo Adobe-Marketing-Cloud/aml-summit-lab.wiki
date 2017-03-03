@@ -4,7 +4,7 @@
 In this lab exercise, you will learn how to track a deep link in the SDK.  When users of the app click-through the deep link to open the app, they will be presented with an exclusive destination to travel to.
 
 ## Pre-requisites
-It will be helpful to have a good basic understanding of how to create a deep link in the Adobe Mobile Services UI.  You can learn more about how to do this by completing the [Creating Deep Links]() lab exercise.
+It will be helpful to have a good basic understanding of how to create a deep link in the Adobe Mobile Services UI.  You can learn more about how to do this by completing the [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) lab exercise.
 
 ## Implementation steps
 ### Review pre-configured setup for handling custom URLs in your app

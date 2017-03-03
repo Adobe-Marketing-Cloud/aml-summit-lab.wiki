@@ -11,6 +11,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 2. [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking)
   * Learn the minimum required steps in the SDK to report installs from an acquisition link, and simulate an install using the sample app.  
+  * _Estimated time to complete: 10 minutes_
 
 3. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)  
   * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.

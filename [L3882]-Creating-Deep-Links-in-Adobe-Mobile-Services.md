@@ -1,4 +1,4 @@
-# Using Marketing Links with Smart Banners
+# Creating Deep Links in Adobe Mobile Services
 
 ## Overview/Objective
 What is the main goal for this exercise?  What will they learn, what features will they implement?

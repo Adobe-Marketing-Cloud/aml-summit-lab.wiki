@@ -25,7 +25,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 3. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - adam  
 
-4. [Tracking Deep Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Deep-Links) - steve  
+4. [Tracking Deep Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Deep-Links)  
 
 5. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
 

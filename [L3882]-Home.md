@@ -6,7 +6,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 ## Lab Exercises
 
 ###Beginner
-1. [Creating a Marketing Link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services) - adam
+1. [Creating a Marketing Link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services)  
   * Learn how to use Adobe Mobile Services to create a Marketing Link for your app  
 
 2. [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking)
@@ -25,7 +25,8 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 3. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - adam  
 
-4. [Tracking Deep Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Deep-Links)  
+4. [Handling Deep Links in the SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Handling-Deep-Links-in-the-SDK)  
+  * Learn how to make your app open special URLs, track click-throughs, and change user experiences with Deep Links
 
 5. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
 

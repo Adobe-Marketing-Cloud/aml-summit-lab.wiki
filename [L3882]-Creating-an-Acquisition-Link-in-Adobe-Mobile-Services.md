@@ -48,9 +48,11 @@ Let's start by adding an iOS App Store App. From the **Search by Name** field. S
 1. We now want to tell our link where to redirect users to for different platforms. Click the ![Diamond](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_decision.png) to add a decision point.
 
 2. From the dialog, let's click **Add Path**:
+
 ![Decision Point](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/decision_location.png)
 
 3. Let's do our iOS link first. So click the **Operating System** button and choose iOS from the list and **Save**
+
 ![OS](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/decision_type.png)
 
 4. To add an Android destination, click the first ![Diamond](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_decision.png) and follow steps 2 & 3, selecting Android from the **Operating System** list this time.
@@ -58,6 +60,7 @@ Let's start by adding an iOS App Store App. From the **Search by Name** field. S
 5. Now we should have two paths that the link could take. Let's link them to our app store apps we created earlier. Click on the ![Square](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_square.png) on the iOS tree.
 
 6. From the **Destination Type** modal, choose **App Store**.
+
 ![DestinationType](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_square.png)
 
 7. Now choose the iOS app from the list and hit **Save**.

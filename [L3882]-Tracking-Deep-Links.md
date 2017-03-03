@@ -56,4 +56,4 @@ It will be helpful to have a good basic understanding of how to create a deep li
 9. Enjoy your complimentary trips to and from the _**Secret Lounge**_!
 
 ## Next steps
-On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)
+Want to deep link for customers who haven't even installed your app yet?  Check out the lab exercise on [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking).

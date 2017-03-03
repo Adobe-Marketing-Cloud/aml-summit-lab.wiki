@@ -1,5 +1,7 @@
 * Open your browser to mobilemarketing.adobe.com
-* -- Insert mobile-ui-link jpeg --
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/mobile-ui-link.jpg)
+
 * Click on the “Sign in with Analytics account” link.
 * Enter "Adobe Summit Mobile" into the Company field.
 * -- Insert screenshot --

@@ -1,6 +1,15 @@
 * Navigate to the Manage Messages page under the Messaging menu
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/manage-messages.jpg)
+
 * Click on the Create Message button
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/create-message.jpg)
+
 * Click on the Create In-App button
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/create-in-app.jpg)
+
 * Configure the Audience Trigger for “Action equals SetTipAmount” and “tipAmount equals ”
 * Configure the Experience
  * Name – y u no tip?

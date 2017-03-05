@@ -3,13 +3,15 @@
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/mobile-ui-link.jpg)
 
 * Click on the “Sign in with Adobe id” link.
-* -- Insert screenshot --
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/Sign-in-with-Adobe-id.jpg)
+
 * Enter the user name  into the Username field.
-* Enter <PASSWORD> into the Password field.
----- insert ams login image ----
-Note: Most people sign in with their Analytics account, but you can sign in with your AdobeID once your company is provisioned for Marketing Cloud.
+* Enter the password into the Password field.
+
 * Once you have logged in, select your assigned app from the app dropdown.
-* -- Insert screenshot of selected app here --
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/app-selector.jpg)
 
 
 ## Next Steps

@@ -1,6 +1,4 @@
-* Open your browser to mobilemarketing.adobe.com
-
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/mobile-ui-link.jpg)
+* Open your browser to [Adobe Mobile Services](https://mobilemarketing.adobe.com/)
 
 * Click on the “Sign in with Adobe id” link.
 

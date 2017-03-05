@@ -1,9 +1,11 @@
 * Navigate to the "Places" page under the Location menu and click "Manage Places".
-* -- Insert screenshot --
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/places-selector.jpg)
+
 * Add in our fake points of interest seen below.
-* -- Insert screenshot --
 * Click Save.
-* -- Insert screenshot --
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/manage-places.jpg)
 
 
 

@@ -10,7 +10,7 @@
 
 
 4. Hit the Run button  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/GettingStarted/runButton.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/runButton.png" width="400" />
 
 
 The simulator should automatically start and launch the sample app.  If the size of the simulator is too large or too small, you can change the size by pressing **_⌘1_** (largest) to **_⌘5_** (smallest).

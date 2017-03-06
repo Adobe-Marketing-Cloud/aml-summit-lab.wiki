@@ -10,4 +10,4 @@ The simulator should automatically start and launch the sample app.  If the size
 The login screen does not do any actual authentication, and you can simply press the "Begin Trip" button to get started.  Click around through the app to get familiar with what it does.
 
 ## Log in to Adobe Mobile Services
-The exercises in this lab will utilize a provided sample app, and will require access to [Adobe Mobile Services](https://mobilemarketing.adobe.com/)
+The exercises in this lab will utilize a provided sample app, and will require access to [Adobe Mobile Services](https://mobilemarketing.adobe.com/).  Please log in with the credentials provided at your lab station.

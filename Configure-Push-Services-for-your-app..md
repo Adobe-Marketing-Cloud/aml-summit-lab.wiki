@@ -1,5 +1,9 @@
-Based on which App Store your app is in, you need to upload the certificates or API keys for each App Store to allow Mobile Services to send push messages to your app on your behalf. This task will help you do that setup in the Mobile Services UI. In this example, we will set up Push Services for both Apple and Google.
+* Based on which App Store your app is in, you need to upload the certificates or API keys for each App Store to allow Mobile Services to send push messages to your app on your behalf. 
+* This task will help you do that setup in the Mobile Services UI. In this example, we will set up Push Services for both Apple and Google.
 * Select your app from the top left dropdown and then click on Manage App Settings in the top left of the menu.
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/app-selector.jpg)
+
 * Scroll down to the Push Services section and you should see the following form: 
 * Configuring Apple Cert
  * Ensure the tab titled Apple is selected

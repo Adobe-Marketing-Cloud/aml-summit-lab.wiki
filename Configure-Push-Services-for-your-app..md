@@ -7,7 +7,7 @@
 * Scroll down to the Push Services section and you should see the following form: 
 * Configuring Apple Cert
  * Ensure the tab titled Apple is selected
- * Select the certificate file (applePushCert.p12) in the Summit Lab 329 folder and drag it to the Private Key section.
+ * Select the certificate file (applePushCert.p12) and drag it to the Private Key section.
  * Note: You do not need to fill in either the Private Key Password nor Certificate fields.
  * Click Save and after it is done saving, you should see this confirmation: 
 * Configuring Google API Key

@@ -10,9 +10,10 @@
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/create-in-app.jpg)
 
-* Configure the Audience Trigger for “Action equals SetTipAmount” and “tipAmount equals ”
+* Configure the Audience Trigger for “Action equals SetTipAmount” and “tipAmount equals $0”
 
-* ---- insert image ----
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/no-tipper-config.jpg)
+
 * Configure the Experience
  * Name – y u no tip?
  * Message Type – Fullscreen

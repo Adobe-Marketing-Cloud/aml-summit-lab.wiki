@@ -24,7 +24,7 @@
 	 * 2. collect lifecycle data with additional data reporting the year
 	 */
 	[ADBMobile setDebugLogging:YES];
-	[ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2016"}];
+	[ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
 	
 	// initialize our fake data for the app
     [self loadDestinations];

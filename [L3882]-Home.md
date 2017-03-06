@@ -15,6 +15,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 3. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)  
   * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.
+  * _Estimated time to complete: 10 minutes_  
 
 4. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK)
   * Access your Apple Search Ad data in Analytics by enabling a simple integration in the SDK.  

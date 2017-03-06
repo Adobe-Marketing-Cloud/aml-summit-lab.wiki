@@ -1,7 +1,7 @@
 # Accessing Acquisition Data in your App
 
 ## Objective
-You have successfully implemented acquisition tracking, but now you need to get access to acquisition data for decisions made later in the app.  In this lab exercise you will learn how your user was acquired to enable making business decisions based on their acquisition source or campaign.
+You have successfully implemented acquisition tracking, but now you need to get access to acquisition data for decisions made later in the app.  In this lab exercise you will learn how to get access to your users' acquisition data at runtime.  This will enable you to make business decisions within your app based on their acquisition source, campaign, or other custom data.
 
 ## Pre-requisites
 We will be using the Sample app for this lab exercise.  If you need help, please see the [Download the Sample App section of the Getting started page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Getting-Started).

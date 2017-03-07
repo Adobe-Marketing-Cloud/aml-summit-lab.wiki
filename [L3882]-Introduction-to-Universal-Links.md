@@ -8,7 +8,7 @@ In order to configure and test Universal Links, you need to have access to a pai
 
 ## Implementation steps
 ### Why use Universal Links?
-Universal Links can provide many useful benefits (list provided by [Apple's website](https://developer.apple.com/library/content/documentation/General/Conceptual/AppSearch/UniversalLinks.html)):
+Universal Links can provide many useful benefits (list provided by [documentation](https://developer.apple.com/library/content/documentation/General/Conceptual/AppSearch/UniversalLinks.html) from Apple's website):
 
 1. Unique. Unlike custom URL schemes, universal links can’t be claimed by other apps, because they use standard HTTP or HTTPS links to your website.  
 
@@ -23,6 +23,18 @@ Universal Links can provide many useful benefits (list provided by [Apple's webs
 Within the Adobe Mobile ecosystem, Universal Links provide an alternative to using interstitials.  Rather than requiring your users to decide whether they want to open a link in your app or go to your website, you now get to make the decision for them.
 
 ### Creating a Universal Link in Adobe Mobile Services
+1. Navigate to the Manage App Settings page.  
+
+2. In the App Store Apps section, verify you have an App Store App linked.  
+
+3. Scroll down to the Universal Links and App Links Options section.  Make sure _Universal Links (iOS)_ is selected.  Select your linked app from step 2, and enter in a fake App ID.  
+
+        198DA3713B.com.adobe.beardcons
+  * Note - this App ID is unique per Apple Development Team and App.  You can learn more about finding your App ID by clicking the _What's my app id?_ link in Mobile Services.  
+
+4. Navigate to Acquisition -> Marketing Link Builder. 
+
+5. Click the _Create New_ button.
 
 ## Related Documentation
 

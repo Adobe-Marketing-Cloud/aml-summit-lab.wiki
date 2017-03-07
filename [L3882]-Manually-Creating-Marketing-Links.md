@@ -33,6 +33,8 @@ So what's going on behind the scenes here? The following diagram illustrates the
 
 2. Now click **Manage App Settings** in the left pane and scroll down to the **SDK Acquisition Options**. If you've already enabled Acquisition, you may click the **More Details** link.
 
+    ![Manual URL](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/ManualLink/manual-url-path.jpg?raw=true)
+
 3. In the resulting menu you will be provided with a **Manual URL Path**. Let's copy that value. In your text editor, let's delete everything before _/start?_ and paste the copied path in that spot.
 
 4. Copy and paste the link into your browser to make sure it still works. Now, you have told the link to report acquisition data to your app's report suite.
@@ -41,11 +43,17 @@ So what's going on behind the scenes here? The following diagram illustrates the
 
 1. Scroll up to the **App Store Apps** section of the settings. You should already have an iOS and an Android app present.
 
+    ![AppStoreAppLink](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/ManualLink/app-store-app-link.jpg?raw=true)
+
 2. Next to the Android app is a blue link. Click this link and the app should open up in a new tab. You want to copy all the text after _id=_ in the resulting url.
+
+    ![googleplayid](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/ManualLink/googe-play-id.jpg?raw=true)
 
 3. In your text editor, replace the text between _a_g_id=_ and the _&a_i_id=_ with the copied value.
 
 4. Back in the browser, next to the iOS app is another blue link. Click it and the app should appear in an iTunes preview window. The id is in the url prefixed by _id_. Copy the id (not the text _id_).
+
+    ![itunes app id](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/ManualLink/itunes.appid.jpg?raw=true)
 
 5. In your text editor, replace the text between the _&a_i_id=_ and the _&a_dd=i_ with the copied value.
 

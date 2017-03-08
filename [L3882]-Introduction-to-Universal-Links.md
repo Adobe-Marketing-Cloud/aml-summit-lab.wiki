@@ -96,8 +96,7 @@ The following part of this lab exercise requires a paid Apple Developer account 
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/appDomains.png" width="800" />
 
 ## Related Documentation
-Learn more about [Tracking Deep Links](https://marketing.adobe.com/resources/help/en_US/mobile/ios/tracking-deep-links.html) in the Adobe SDK.
-[Apple's documentation on Universal Links](https://developer.apple.com/library/content/documentation/General/Conceptual/AppSearch/UniversalLinks.html).
+Learn more about [Tracking Deep Links](https://marketing.adobe.com/resources/help/en_US/mobile/ios/tracking-deep-links.html) in the Adobe SDK or more about Universal Links in [Apple's documentation on Universal Links](https://developer.apple.com/library/content/documentation/General/Conceptual/AppSearch/UniversalLinks.html).
 
 ## Next steps
 [App-to-App Acquisition](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition)

@@ -22,9 +22,13 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * _Estimated time to complete: 5 minutes_  
 
 ###Intermediate
-1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - adam  
+1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services)
+  * Learn how to create Deep Links that can drive the user's experience in the app.
+  * _Estimated time to complete: 10 minutes_ 
 
-2. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial) - adam  
+2. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial)
+  * Learn how a Custom Interstitial can route new users to the app store and existing users to your app.
+  * _Estimated time to complete: 10 minutes_ 
 
 3. [Handling Deep Links in the SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Handling-Deep-Links-in-the-SDK)  
   * Learn how to make your app open special URLs, track click-throughs, and change user experiences with Deep Links
@@ -32,7 +36,9 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 4. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
 
-5. [Manually Creating Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links) - adam  
+5. [Manually Creating Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links)
+  * Learn how to create Marketing Links manually or programmatically.
+  * _Estimated time to complete: 10 minutes_ 
 
 ###Advanced
 1. [Introduction to Universal Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Introduction-to-Universal-Links)  

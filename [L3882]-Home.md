@@ -22,17 +22,17 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * _Estimated time to complete: 10 minutes_  
 
 ###Intermediate
-1. [Manually Creating Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links) - adam  
+1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - adam  
 
-2. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - adam  
+2. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial) - adam  
 
 3. [Handling Deep Links in the SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Handling-Deep-Links-in-the-SDK)  
   * Learn how to make your app open special URLs, track click-throughs, and change user experiences with Deep Links
   * _Estimated time to complete: 10 minutes_  
 
-4. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial) - adam  
+4. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
 
-5. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
+5. [Manually Creating Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links) - adam  
 
 ###Advanced
 1. [Introduction to Universal Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Introduction-to-Universal-Links)  

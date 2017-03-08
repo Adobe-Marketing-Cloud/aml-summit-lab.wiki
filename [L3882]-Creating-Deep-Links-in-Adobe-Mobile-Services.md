@@ -30,7 +30,9 @@ We are going to create a new Marketing Link.
 
 7. Add a name and select an app. In the _App Deep Link_ field, you'll need to use your app's URI to create a link into your app. For the purposes of this exercise, we'll use the following.
 
-   ```com.adobe.summitlab://secretOffer```
+    ```
+    com.adobe.summitlab://secretOffer
+    ```
 
     Your form should look something like this:
 

@@ -67,13 +67,9 @@ The easiest way to test this out is to use the QR code. From your list of apps, 
 
 2. Use the QR code to navigate to the link on your phone. Note the use of the basic interstitial. Click the button to see where the app goes.
 
-    ![QR Code](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/CustomInter/qr-code.png?raw=true)
-
 3. From your list of Marketing Links, find custom interstitial link and click the **Copy** button next to the link. 
 
 4. Use the QR code to navigate to the link on your phone. Note the use of the custom interstitial. Click the button to see where the app goes.
-
-    ![QR Code](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/CustomInter/qr-code.png?raw=true)
 
 ## Next steps
 On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)

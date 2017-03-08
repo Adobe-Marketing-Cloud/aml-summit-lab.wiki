@@ -19,7 +19,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 4. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK)
   * Access your Apple Search Ad data in Analytics by enabling a simple integration in the SDK.  
-  * _Estimated time to complete: 10 minutes_  
+  * _Estimated time to complete: 5 minutes_  
 
 ###Intermediate
 1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - adam  

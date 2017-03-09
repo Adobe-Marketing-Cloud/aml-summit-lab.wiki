@@ -62,7 +62,7 @@ Copy the following code into the _prepareForSegue:sender:_ method:
 6. If the users has opened the app via a deep link, we should show the hidden area on our map.  Add code that checks for a secret offer if the _checkForSecretOffer:_ method:
 
         // only show secret lounge if they opened from a deeplink
-	[_btnSecretLounge setHidden:![AppDelegate hasSpecialOffer]];
+        [_btnSecretLounge setHidden:![AppDelegate hasSpecialOffer]];
         
         [self updateDestinationLabelWithExistingDestination];
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/snippetCheckForOffer.png" width="800" />

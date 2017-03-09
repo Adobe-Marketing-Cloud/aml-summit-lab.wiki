@@ -51,9 +51,9 @@ It will be helpful to have a good basic understanding of how to create a deep li
 Copy the following code into the _prepareForSegue:sender:_ method:  
 
         // if this is from our deeplink, set the destination to the secret lounge
-	if ([sender respondsToSelector:@selector(isEqualToString:)] && [sender isEqualToString:@"deeplink"]) {
-		trip.destination = [AppDelegate destinations][@"Secret Lounge"];
-	}
+        if ([sender respondsToSelector:@selector(isEqualToString:)] && [sender isEqualToString:@"deeplink"]) {
+            trip.destination = [AppDelegate destinations][@"Secret Lounge"];
+        }
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/snippetSetDestination.png" width="400" />
 
 5. Navigate to _MapViewController.m_  

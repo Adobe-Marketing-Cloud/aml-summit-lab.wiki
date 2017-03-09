@@ -8,17 +8,22 @@ It will be helpful to have a good basic understanding of how to create a deep li
 
 ## Implementation steps
 ### Review pre-configured setup for handling custom URLs in your app
-1. Click on _SummitMobileLab_ project in the Project Navigator.
+1. Click on _SummitMobileLab_ project in the Project Navigator.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navProj.png" width="400" />
 
-2. Select the TARGET named _SummitMobileLab_.
+2. Select the TARGET named _SummitMobileLab_.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navTarget.png" width="400" />
 
-3. Select the _Info_ tab on the top.
+3. Select the _Info_ tab on the top.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/navInfo.png" width="400" />
 
 4. Expand the section near the bottom called _URL Types_.
-  * With this configuration, we have informed the Operating System that we want our app to respond to the custom URL scheme `com.adobe.summitlab`.  Whenever the OS needs to open a link with our URL scheme, it will ask the user if they want to open our app to handle the link.
+  * With this configuration, we have informed the Operating System that we want our app to respond to the custom URL scheme `com.adobe.summitlab`.  Whenever the OS needs to open a link with our URL scheme, it will ask the user if they want to open our app to handle the link.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/navUrlTypes.png" width="400" />
 
 ### Pass the Deep Link to the SDK and enable the secret lounge
-1. Navigate to _AppDelegate.m_
+1. Navigate to _AppDelegate.m_  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navAppDelegate.png" width="400" />
 
 2. In the `application:openURL:options:` method, copy in the following code:
 
@@ -27,33 +32,55 @@ It will be helpful to have a good basic understanding of how to create a deep li
              *
              * 1. track the deep link used as an entry point to the app
              */
-             [ADBMobile trackAdobeDeepLink:url];
+            [ADBMobile trackAdobeDeepLink:url];
 				
-             _hasSpecialOffer = YES;
-             return YES;
-         }  
-         return NO;  
-
-3. Navigate to _MapViewController.m_
-
-4. Implement our method to check for a secret offer:
-
-        - (void) checkForSecretOffer:(NSNotification *)notification {
-            // only show secret lounge if they opened from a deeplink
-            [_btnSecretLounge setHidden:![AppDelegate hasSpecialOffer]];
+            _hasSpecialOffer = YES;
+		
+            [(ProfileViewController *)self.window.rootViewController performSegueWithIdentifier:@"loginToMap" sender:@"deeplink"];
+		
+            return YES;
         }
+    
+        return NO; 
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/snippetOpenUrl.png" width="400" />
 
-5. Run the app
+3. Navigate to _ProfileViewController.m_  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/navProfileViewController.png" width="400" />
 
-6. Go back to the home screen and open Safari on the Simulator
+4. Prior to performing the navigation to the page where the user would normally select their destination, we will detect if our user launched the app from clicking through a deep link.  If they did, we will pre-select the Secret Lounge as their destination.  
+Copy the following code into the _prepareForSegue:sender:_ method:  
 
-7. Enter in the following URL and navigate to it:
+        // if this is from our deeplink, set the destination to the secret lounge
+	if ([sender respondsToSelector:@selector(isEqualToString:)] && [sender isEqualToString:@"deeplink"]) {
+		trip.destination = [AppDelegate destinations][@"Secret Lounge"];
+	}
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/snippetSetDestination.png" width="400" />
+
+5. Navigate to _MapViewController.m_  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/navMapViewController.png" width="400" />
+
+6. If the users has opened the app via a deep link, we should show the hidden area on our map.  Add code that checks for a secret offer if the _checkForSecretOffer:_ method:
+
+        // only show secret lounge if they opened from a deeplink
+	[_btnSecretLounge setHidden:![AppDelegate hasSpecialOffer]];
+	
+	[self updateDestinationLabelWithExistingDestination];
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/snippetCheckForOffer.png" width="400" />
+
+7. Run the app.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/runButton.png" width="400" />
+
+8. Go back to the home screen and open Safari on the Simulator
+
+9. If you completed the [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) lab exercise, you can paste the resulting URL to trigger the deep link.  Alternatively, enter in the following URL and navigate to it:
 
         com.adobe.summitlab://secretOffer
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/safariSecretOffer.png" width="400" />
 
-8. Allow iOS to open the page in SummitMobileLab app by hitting the _Open_ button
+10. Allow iOS to open the page in SummitMobileLab app by hitting the _Open_ button
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/HandlingDeepLinksInTheSDK/safariOpenApp.png" width="400" />
 
-9. Enjoy your complimentary trips to and from the _**Secret Lounge**_!
+11. Enjoy your complimentary trips to and from the _**Secret Lounge**_!
 
 ## Next steps
 Want to deep link for customers who haven't even installed your app yet?  Check out the lab exercise on [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking).

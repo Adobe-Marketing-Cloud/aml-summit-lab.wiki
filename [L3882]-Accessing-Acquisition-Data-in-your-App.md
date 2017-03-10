@@ -11,7 +11,7 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 ## Implementation steps
 ### Save the data to a variable in your app
 1. Navigate to _AppDelegate.m_  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/AccessingAcquisitionDataInApp/navAppDelegate.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navAppDelegate.png" width="300" />
 
 2. In the `application:didFinishLaunchingWithOptions:` method, add code to register for AdobeDataCallback events in the SDK.
 

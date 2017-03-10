@@ -4,7 +4,7 @@
 Your deep links open your app and navigate to a specific page within your app.  But what if a user clicks on your deep link but they don't have your app installed?  With a deferred deep link, you combine the power of an acquisition link and a deep link into one.  If the user already has your app installed, it works similar to a regular deep link.  Otherwise, they will be directed to install your app from the App Store.  If they launch the app after an install, the deep link will still trigger - taking them to the specific page in your app.
 
 ## Pre-requisites
-For this lab, it is helpful to have a basic understanding of [Acquisition Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services) and [Deep Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services).  
+For this lab, you will need to have completed the labs on [Acquisition Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services) and [Deep Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services).  
 
 ## Implementation steps
 ### Create a deferred deep link in the Adobe Mobile Services UI
@@ -26,43 +26,28 @@ For this lab, it is helpful to have a basic understanding of [Acquisition Links]
 
 9. Hit the Next button.  
 
-10. If you have a Deep Link already created for the Secret Lounge from the [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) exercise, skip to step 14.  If you have no deep links in your list, click New Deep Link.  
+10. You should have a Deep Link already created for the Secret Lounge from the [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) exercise.  Select your Secret Lounge deep link and hit the Save button.  
 
-11. In the New Deep Link Destination dialog, create a title for your deep link, select the same app you selected in step 7 above, and enter in the custom scheme for our sample app.  
-        com.adobe.summitlab://secretOffer
+11. Save your Marketing Link by hitting the Save button at the top of the page.  
 
-12. Select your Secret Lounge deep link and hit the Save button.  
+12. Click the Copy link under the Link column for your Deferred Deep Link you just made.  
 
-13. Save your Marketing Link by hitting the Save button at the top of the page.  
-
-14. Click the Copy link under the Link column for your Deferred Deep Link you just made.  
-
-15. Hit the Copy Link button to save the link to your clipboard.
+13. Hit the Copy Link button to save the link to your clipboard.
 
 ### Handle an install with a deferred deep link in the sample app
 1. Navigate to AppDelegate.m.  
 
-2. We need to register for the AdobeDataCallback.  If you've completed the [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) lab, this should already be in your code.  Add the following block of code to handle Deep Link data:  
+2. We have already registered for the AdobeDataCallback in the [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) lab.  Add the following block of code to handle Deep Link data:  
+
         else if (event == ADBMobileDataEventDeepLink) {
             [self application:application openURL:adobeData[ADBConfigKeyCallbackDeepLink] options:launchOptions];
         }
-If you haven't completed that lab, you'll have to register for the callback prior to adding your code:  
-        /*
-                Register for the Adobe Data Callback
-         */
-        [ADBMobile registerAdobeDataCallback:^(ADBMobileDataEvent event, NSDictionary * _Nullable adobeData) {
-            if (event == ADBMobileDataEventAcquisitionLaunch) {
-                _acquisitionData = adobeData;
-            }
-            else if (event == ADBMobileDataEventDeepLink) {
-                [self application:application openURL:adobeData[ADBConfigKeyCallbackDeepLink] options:launchOptions];
-            }
-        }];
 
-3. 
+3. On the iOS simulator, delete the SummitMobileLab app.  
 
-## Run It
-Let them see their work in action.  This may include running something in the simulator, clicking on a deeplink to see the redirect work properly, or verifying a change in AMS.
+4. Open Safari in the simulator and paste in the deferred deep link.  You will get a message in Safari indicating that the Simulator cannot open the App Store.  You can ignore this message.  If you click on this link on a device, it will redirect to your app in the App Store.
+
+5. In Xcode, run the app.  This will install the app on your Simulator.  Because there was a deferred deep link attached to your acquisition link, your first launch will open directly to the "Select a Destination..." page with the Secret Lounge location selected.  
 
 ## Next steps
 On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)

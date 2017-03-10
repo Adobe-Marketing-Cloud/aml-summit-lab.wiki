@@ -44,7 +44,7 @@ Within the Adobe Mobile ecosystem, Universal Links provide an alternative to usi
 6. Click the _Create New_ button.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/linksCreateNew.png" width="200" />
 
-7. Enter in values for the Marketing Link Name and Unique Tracking Code fields.  
+7. Enter in values for the _Marketing Link Name_ and _Unique Tracking Code_ fields.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/editLinkRequiredFields.png" width="400" />
 
 8. Ensure that under the _Marketing Link Options_ section, _Use Universal Links or App Links_ is selected.  

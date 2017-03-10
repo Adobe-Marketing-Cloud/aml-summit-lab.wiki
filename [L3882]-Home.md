@@ -52,4 +52,4 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 3. [Using Token Replacements in your Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) - adam  
 
-4. [Create an A/B Test Based on the User's Acquisition Source](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Create-an-AB-Test-Based-on-the-User's-Source-of-Acquisition) - steve  
+

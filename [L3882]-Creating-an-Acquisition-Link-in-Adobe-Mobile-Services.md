@@ -76,4 +76,4 @@ You can now see your link in action. Click the **Copy** button next to your new 
 If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the GooglePlay store and and iOS phones will link to the Apple App Store.
 
 ## Next steps
-On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)
+Learn how to use the acquisition link you just created in the [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) lab exercise.

@@ -7,7 +7,8 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 ###Beginner
 1. [Creating a Marketing Link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services)  
-  * Learn how to use Adobe Mobile Services to create a Marketing Link for your app  
+  * Learn how to use Adobe Mobile Services to create a Marketing Link for your app.  
+  * _Estimated time to complete: 10 minutes_  
 
 2. [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking)
   * Learn the minimum required steps in the SDK to report installs from an acquisition link, and simulate an install using the sample app.  
@@ -31,10 +32,12 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * _Estimated time to complete: 10 minutes_ 
 
 3. [Handling Deep Links in the SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Handling-Deep-Links-in-the-SDK)  
-  * Learn how to make your app open special URLs, track click-throughs, and change user experiences with Deep Links
+  * Learn how to make your app open special URLs, track click-throughs, and change user experiences with Deep Links.
   * _Estimated time to complete: 10 minutes_  
 
-4. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - adam & steve  
+4. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking)  
+  * Make your deep links work after acquiring a new user with deferred deep links.  
+  * _Estimated time to complete: 15 minutes_  
 
 5. [Manually Creating Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links)
   * Learn how to create Marketing Links manually or programmatically.

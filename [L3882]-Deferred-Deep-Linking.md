@@ -61,5 +61,6 @@ For this lab, you will need to have completed the labs on [Acquisition Links](ht
 5. In Xcode, run the app.  This will install the app on your Simulator.  Because there was a deferred deep link attached to your acquisition link, your first launch will open directly to the "Select a Destination..." page with the Secret Lounge location selected.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/runButton.png" width="500" />
 
-## Next steps
-On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)
+## Related Documentation
+Learn more about [tracking deferred deep links](https://marketing.adobe.com/resources/help/en_US/mobile/ios/tracking-deep-links.html) or [tracking third party deep links](https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_tracking-3rd-party-deep-deferred-links.html).
+

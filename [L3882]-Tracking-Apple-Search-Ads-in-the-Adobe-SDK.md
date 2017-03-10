@@ -10,10 +10,10 @@ While not required, a basic understanding of [Apple Search Ads](http://searchads
 
 ## Implementation steps
 1. Click on the _SummitMobileLab_ project.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TrackingAppleSearchAds/navProj.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navProj.png" width="400" />
 
 2. Select the _SummitMobileLab_ Target.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TrackingAppleSearchAds/navTarget.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navTarget.png" width="300" />
 
 3. Click the _General_ tab.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TrackingAppleSearchAds/navGeneral.png" width="400" />
@@ -48,6 +48,3 @@ In addition, we will map the following `iad` values into our normal acquisition 
 ## Related Documentation
 For more information on Apple Search Ads, [see their website](http://searchads.apple.com/).  
 For more information on Apple Search Ad integration in the Mobile SDK, [please see the documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_apple-search-ads.html).
-
-## Next steps
-On to [Task 2](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Task-2)

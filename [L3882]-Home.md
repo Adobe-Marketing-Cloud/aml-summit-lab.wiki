@@ -53,7 +53,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 3. [Using Token Replacements in your Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) - adam  
 
 ## Quick Links
-Some of the features we will learn about today don't demo very well on an iOS Simulator.  Check out the [Quick Links](http://bit.ly/2mt3M5X) page from your iOS device to see these links in action.  
+Some of the features we will learn about today don't demo very well on an iOS Simulator.  Check out the [Quick Links](http://bit.ly/2mt3M5X) page from your mobile device to see these links in action.  
 
     http://bit.ly/2mt3M5X
 

@@ -5,7 +5,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 ## Lab Exercises
 
-###Beginner
+### Beginner
 1. [Creating a Marketing Link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services)  
   * Learn how to use Adobe Mobile Services to create a Marketing Link for your app.  
   * _Estimated time to complete: 10 minutes_  
@@ -22,7 +22,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Access your Apple Search Ad data in Analytics by enabling a simple integration in the SDK.  
   * _Estimated time to complete: 5 minutes_  
 
-###Intermediate
+### Intermediate
 1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services)
   * Learn how to create Deep Links that can drive the user's experience in the app.
   * _Estimated time to complete: 10 minutes_ 
@@ -43,7 +43,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Learn how to create Marketing Links manually or programmatically.
   * _Estimated time to complete: 10 minutes_ 
 
-###Advanced
+### Advanced
 1. [Introduction to Universal Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Introduction-to-Universal-Links)  
   * Leverage Universal Links to make your users' experience between mobile web and app content more seamless.
   * _Estimated time to complete: 15 minutes_
@@ -51,5 +51,10 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 2. [App-to-App Acquisition](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - adam  
 
 3. [Using Token Replacements in your Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) - adam  
+
+## Quick Links
+Some of the features we will learn about today don't demo very well on an iOS Simulator.  Check out the [Quick Links](http://bit.ly/2mt3M5X) page from your iOS device to see these links in action.  
+
+    http://bit.ly/2mt3M5X
 
 

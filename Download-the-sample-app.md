@@ -6,6 +6,9 @@
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/proj-folder.jpg)
 
 3. Change the Simulator type to iPhone 7
+
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/download-select-iphone7.jpg)
+
 4. Hit the Run button
 
 The simulator should automatically start and launch the sample app.  If the size of the simulator is too large or too small, you can change the size by pressing **_⌘1_** (largest) to **_⌘5_** (smallest).

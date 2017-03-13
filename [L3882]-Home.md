@@ -50,7 +50,9 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 2. [App-to-App Acquisition](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - adam  
 
-3. [Using Token Replacements in your Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) - adam  
+3. [Using Token Replacements in your Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) 
+  * Learn how to dynamically add context data to your Marketing Links.
+  * _Estimated time to complete: 10 minutes_
 
 ## Quick Links
 Some of the features we will learn about today don't demo very well on an iOS Simulator.  Check out the [Quick Links](http://bit.ly/2mt3M5X) page from your mobile device to see these links in action.  

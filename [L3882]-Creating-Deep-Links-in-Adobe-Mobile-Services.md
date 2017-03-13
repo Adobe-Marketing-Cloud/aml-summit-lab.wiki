@@ -20,11 +20,11 @@ We are going to create a new Marketing Link.
 
 4. On the Marketing Link Destination page, add a path for an iOS app and an Android app:
 
-    ![Setup](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/DeepLinkUI/setup.png?raw=true)
+    ![Setup](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/DeepLinkUI/setup.png?raw=true)
 
 5. Click the ![Square](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/icon_square.png) on the iOS path and from the _Destination Type_ window, select **App Deep Link**. 
 
-    ![ChooseDeep](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/DeepLinkUI/choose-deep.png?raw=true)
+    ![ChooseDeep](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/DeepLinkUI/choose-deep.png?raw=true)
 
 6. You haven't created a deep link yet, so we'll need to do that first. Click **New Deep Link**.
 
@@ -36,17 +36,17 @@ We are going to create a new Marketing Link.
 
     Your form should look something like this:
 
-    ![NewDeep](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/DeepLinkUI/new-deep-link.png?raw=true) 
+    ![NewDeep](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/DeepLinkUI/new-deep-link.png?raw=true) 
 
 8. **Save** and wait for the link to save. Now, select the new Deep Link in the _Choose A Deep Link_ window and hit **Next**.
 
-    ![chooseDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/DeepLinkUI/choose-dest.png?raw=true)
+    ![chooseDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/DeepLinkUI/choose-dest.png?raw=true)
 
 9. Now we will choose the destination to use when the app isn't installed. Choose your iOS app and hit **Save**.
 
 10. Follow steps 5-9 for Android and you should have something link this:
 
-    ![Results](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/DeepLinkUI/results.png?raw=true)
+    ![Results](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/DeepLinkUI/results.png?raw=true)
 
 11. **Save** your new Marketing Link.
 

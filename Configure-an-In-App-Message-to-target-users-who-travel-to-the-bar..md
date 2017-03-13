@@ -1,17 +1,27 @@
 * Click on the Create Message button
 * Click on the Create In-App button
-* Configure the Audience Trigger for  “summit.year equals 2017”
-* Configure the Audience Traits for “Point Of Interest equals Bar”
+* Under the AUDIENCE tab:
+ * Set Trigger for summit year:
+   * First Dropdown: Type "summit.year"
+    * Second Dropdown: "equals" under TEXT
+    * Third Dropdown: Type "2017"
+ * Set Trigger for Location
+   * First Dropdown: Type "a.loc.poi"
+    * Second Dropdown: "equals" under TEXT
+    * Third Dropdown: "Bar"
+
+* Under the EXPERIENCE tab: 
+ * Name – "Welcome to the Bar In-App Message"
+ * Message Type – Select the second option. It should say "Alert" right below it. 
+ * Text
+   * Header: "Welcome to the Bar!"
+    * Content: "Don’t you have a lab or session you should be attending?"
+ * Buttons
+   * Click-Through Button: Type "Yes"
+    * Cancel Button: "Maybe"
+ * Click the Save & Activate button
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/poi-ams.jpg)
-
-* Configure the Experience
- * Name – Welcome to the Bar
- * Message Type – Alert 
- * Title – Welcome to the Bar!
- * Content – Don’t you have a lab or session you should be attending?
- * Cancel Button – Maybe…
- * Click the Save & Activate button
 
 ## Next Steps
 On to [See our new messages in action.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/See-our-new-messages-in-action.)

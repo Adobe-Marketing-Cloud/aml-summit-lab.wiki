@@ -9,4 +9,4 @@ In this exercise, you will:
 * Based on which App Store your app is in, you need to upload the certificates or API keys for each App Store to allow Mobile Services to send push messages to your app on your behalf. 
 
 ## Next steps
-On to [Configure-Push-Services-for-your-app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Push-Services-for-your-app.)
+On to [Upload certs and configure Push Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Upload-certs-and-configure-push-services)

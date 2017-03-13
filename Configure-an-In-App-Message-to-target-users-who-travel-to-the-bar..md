@@ -10,6 +10,8 @@
     * Second Dropdown: "equals" under TEXT
     * Third Dropdown: "Bar"
 
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/inapp-welcometobar-aud.jpg)
+
 * Under the EXPERIENCE tab: 
  * Name – "Welcome to the Bar In-App Message"
  * Message Type – Select the second option. It should say "Alert" right below it. 
@@ -21,7 +23,7 @@
     * Cancel Button: "Maybe"
  * Click the Save & Activate button
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/poi-ams.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/inapp-welcometobar-exp.jpg)
 
 ## Next Steps
 On to [See our new messages in action.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/See-our-new-messages-in-action.)

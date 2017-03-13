@@ -5,7 +5,7 @@
 * Add in our fake points of interest seen below.
 * Click Save.
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/manage-places.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/inapp-ams-poi.jpg)
 
 
 

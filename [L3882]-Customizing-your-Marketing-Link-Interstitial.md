@@ -1,9 +1,9 @@
 # Customizing your Marketing Link Interstitial
 
-## Overview/Objective
+## Objective
 In this exercise, we will introduce Deep Link Interstitials and show how they can be customized to maximize impact.
 
-## Setup/Pre-requisites
+## Pre-requisites
 It will be helpful to have a good basic understanding of how to create a deep link in the Adobe Mobile Services UI.  You can learn more about how to do this by completing the [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) lab exercise.
 
 ## Implementation steps

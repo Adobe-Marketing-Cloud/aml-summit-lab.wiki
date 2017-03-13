@@ -1,11 +1,11 @@
 # Using Token Replacements in your Marketing Links
 
-## Overview/Objective
+## Objective
 For most Acquisition use cases, using static context data is all you need. There are times that you want to provide dynamic context data. For example, let's say you have a search field on your website and you want to know what search values led to the user clicking your Marketing Link.
 
 In this exercise, we will show how you can use a technique called token replacement to send in dynamic context data.
 
-## Setup/Pre-requisites
+## Pre-requisites
 For this exercise, it is helpful to have a good understanding of how Marketing Links work. To learn more about Marketing Links, complete the [lab exercise on creating an acquisition link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services).
 
 ## Implementation steps

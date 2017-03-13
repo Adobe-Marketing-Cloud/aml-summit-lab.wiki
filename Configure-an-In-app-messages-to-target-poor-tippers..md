@@ -2,11 +2,11 @@
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/manage-messages.jpg)
 
-* Click on the Create Message button
+* Click on the Create Message button on top right.
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/create-message.jpg)
 
-* Click on the Create In-App button
+* Click on the Create In-App button.
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/create-in-app.jpg)
 

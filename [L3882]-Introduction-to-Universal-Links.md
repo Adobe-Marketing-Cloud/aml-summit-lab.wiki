@@ -24,52 +24,52 @@ Within the Adobe Mobile ecosystem, Universal Links provide an alternative to usi
 ## Implementation steps
 ### Creating a Universal Link in Adobe Mobile Services
 1. Navigate to the Manage App Settings page.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/navManageAppSettings.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/navManageAppSettings.png" width="300" />
 
 2. In the App Store Apps section, verify you have an App Store App linked.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/settingsAppLinked.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/settingsAppLinked.png" width="300" />
 
 3. Scroll down to the Universal Links and App Links Options section.  Make sure _Universal Links (iOS)_ is selected.  Select your linked app from step 2, and enter in a fake App ID.  
 
         198DA3713B.com.fakeCompany.fakeAppName
   * Note - this App ID is unique per Apple Development Team and App.  It is a combination of your Apple Developer Account Team ID and your app's Bundle ID.  You can learn more your App ID by clicking the _What's my app id?_ link in Mobile Services.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/settingsUniversalLinks.png" width="500" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/settingsUniversalLinks.png" width="500" />
 
 
 4. Hit the _Save_ or _Update_ button (this will be different depending on whether or not an _App ID_ for Universal Links already exists).
 
 5. Navigate to Acquisition -> Marketing Link Builder.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navMarketingLinkBuilder.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navMarketingLinkBuilder.png" width="300" />
 
 6. Click the _Create New_ button.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/linksCreateNew.png" width="200" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/linksCreateNew.png" width="200" />
 
 7. Enter in values for the _Marketing Link Name_ and _Unique Tracking Code_ fields.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/editLinkRequiredFields.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/editLinkRequiredFields.png" width="400" />
 
 8. Ensure that under the _Marketing Link Options_ section, _Use Universal Links or App Links_ is selected.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/editLinkUseUniversalLinks.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/editLinkUseUniversalLinks.png" width="400" />
 
 9. Click the _Next_ button at the bottom of the page.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/editLinkNext.png" width="200" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/editLinkNext.png" width="200" />
 
 10. Click the Square on the far right of the screen to _Choose a Destination Type_.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/destChooseType.png" width="800" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/destChooseType.png" width="800" />
 
 11. Select _Web Link_.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/destWebLink.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/destWebLink.png" width="400" />
 
 12. Choose your existing _Web Link_ from the list and hit the _Save_ button.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/destChooseWebLink.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/destChooseWebLink.png" width="400" />
 
 13. Hit the _Save_ button to finish creating your Universal Link.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/destSaveLink.png" width="200" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/destSaveLink.png" width="200" />
 
 14. On the Marketing Links page, find the row for the new Universal Link you just created.  Click _Copy_ under the _Link_ column.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/linksCopy.png" width="800" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/linksCopy.png" width="800" />
 
 15. Click the _Copy Link_ button.  The resulting URL will have a prefix that looks similar to this: `https://58a4c3f69375ff58dc59dcfd.c00.adobe.com/`.  This is a special endpoint that we will need to use later when configuring our app to handle Universal Links.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/linksUrl.png" width="500" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/linksUrl.png" width="500" />
 
 16. Open a new tab in your Chrome browser, and paste the link.  Hit enter.  Because your computer does not have this app installed, you will be taken to the Web Link.  
 
@@ -81,19 +81,19 @@ If you had an app in the App Store that matched the AppID we used in step 3 abov
 The following part of this lab exercise requires a paid Apple Developer account which is unavailable on the lab machines.  The following steps are shown for informational purposes only, and need not be completed by lab attendees.
 
 1. In Xcode, select the _SummitMobileLab_ project.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navProj.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navProj.png" width="400" />
 
 2. Select the _SummitMobileLab_ target.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navTarget.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navTarget.png" width="300" />
 
 3. Select the _Capabilities_ tab.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/navCapabilities.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/navCapabilities.png" width="400" />
 
 4. Scroll down to _Associated Domains_ and toggle it on.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/navAssociatedDomains.png" width="800" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/navAssociatedDomains.png" width="800" />
 
 5. Add an entry in the _Domains_ list for our Universal link prefix we made in the Mobile Services UI.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/IntroductionToUniversalLinks/appDomains.png" width="800" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/appDomains.png" width="800" />
 
 ## Related Documentation
 Learn more about [Tracking Deep Links](https://marketing.adobe.com/resources/help/en_US/mobile/ios/tracking-deep-links.html) in the Adobe SDK or more about Universal Links in [Apple's documentation on Universal Links](https://developer.apple.com/library/content/documentation/General/Conceptual/AppSearch/UniversalLinks.html).

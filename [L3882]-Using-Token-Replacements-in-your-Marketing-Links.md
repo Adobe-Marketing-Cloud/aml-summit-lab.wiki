@@ -28,7 +28,7 @@ One of the easiest way to illustrate how this works is to use a simple _Web Link
 
   Here is what our completed form looks like:
 
-    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TokenReplace/LinkDest.png?raw=true)
+    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TokenReplace/LinkDest.png?raw=true)
 
 5. Save!
 
@@ -44,11 +44,11 @@ Now we are going to show how you can replace the _search_ value directly in the 
 
 4. Now, click the _Add Tracking Context Data_ button:
 
-    ![ContextData](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TokenReplace/AddTrackingContext.jpg?raw=true)
+    ![ContextData](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TokenReplace/AddTrackingContext.jpg?raw=true)
 
 5. In the popup, enter _search_ for the **Key** and what ever you'd like in the **Value** field:
 
-    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TokenReplace/ContextModal.png?raw=true)
+    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TokenReplace/ContextModal.png?raw=true)
 
 6. **Save** and then click **Next** at the bottom of the form.
 

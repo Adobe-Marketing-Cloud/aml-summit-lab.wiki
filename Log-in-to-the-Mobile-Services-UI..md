@@ -4,8 +4,8 @@
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/Sign-in-with-Adobe-id.jpg)
 
-* Enter the user name  into the Username field.
-* Enter the password into the Password field.
+* Enter the user name, as on the printout provided to you, into the Username field.
+* Enter the password, as on the printout provided to you, into the Password field.
 
 * Once you have logged in, select your assigned app from the app dropdown.
 

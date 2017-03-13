@@ -10,28 +10,28 @@ While not required, a basic understanding of [Apple Search Ads](http://searchads
 
 ## Implementation steps
 1. Click on the _SummitMobileLab_ project.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navProj.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navProj.png" width="400" />
 
 2. Select the _SummitMobileLab_ Target.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/navTarget.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navTarget.png" width="300" />
 
 3. Click the _General_ tab.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TrackingAppleSearchAds/navGeneral.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TrackingAppleSearchAds/navGeneral.png" width="400" />
 
 4. Click the + button in the section titled _Linked Frameworks and Libraries_.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TrackingAppleSearchAds/navFrameworksAndLibs.png" width="600" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TrackingAppleSearchAds/navFrameworksAndLibs.png" width="600" />
 
 5. Select _iAd.framework_ and hit the _Add_ button.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TrackingAppleSearchAds/iAdFramework.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TrackingAppleSearchAds/iAdFramework.png" width="400" />
 
 6. Delete the _SummitMobileLab_ app from your iOS Simulator.
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/deleteApp.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/deleteApp.png" width="300" />
 
 7. Run the app.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/Shared/runButton.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/runButton.png" width="400" />
 
 8. Verify in the console log in Xcode that your app has received Apple Search Ad attribution data.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3882/wiki-images/L3882/TrackingAppleSearchAds/console.png" width="800" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TrackingAppleSearchAds/console.png" width="800" />
 
 **Note** - Apple Search Ad data is available to you programmatically via `ADBMobileDataEventAcquisitionLaunch` and `ADBMobileDataEventAcquisitionInstall` events.  For more information about getting access to your acquisition data at runtime, see the lab exercise on [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App).
 

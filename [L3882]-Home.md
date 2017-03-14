@@ -5,7 +5,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 
 ## Adobe Summit Lab Exercises
 
-###Drive users to the app store and track post-install activity
+### Drive users to the app store and track post-install activity
 1. [Create marketing links to the app store](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services) - These basic links can automatically route the user to either the Apple App Store or to the Google Play store depending. Adobe ties app installs and post-install activity to marketing links which gives marketers visibility into how their paid, owned, and earned media campaigns are performing.
   * Learn how to use Adobe Mobile Services to create a Marketing Link for your app.  
   * _Estimated time to complete: 10 minutes_  
@@ -18,13 +18,13 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Learn how to create Marketing Links manually or programmatically.
   * _Estimated time to complete: 10 minutes_ 
 
-###Use acquired context to show custom offers to a user
+### Use acquired context to show custom offers to a user
 1. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) - Getting users in the app and tracking how they behave over time is a great first step. Showing them relevant content or offers based on their acquired context is where marketers can really start to engage with and retain their loyal users. For instance, you may wish to give users who click on an email app install promotion a special in-app offer to reward loyalty.
 
   * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.
   * _Estimated time to complete: 10 minutes_  
 
-###Route users to app functionality and content
+### Route users to app functionality and content
 1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - Just like the web, your users are looking for relevant content and functionality. Routing them to the exact spot in the app they want to be saves them time, churn, and effort. With deep links - you can do just that and track it all to know which deep links are giving you the most bang for the buck.
   * Learn how to create Deep Links that can drive the user's experience in the app.
   * _Estimated time to complete: 10 minutes_ 
@@ -38,7 +38,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Learn how to dynamically add context data to your Marketing Links.
   * _Estimated time to complete: 10 minutes_
 
-###Intelligently track & route users to your app, the app store, or the web depending on context
+### Intelligently track & route users to your app, the app store, or the web depending on context
 1. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial)
   * Learn how a Custom Interstitial can route new users to the app store and existing users to your app.
   * _Estimated time to complete: 10 minutes_ 

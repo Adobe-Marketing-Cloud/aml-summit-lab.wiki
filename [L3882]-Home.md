@@ -34,7 +34,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 3. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - When you know that a first time user is really interested in a particular feature or piece of content in your app, use deferred deep linking to get them there. The user will be routed to download the app and then taken straight to the relevant app screen instead of seeing the generic first screen of the app. Increase retention by giving your users what they're looking for without making them work for it.
   * Make your deep links work after acquiring a new user with deferred deep links.  
   * _Estimated time to complete: 15 minutes_  
-4. [Provide placeholders & tokens for tracking or destinations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) 
+4. [Provide placeholders & tokens for tracking or destinations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) - Marketing links created in the UI can have tokens or placeholders. This is particularly helpful when you've got one flow, but just need to change the some tracking data or destinations depending on user context. Tokens can be replaced, just-in-time, when the links are embedded, saving marketers time and effort.
   * Learn how to dynamically add context data to your Marketing Links.
   * _Estimated time to complete: 10 minutes_
 

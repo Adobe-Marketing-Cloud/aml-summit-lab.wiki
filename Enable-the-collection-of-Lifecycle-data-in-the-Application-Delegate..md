@@ -1,10 +1,10 @@
 * In the "aml-summit-lab" you just downloaded, open SummitMobileLab.xcodeproj
 
-![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg)
 
 * Navigate to AppDelegate.m located within the SummitMobileLab2016 folder in Xcode.
 
-![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg)
 
 * Import the ADBMobile.h header file (~line 17)
 ```Objective-C

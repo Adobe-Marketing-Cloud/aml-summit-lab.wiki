@@ -24,7 +24,7 @@ Within the Adobe Mobile ecosystem, Universal Links provide an alternative to usi
 ## Implementation steps
 ### Creating a Universal Link in Adobe Mobile Services
 1. Navigate to the Manage App Settings page.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/navManageAppSettings.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navManageAppSettings.png" width="300" />
 
 2. In the App Store Apps section, verify you have an App Store App linked.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/IntroductionToUniversalLinks/settingsAppLinked.png" width="300" />

@@ -29,7 +29,7 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 
 ### Use acquisition data to target a specific audience
 1. Navigate to _TipDriverViewController.m_  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/AccessingAcquisitionDataInApp/navTipDriver.png" width="300" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navTipDriver.png" width="300" />
 
 2. Let's show a coupon for a free drink to users acquired from our acquisition campaign.  In the `viewWillAppear:` method, modify the `trackState:data:` call to include the destination and acquisition source in contextData.
 

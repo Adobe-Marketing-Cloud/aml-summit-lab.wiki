@@ -23,5 +23,8 @@
   * Messaging Reporting.
 
 ###Advanced Lessons
-* [Sharing data using postbacks](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Postbacks---Setup)
+* [Sharing data using postback messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Postbacks---Setup)
+ * Configure postback messages.
+  * Update the app to trigger postback.
+  * Verify the postback url
 * Using custom payload 

@@ -18,21 +18,21 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Learn how to create Marketing Links manually or programmatically.
   * _Estimated time to complete: 10 minutes_ 
 
-4. [How to track cross-app promotions (PLACEHOLDER delete: app-to-app)](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - Setting up and tracking cross-app promotions can be vital to marketers looking to understand how to best leverage marketing effort. Adobe provides simple in-app methods to seamlessly drive and track cross-app promotions. adam  
+4. [How to track cross-app promotions (PLACEHOLDER delete: app-to-app)](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - Setting up and tracking cross-app promotions can be vital to marketers looking to understand how to best leverage marketing effort. Adobe provides simple in-app methods to seamlessly drive and track cross-app promotions. **adam ** 
 
 ###Use acquired context to show custom offers to a user
-1. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)  
+1. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) - Getting users in the app and tracking how they behave over time is a great first step. Showing them relevant content or offers based on their acquired context is where marketers can really start to engage with and retain their loyal users. For instance, you may wish to give users who click on an email app install promotion a special in-app offer to reward loyalty.
   * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.
   * _Estimated time to complete: 10 minutes_  
 
 ###Route users to app content with or without your app installed
-1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services)
+1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - Just like the web, your users are looking for relevant content and functionality. Routing them to the exact spot in the app they want to be saves them time, churn, and effort. With deep links - you can do just that and track it all to know which deep links are giving you the most bang for the buck.
   * Learn how to create Deep Links that can drive the user's experience in the app.
   * _Estimated time to complete: 10 minutes_ 
-2. [Handling Deep Links in the SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Handling-Deep-Links-in-the-SDK)  
+2. [Handling Deep Links in the SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Handling-Deep-Links-in-the-SDK) - Once your app is configured for deep linking, the Adobe SDK needs a little more information before it can start tracking context around deep links.  
   * Learn how to make your app open special URLs, track click-throughs, and change user experiences with Deep Links.
   * _Estimated time to complete: 10 minutes_
-3. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking)  
+3. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking) - When you know that a first time user is really interested in a particular feature or piece of content in your app, use deferred deep linking to get them there. The user will be routed to download the app and then taken straight to the relevant app screen instead of seeing the generic first screen of the app. Increase retention by giving your users what they're looking for without making them work for it.
   * Make your deep links work after acquiring a new user with deferred deep links.  
   * _Estimated time to complete: 15 minutes_  
 4. [Provide placeholders & tokens for tracking or destinations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) 

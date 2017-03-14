@@ -18,10 +18,9 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Learn how to create Marketing Links manually or programmatically.
   * _Estimated time to complete: 10 minutes_ 
 
-4. [How to track cross-app promotions (PLACEHOLDER delete: app-to-app)](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - Setting up and tracking cross-app promotions can be vital to marketers looking to understand how to best leverage marketing effort. Adobe provides simple in-app methods to seamlessly drive and track cross-app promotions. **adam ** 
-
 ###Use acquired context to show custom offers to a user
 1. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) - Getting users in the app and tracking how they behave over time is a great first step. Showing them relevant content or offers based on their acquired context is where marketers can really start to engage with and retain their loyal users. For instance, you may wish to give users who click on an email app install promotion a special in-app offer to reward loyalty.
+
   * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.
   * _Estimated time to complete: 10 minutes_  
 
@@ -47,8 +46,10 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Leverage Universal Links to make your users' experience between mobile web and app content more seamless.
   * _Estimated time to complete: 15 minutes_
 
-### How to track paid promotional campaigns
-1. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK)
+### Further Reading
+1. [How to track cross-app promotions (PLACEHOLDER delete: app-to-app)](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - Setting up and tracking cross-app promotions can be vital to marketers looking to understand how to best leverage marketing effort. Adobe provides simple in-app methods to seamlessly drive and track cross-app promotions. **adam ** 
+
+2. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK)
   * Access your Apple Search Ad data in Analytics by enabling a simple integration in the SDK.  
   * _Estimated time to complete: 5 minutes_ 
 

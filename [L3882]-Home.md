@@ -14,13 +14,11 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Learn the minimum required steps in the SDK to report installs from an acquisition link, and simulate an install using the sample app.  
   * _Estimated time to complete: 10 minutes_
 
-3. [Build marketing links manually, out of the UI](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links)
+3. [Build marketing links manually, out of the UI](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links) - In many circumstances, marketers may need to create marketing links en masse (for a large number of marketing campaigns, seasonal promotions, etc.) or simply need someone else without UI access to build these (for media agencies, vendors, etc.). In such instances, use Adobe's simple recipe to build marketing links outside of the UI.
   * Learn how to create Marketing Links manually or programmatically.
   * _Estimated time to complete: 10 minutes_ 
-4. [Using Token Replacements in your Marketing Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) 
-  * Learn how to dynamically add context data to your Marketing Links.
-  * _Estimated time to complete: 10 minutes_
-5. [How to track cross-app promotions (PLACEHOLDER delete: app-to-app)](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - adam  
+
+4. [How to track cross-app promotions (PLACEHOLDER delete: app-to-app)](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - Setting up and tracking cross-app promotions can be vital to marketers looking to understand how to best leverage marketing effort. Adobe provides simple in-app methods to seamlessly drive and track cross-app promotions. adam  
 
 ###Use acquired context to show custom offers to a user
 1. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)  
@@ -37,6 +35,9 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 3. [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking)  
   * Make your deep links work after acquiring a new user with deferred deep links.  
   * _Estimated time to complete: 15 minutes_  
+4. [Provide placeholders & tokens for tracking or destinations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Using-Token-Replacements-in-your-Marketing-Links) 
+  * Learn how to dynamically add context data to your Marketing Links.
+  * _Estimated time to complete: 10 minutes_
 
 ###Intelligently track & route users to your app, the app store, or the web depending on context
 1. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial)

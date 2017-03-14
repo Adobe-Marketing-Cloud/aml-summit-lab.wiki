@@ -1,6 +1,6 @@
 * Navigate to AppDelegate.m located within the SummitMobileLab2016 folder in Xcode.
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/app-delegate.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg)
 
 * Register for remote notifications (~line 40)
 ``` Objective-c

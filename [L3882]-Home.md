@@ -20,6 +20,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 ### Use acquired context to show custom offers to a user  
 
 1. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) - Getting users in the app and tracking how they behave over time is a great first step. Showing them relevant content or offers based on their acquired context is where marketers can really start to engage with and retain their loyal users. For instance, you may wish to give users who click on an email app install promotion a special in-app offer to reward loyalty.  
+
     * _Estimated time to complete: 10 minutes_  
 
 ### Route users to app functionality and content

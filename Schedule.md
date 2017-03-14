@@ -5,3 +5,6 @@ The Schedule section has two options for when the push message will be sent. You
 * You should see the Save & Send button on the top right, click that to send the push message!
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-msg-schedule.jpg)
+
+## Next steps
+On to [Push Reporting.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93--Experience)

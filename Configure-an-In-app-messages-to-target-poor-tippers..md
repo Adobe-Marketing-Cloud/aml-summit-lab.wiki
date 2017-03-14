@@ -1,14 +1,14 @@
 * Navigate to the Manage Messages page under the Messaging menu
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/manage-messages.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/msging-manage.jpg)
 
 * Click on the Create Message button on top right.
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/create-message.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/create-message.jpg)
 
 * Click on the Create In-App button.
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/create-in-app.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/createMsg.jpg)
 
 * Under the "AUDIENCE" tab, set the following:
  * View: Always 

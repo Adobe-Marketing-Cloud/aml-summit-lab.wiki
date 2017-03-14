@@ -23,5 +23,5 @@
   * Messaging Reporting.
 
 ###Advanced Lessons
-* [Sharing data using postbacks]()
+* [Sharing data using postbacks](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Postbacks---Setup)
 * Using custom payload 

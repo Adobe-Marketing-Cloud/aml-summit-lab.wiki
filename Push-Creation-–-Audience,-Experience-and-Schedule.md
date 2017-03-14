@@ -21,4 +21,4 @@ Some further explanation on options:
   * Custom Segments: A custom segment builder that uses metrics and variables from your current report suite to build out a custom segment for this push message.
 
 ## Next steps
-On to [Push Reporting.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93--Experience)
+On to [Experience](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93--Experience)

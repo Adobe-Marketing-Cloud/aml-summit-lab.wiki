@@ -1,6 +1,6 @@
 # Creating an Acquisition Link in Adobe Mobile Services
 
-## Overview/Objective
+## Objective
 In this exercise, we will use the Adobe Mobile Services UI to set up your app for acquisition link tracking. We will then show the process for creating a simple Marketing Link.
 
 ## Setup

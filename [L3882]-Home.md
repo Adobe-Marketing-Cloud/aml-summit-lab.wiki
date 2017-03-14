@@ -11,6 +11,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 These basic links can automatically route the user to either the Apple App Store or to the Google Play store depending. Adobe ties app installs and post-install activity to marketing links which gives marketers visibility into how their paid, owned, and earned media campaigns are performing.
   * Learn how to use Adobe Mobile Services to create a Marketing Link for your app.  
   * _Estimated time to complete: 10 minutes_  
+
 2. [Set up tracking for marketing links ](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking)
 
 After creating and publishing marketing links, the app needs to be configured to track users arriving from app stores through these links. Adobe provides an easy-to-install SDK that sits in your app to provide tracking for all of your marketing links.

@@ -13,7 +13,7 @@ In order to implement App-to-App acquisition, you need to have two apps.  You al
 
 ### Identify the App ID for your destination app  
 
-1. Navigate to Manage App Settings in Adobe Mobile Services for your destination app (i.e. - the app you're linking to).  
+1. Navigate to Manage App Settings in Adobe Mobile Services for your _destination app_.  
   * Note - your destination app must be enabled for acquisition.  If it is not, enable acquisition and save changes in your app settings.
 
 2. Scroll down to the _SDK Acquisition Options_ section, and click on the _More Details_ link.  

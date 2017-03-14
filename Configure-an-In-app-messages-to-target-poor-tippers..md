@@ -21,7 +21,7 @@
     * Second drop down: Select "equals" under "Text" header.
     * Type "0".
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/no-tipper-config.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-NoTip-aud.jpg)
 
 * Under the "EXPERIENCE" tab (next to AUDIENCE)
  * Name – "Y U No Tip In App Message"?
@@ -39,8 +39,7 @@
     * Custom Link: "http://bfy.tw/4Y83"
     * Cancel Button: "Sorry, let me try again...."
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/inapp-ams-experience.jpg)
-
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-welcometobar-exp.jpg)
 
 * Click the Save & Activate button on top right
 

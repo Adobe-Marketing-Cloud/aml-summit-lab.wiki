@@ -18,13 +18,13 @@ In order to implement App-to-App acquisition, you need to have two apps.  You al
 
 2. Scroll down to the _SDK Acquisition Options_ section, and click on the _More Details_ link.  
 
-3. The App ID for your app is the part of the _Manual URL Path_ that comes after `https://c00.adobe.com/v3/`.  For example, if the value for your _Manual URL Path_ is:  
+3. The App ID for your app is the part of the _Manual URL Path_ that comes after `https://c00.adobe.com/v3/`.  For example:  
 
-        https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e  
-The App ID for this app is:  
-
+        // Manual URL Path
+        https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e
+        
+        // App ID
         799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e  
-
 We will use this value in the SDK when we start the acquisition process.  
 
 ### In your source app, begin the acquisition process and navigate your user to your target app  

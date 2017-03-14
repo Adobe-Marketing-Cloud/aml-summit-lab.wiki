@@ -13,4 +13,4 @@
 
 
 ## Next Steps
-On To [Configure Points of Interest for your app.] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Points-of-Interest-for-your-app.)
+On To [Configure Points of Interest for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Points-of-Interest-for-your-app.)

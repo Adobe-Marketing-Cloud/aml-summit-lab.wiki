@@ -24,7 +24,7 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.
   * _Estimated time to complete: 10 minutes_  
 
-###Route users to app content with or without your app installed
+###Route users to app functionality and content
 1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - Just like the web, your users are looking for relevant content and functionality. Routing them to the exact spot in the app they want to be saves them time, churn, and effort. With deep links - you can do just that and track it all to know which deep links are giving you the most bang for the buck.
   * Learn how to create Deep Links that can drive the user's experience in the app.
   * _Estimated time to complete: 10 minutes_ 

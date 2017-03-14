@@ -14,8 +14,8 @@ In order to implement App-to-App acquisition, you need to have two apps.  You al
 ### Identify the App ID for your destination app  
 
 1. Navigate to Manage App Settings in Adobe Mobile Services for your _destination app_.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navManageAppSettings.png" width="300" />
     * Note - your destination app must be enabled for acquisition.  If it is not, enable acquisition and save changes in your app settings.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navManageAppSettings.png" width="300" />
 
 2. Scroll down to the _SDK Acquisition Options_ section, and click on the _More Details_ link.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/AppToApp/acquisitionMoreDetails.png" width="400" />

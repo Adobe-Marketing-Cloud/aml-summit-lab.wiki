@@ -39,7 +39,7 @@
     * Custom Link: "http://bfy.tw/4Y83"
     * Cancel Button: "Sorry, let me try again...."
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-welcometobar-exp.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-ams-experience.jpg)
 
 * Click the Save & Activate button on top right
 

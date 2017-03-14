@@ -25,6 +25,7 @@ In order to implement App-to-App acquisition, you need to have two apps.  You al
         
         // App ID
         799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e  
+
 We will use this value in the SDK when we start the acquisition process.  
 
 ### In your source app, begin the acquisition process and navigate your user to your target app  

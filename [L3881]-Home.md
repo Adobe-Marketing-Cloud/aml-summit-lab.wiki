@@ -27,4 +27,3 @@
  * Configure postback messages.
   * Update the app to trigger postback.
   * Verify the postback url
-* Using custom payload 

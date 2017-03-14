@@ -2,7 +2,8 @@
 
 Throughout the lab, you can navigate back to your lab's home page by using the sidebar on the right of the page.
 
-<hr>
+***
+
 **L3881 - Increase mobile app engagement with messaging and location data**  
 _Wednesday, Mar 22, 2:00 PM - 3:30 PM_  
 [Go to L3881 Home Page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Home)
@@ -15,7 +16,8 @@ In this session:
 * Use Adobe Mobile Services to create and send push notifications and in-app messages, including local notifications, full screen messages, and alert messages
 * Implement location tracking, and use location triggers to send mobile messages
 
-<hr>
+***
+
 **L3882 - Drive mobile app acquisition and retention through Adobe Mobile Services**  
 _Thursday, Mar 23, 10:00 AM - 11:30 AM (Murano 3306)_  
 [Go to L3882 Home Page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Home)

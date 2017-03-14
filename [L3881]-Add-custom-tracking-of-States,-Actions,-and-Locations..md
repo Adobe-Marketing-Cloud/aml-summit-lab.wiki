@@ -1,5 +1,5 @@
 * Navigate to TipDriverViewController.m located within the ViewControllers folder
-![] (https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/trip-vc.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/trip-vc.jpg)
 
 * Import the ADBMobile.h header file (~line 20)
 ``` Objective-c

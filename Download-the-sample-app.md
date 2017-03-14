@@ -3,11 +3,11 @@
 2) Open the zip file and double-click on SummitMobileLab.xcodeproj.  This will launch Xcode and open our sample app
   * You may be asked if you want to trust the project since it is downloaded from the internet.  If prompted hit the "Open" button
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/proj-folder.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg)
 
 3. Change the Simulator type to iPhone 7
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/L3881/wiki-images/download-select-iphone7.jpg)
+![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/simulator-selector.jpg)
 
 4. Hit the Run button
 

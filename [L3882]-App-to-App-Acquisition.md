@@ -28,7 +28,16 @@ In order to implement App-to-App acquisition, you need to have two apps.  You al
 
 ### In your source app, begin the acquisition process and navigate your user to your target app  
 
-1. 
+1. In Xcode, navigate to _TipDriverViewController.m_.  
+
+2. The app already has a button set up to handle our link.  We just need to make sure it shows when we want it to, and implement its functionality.  First, add code to the `updateTextForLabels` method to show our button only when users go to the _Casino_.  
+
+        _btnBeardcons.hidden = ![_user.trip.destination.name isEqualToString:@"Casino"];
+
+3. At the bottom of the page, implement the `linkToBeardcons:` method.  This code will kick off the acquisition process for this user and link them directly to your app in the App Store.  
+  * Note - this is where we need to use the App ID for the _destination app_.
+
+        
 
 ## Run It
 Let them see their work in action.  This may include running something in the simulator, clicking on a deeplink to see the redirect work properly, or verifying a change in AMS.

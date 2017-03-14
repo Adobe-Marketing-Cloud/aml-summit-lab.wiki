@@ -20,6 +20,10 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * _Estimated time to complete: 10 minutes_
 5. [How to track cross-app promotions (PLACEHOLDER delete: app-to-app)](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-App-to-App-Acquisition) - adam  
 
+###Use acquired context to show custom offers to a user
+1. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)  
+  * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.
+  * _Estimated time to complete: 10 minutes_  
 
 ###Route users to app content with or without your app installed
 1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services)
@@ -32,24 +36,18 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
   * Make your deep links work after acquiring a new user with deferred deep links.  
   * _Estimated time to complete: 15 minutes_  
 
-
-2. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial)
+###Intelligently track & route users to your app, the app store, or the web depending on context
+1. [Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial)
   * Learn how a Custom Interstitial can route new users to the app store and existing users to your app.
   * _Estimated time to complete: 10 minutes_ 
-
+2. [Introduction to Universal Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Introduction-to-Universal-Links)  
+  * Leverage Universal Links to make your users' experience between mobile web and app content more seamless.
+  * _Estimated time to complete: 15 minutes_
 
 ### How to track paid promotional campaigns
 1. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK)
   * Access your Apple Search Ad data in Analytics by enabling a simple integration in the SDK.  
-  * _Estimated time to complete: 5 minutes_  
-2. [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App)  
-  * Get access to your users' acquisition data and give them a special offer based on which campaign was used to acquire them.
-  * _Estimated time to complete: 10 minutes_  
-
-### Advanced
-1. [Introduction to Universal Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Introduction-to-Universal-Links)  
-  * Leverage Universal Links to make your users' experience between mobile web and app content more seamless.
-  * _Estimated time to complete: 15 minutes_
+  * _Estimated time to complete: 5 minutes_ 
 
 ## Quick Links
 Some of the features we will learn about today don't demo very well on an iOS Simulator.  Check out the [Quick Links](http://bit.ly/2mt3M5X) page from your mobile device to see these links in action.  

@@ -25,7 +25,7 @@
 
 2. [Create and send a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message) (10 mins) - Use AMS to send push messages to specific users.
 
-3. [Use the payload options to customize the message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages) (10 mins) - Use AMS to send push messages with custom payload.
+3. [Customize the experience Use the payload options to customize the message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages) (10 mins) - Use AMS to send push messages with custom payload.
 
 ### Analyze message performance
 1. Use out of the box reports 
@@ -34,5 +34,5 @@
 1. [Reporting Data for Messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use AMS to see reports on how effective messages are for push and in-app messages.
 
 ### Using Postbacks to share data
-
+This would need to be the Open URL
 1. [Sharing data using Postbacks](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Postbacks---Setup) (10 mins) - Use AMS to configure Postbacks and trigger on user actions to share data.

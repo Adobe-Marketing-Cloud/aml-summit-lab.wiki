@@ -13,7 +13,10 @@
 #import "ADBMobile.h"
 ```
 
-3. Add tracking of the Tip Driver screen (~line 31)
+3. Add tracking of the Tip Driver view (~line 31)
+     * The trackState method will record that the user visited the "Tip Driver" view
+     * The trackLocation method will record that the user's location at the time they viewed the "Tip Driver" view
+
 ```Objective-C
 - (void) viewWillAppear:(BOOL)animated {
 	/* Adobe Analytics
@@ -22,6 +25,7 @@
 	 * 2. track the location of the user after they arrive
 	 */
 	[ADBMobile trackState:@"Tip Driver" data:nil];
+        [ADBMobile trackLocation:_user.trip.destination.location data:@{@"summit.year":@"2017"}];
 	
 	// update the labels in our UI
 	[self updateTextForLabels];
@@ -33,6 +37,8 @@
 ```
 
 4. Add tracking to report the tip amount by a user (~line 51)
+     * The trackAction method will record what the user tip amount
+
 ```Objective-C
 - (IBAction) setTipAmount:(id)sender {
 	UISegmentedControl *segment = (UISegmentedControl *)sender;

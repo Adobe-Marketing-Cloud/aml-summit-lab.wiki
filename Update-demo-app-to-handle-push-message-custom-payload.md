@@ -61,4 +61,4 @@
 
 
 ### Next Steps
-[Configure custom payload in Push Message]()
+[Configure custom payload in Push Message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Configure-custom-payload-in-push-message)

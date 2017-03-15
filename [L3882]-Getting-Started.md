@@ -22,6 +22,6 @@ The login screen does not do any actual authentication, and you can simply press
 
 
 ## Log in to Adobe Mobile Services
-The exercises in this lab will require access to [Adobe Mobile Services](https://mobilemarketing.adobe.com/)  and utilize an existing sample app.  Please log in with the credentials provided at your lab station and ensure you have access to your designated app.
+The exercises in this lab will require access to [Adobe Mobile Services](https://mobilemarketing.adobe.com/)  and utilize an existing sample app.  Please log in with the credentials provided at your lab station and ensure you have access to your designated app.  Your user will have access to Lab App with the same number as that used in your login.  For example, if you log in with _user+38@email.com_, you will have access to _Lab App 38_
 
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/GettingStarted/amsLogin.png" width="400" />

@@ -1,5 +1,6 @@
 ### Overview
-In this section, we'll see how we can setup a push message to also have some custom content. For the purposes of this demo, we'll send the push message with a color value. We'll then update the app to read the color value and change the color of the user profile text to the color received.
+In this section, we'll see how we can setup a push message to also have some custom content. For the purposes of this demo, we'll configure a push message with a color value in the payload. We'll then update the app to read this color value once it receives the push message. It'd then change the color of the user profile (name and password) text to the color received.
 
 ### Next Step
+[Update the app to handle custom payload]()
 [Configure custom payload in Push Message]()

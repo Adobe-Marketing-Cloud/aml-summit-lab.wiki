@@ -48,7 +48,7 @@ In the `application:openURL:options:` method, copy in the following code:
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/HandlingDeepLinksInTheSDK/navProfileViewController.png" width="300" />
 
 4. Prior to performing the navigation to the page where the user would normally select their destination, we will detect if our user launched the app from clicking through a deep link.  If they did, we will pre-select the Secret Lounge as their destination.  
-Copy the following code into the _prepareForSegue:sender:_ method:  
+Copy the following code into the `prepareForSegue:sender:` method:  
 
         // if this is from our deeplink, set the destination to the secret lounge
         if ([sender respondsToSelector:@selector(isEqualToString:)] && [sender isEqualToString:@"deeplink"]) {
@@ -59,7 +59,7 @@ Copy the following code into the _prepareForSegue:sender:_ method:
 5. Navigate to _MapViewController.m_  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/HandlingDeepLinksInTheSDK/navMapViewController.png" width="300" />
 
-6. If the users has opened the app via a deep link, we should show the hidden area on our map.  Add code that checks for a secret offer if the _checkForSecretOffer:_ method:
+6. If the users has opened the app via a deep link, we should show the hidden area on our map.  Add code that checks for a secret offer if the `checkForSecretOffer:` method:
 
         // only show secret lounge if they opened from a deeplink
         [_btnSecretLounge setHidden:![AppDelegate hasSpecialOffer]];

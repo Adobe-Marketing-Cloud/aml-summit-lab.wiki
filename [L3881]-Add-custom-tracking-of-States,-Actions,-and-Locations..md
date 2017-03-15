@@ -1,9 +1,9 @@
-* Navigate to TipDriverViewController.m located within the ViewControllers folder
+1. Navigate to TipDriverViewController.m located within the ViewControllers folder.
+    * We are going to add some Analytics tracking calls to send information about user activities.
+    * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/trip-vc.jpg" height="400" />
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/trip-vc.jpg)
-
-* Import the ADBMobile.h header file (~line 20)
-``` Objective-c
+2. Import the ADBMobile.h header file (~line 20)
+```Objective-C
 #import "TipDriverViewController.h"
 #import "MapViewController.h"
 #import "Trip.h"
@@ -12,8 +12,9 @@
 #import "TransportationMode.h"
 #import "ADBMobile.h"
 ```
-* Add tracking of the Tip Driver screen and track the location of the user’s destination (~line 31)
-``` Objective-c
+
+3. Add tracking of the Tip Driver screen (~line 31)
+```Objective-C
 - (void) viewWillAppear:(BOOL)animated {
 	/* Adobe Analytics
 	 *
@@ -21,8 +22,6 @@
 	 * 2. track the location of the user after they arrive
 	 */
 	[ADBMobile trackState:@"Tip Driver" data:nil];
-	[ADBMobile trackLocation:_user.trip.destination.location data:@{@"summit.year":@"2017"}];
-	
 	
 	// update the labels in our UI
 	[self updateTextForLabels];
@@ -32,8 +31,9 @@
 }
 
 ```
-* Add tracking to collect when the user selects a tip amount (~line 51)
-``` Objective-c
+
+4. Add tracking to report the tip amount by a user (~line 51)
+```Objective-C
 - (IBAction) setTipAmount:(id)sender {
 	UISegmentedControl *segment = (UISegmentedControl *)sender;
 	NSString *tipAmount = [segment titleForSegmentAtIndex:segment.selectedSegmentIndex];

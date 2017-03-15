@@ -15,9 +15,9 @@
 
 ### Use tracked data to set up In-App Messaging automation
 
-1. [Send in-app messages to users based on their tracked usage behavior](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-app-messages-to-target-poor-tippers.) (10 mins) - Making use of Analytics calls, target users that have taken specific actions within your app to provide them messages to help with re-engagement, promotions etc
+1. [Send in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-app-messages-to-target-poor-tippers.) (10 mins) - Making use of Analytics calls, target users that have taken specific actions within your app to provide them messages to help with re-engagement, promotions etc
 
-2. [Use location data to increase personalization of in-app messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.) (10 mins) - Using Location data, target users based on their current location to provide real-time messages tailored to the users location.
+2. [Use location data to increase personalization](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.) (10 mins) - Using Location data, target users based on their current location to provide real-time messages tailored to the users location.
 
 ### Use tracked data to send Push Messages
 

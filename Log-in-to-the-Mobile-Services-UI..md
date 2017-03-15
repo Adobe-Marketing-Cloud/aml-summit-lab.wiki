@@ -8,4 +8,4 @@
      * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/app-lab-number.png" height="300" />  
 
 ## Next Steps
-On To [Configure Places for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Points-of-Interest-for-your-app.)
+On To [Configure Places for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Places-for-your-app.)

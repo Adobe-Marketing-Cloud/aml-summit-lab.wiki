@@ -3,6 +3,9 @@
 ## Objective
 In this exercise, we will use the Adobe Mobile Services UI to set up your app for acquisition link tracking. We will then show the process for creating a simple Marketing Link.
 
+[Sample Website](https://adobe.ly/2nbHAQE)
+
+
 ## Setup
 
 1. To get started, we'll need to log in to Adobe Mobile Services. You should have been provided with login information. Follow those instructions. Once you've logged in, select the app you've been provided from the dropdown in the top-right corner.
@@ -74,6 +77,10 @@ In this exercise, we will use the Adobe Mobile Services UI to set up your app fo
 You can now see your link in action. Click the **Copy** button next to your new link. You can now copy and paste the link and put it in a new tab in your browser. Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
 
 If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the GooglePlay store and and iOS phones will link to the Apple App Store.
+
+[Website with link](https://adobe.ly/2nG268C)
+
+
 
 ## Next steps
 Learn how to use the acquisition link you just created in the [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) lab exercise.

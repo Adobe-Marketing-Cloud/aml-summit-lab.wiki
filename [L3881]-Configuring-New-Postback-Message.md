@@ -1,6 +1,8 @@
 ## Configuring New Postback Message
+For the purposes of this demo, we will be using a google spreadsheet to share data with. We have already setup one such spreadsheet for your use that we will have displayed on the screen. If everything goes well, you will see your data show up on the screen as a new entry to the spreadsheet.
 
-* Select "Summit Mobile Lab App" from the applications dropdown menu.
+Here are the steps you need to configure a postback message on our UI:
+
 * Go to Manage App Settings
 * Click on "...More" on the top menu (next to Manage Link Destinations).
 * Click on Manage Postbacks as shown below

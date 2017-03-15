@@ -20,6 +20,3 @@ NSDictionary *contextData = @{@"testName":@"Summit Lab Demo", @"testMessage":@"A
     return YES;
 }
 ```
-
-## Next steps
-On to [Verify-the-postback-url](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Verify-the-postback-url)

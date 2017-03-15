@@ -2,7 +2,8 @@
     * This will open the UI for managing Places (Points of Interest) in the UI
     * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/places-menu.png)
 
-2. Click [here](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/places.csv) to download an example list of Places.
+2. Right click on the places.csv link and select "Save Link As" (Chrome) or "Download Linked File" (Safari) to save the CSV to your desktop.
+    * [places.csv](https://raw.githubusercontent.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki-images/wiki-images/L3881/UI/places.csv)
 
 3. On the "Manage Places" page, click "Import" to upload the places.csv file.
     * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/import-places.png)

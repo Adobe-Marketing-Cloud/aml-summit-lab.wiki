@@ -8,16 +8,18 @@
 
 * Click on "Create Postback" button.
 * Configure as follows:
- * Postback Type: Postback
- * Name: "Demo Postback"
- * URL: "http://docs.google.com/forms/d/e/1FAIpQLSfac0DGZcWzWp-sIHGm4hN2MlkwQc6NFxSxUr47kGj6vOKAJw/formResponse?entry.2145377890={testName}&entry.859563890={testMessage}&submit=Submit"
- * Under Triggers:
-   * First dropdown: Select "Action"
-   * Second dropdown: Select "equals"
-   * Third dropdown: Type "demo-postbacks" 
+  * Postback Type: Postback
+  * Name: "Demo Postback"
+  * URL: "http://docs.google.com/forms/d/e/1FAIpQLSfac0DGZcWzWp-sIHGm4hN2MlkwQc6NFxSxUr47kGj6vOKAJw/formResponse?entry.2145377890={testName}&entry.859563890={testMessage}&submit=Submit"
+  * Under Triggers:
+     * First dropdown: Select "Action"
+     * Second dropdown: Select "equals"
+     * Third dropdown: Type "demo-postbacks" 
+
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/postbacks-setup.jpg)
 
 * Click "Save and Activate" on top right and you should get a confirmation that your postback is now active.
+
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/postback-activated.jpg)
 
 ## Next steps

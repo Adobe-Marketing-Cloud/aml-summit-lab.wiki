@@ -3,5 +3,3 @@ In this section, we'll see how we can setup a push message to also have some cus
 
 ### Next Step
 [Update the app to handle custom payload](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Update-demo-app-to-handle-push-message-custom-payload)
-
-[Configure custom payload in Push Message]()

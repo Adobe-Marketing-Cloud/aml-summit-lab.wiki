@@ -13,4 +13,4 @@
     * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-ams-poi.jpg)
 
 ## Next Steps
-On to [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-app-messages-to-target-poor-tippers.)
+On to [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)

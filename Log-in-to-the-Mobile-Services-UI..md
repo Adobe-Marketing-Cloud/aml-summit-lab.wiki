@@ -1,16 +1,11 @@
-* Open your browser to [Adobe Mobile Services](https://mobilemarketing.adobe.com/)
+1. Open your browser to [Adobe Mobile Services](https://mobilemarketing.adobe.com/)
+     * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/login.jpg" height="400" />  
 
-* Click on the “Sign in with Adobe id” link.
+2. Enter the email address and password given to you on the printout into the login form.
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/login.jpg)
+3. After logging in, select your app (**Lab App #**) from the dropdown in the top left.
 
-* Enter the user name, as on the printout provided to you, into the Username field.
-* Enter the password, as on the printout provided to you, into the Password field.
-
-* Once you have logged in, select your assigned app from the app dropdown.
-
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/app-selector.jpg)
-
+     * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/app-lab-number.png" height="300" />  
 
 ## Next Steps
-On To [Configure Points of Interest for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Points-of-Interest-for-your-app.)
+On To [Configure Places for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Points-of-Interest-for-your-app.)

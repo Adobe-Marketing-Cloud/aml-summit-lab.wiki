@@ -25,7 +25,8 @@ It will be helpful to have a good basic understanding of how to create a deep li
 1. Navigate to _AppDelegate.m_  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navAppDelegate.png" width="300" />
 
-2. In the `application:openURL:options:` method, copy in the following code:
+2. When our app opens a deep link, we need to pass that link to the SDK. In our implementation, we will also navigate our users directly into the _Select a Destination_ screen and indicate that the user has a "special offer".  
+In the `application:openURL:options:` method, copy in the following code:
 
         if ([[url scheme] isEqualToString:@"com.adobe.summitlab"]) {
             /* Adobe Analytics
@@ -40,8 +41,7 @@ It will be helpful to have a good basic understanding of how to create a deep li
 		
             return YES;
         }
-    
-        return NO; 
+
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/HandlingDeepLinksInTheSDK/snippetOpenUrl.png" width="800" />
 
 3. Navigate to _ProfileViewController.m_  

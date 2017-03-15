@@ -1,10 +1,18 @@
 ## Update the app to trigger postback.
 
+* Go to AppDelegate.m
+* Define a dictionary. Please note the keys MUST match and the values are custom defined by you so you can identify your message. 
+  * "testName" : <YOUR_NAME>
+  * "testMessage": <YOUR_MESSAGE>
+
+You can refer to the example in the code snippet below:
+
 ```Objective-C
 - (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-[ADBMobile setDebugLogging:YES];
-[ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
-[ADBMobile trackAction:@"test-postbacks" data:nil];
+...
+...
+NSDictionary *contextData = @{@"testName":@"Summit Lab Demo", @"testMessage":@"AMS postbacks are sweet!"};
+[ADBMobile trackAction:@"demo-postbacks" data:contextData];
 	
 ...
 ...

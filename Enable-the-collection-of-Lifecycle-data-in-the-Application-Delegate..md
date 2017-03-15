@@ -1,12 +1,10 @@
-* In the "aml-summit-lab" you just downloaded, open SummitMobileLab.xcodeproj
+1. In the "aml-summit-lab" you just downloaded, open SummitMobileLab.xcodeproj
+     * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg" width="400" />
 
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg)
+2. Navigate to AppDelegate.m located within the SummitMobileLab folder in Xcode.
+     * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg" width="400" />
 
-* Navigate to AppDelegate.m located within the SummitMobileLab2016 folder in Xcode.
-
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg)
-
-* Import the ADBMobile.h header file (~line 17)
+3. Import the ADBMobile.h header file (~line 17)
 ```Objective-C
 #import "AppDelegate.h"
 #import "TransportationMode.h"
@@ -14,7 +12,7 @@
 #import "ADBMobile.h"
 ```
 
-* Enable lifecycle metrics and enable debug logging (~line 34)
+4. Enable lifecycle metrics and enable debug logging (~line 34)
 
 ```Objective-C
 - (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
@@ -33,8 +31,6 @@
     return YES;
 }
 ```
-
-
 
 ## Next Steps
 On to [Add custom tracking of States, Actions, and Locations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)

@@ -2,10 +2,18 @@
 
 1.) Open AppDelegate.m
 
-2.) Add the following code snippets:
+2.) Define color constants
+``` Objective-c
+#define RED_COLOR  [UIColor colorWithRed: 1 green: 0 blue: 0 alpha: 1.0]
+#define BLUE_COLOR  [UIColor colorWithRed: 0 green: 0 blue: 1 alpha: 1.0]
+#define GREEN_COLOR  [UIColor colorWithRed: 0 green: 1 blue: 0 alpha: 1.0]
+#define YELLOW_COLOR  [UIColor colorWithRed: 1 green: 1 blue: 0 alpha: 1.0]
+#define TEXT_COLOR_NAMES @{@"blue":BLUE_COLOR, @"green":GREEN_COLOR, @"red": RED_COLOR, @"yellow": YELLOW_COLOR};
+```
 
-2.a) Define a function that extracts the color from the dictionary, and sets it on the text fields in ProfileViewController.
+3.) Add the following code snippets:
 
+3.a) Define a function that extracts the color from the dictionary, and sets it on the text fields in ProfileViewController.
 ``` Objective-c
 - (void)customizeUsingPushData:(NSDictionary *)data{
     NSString *customColorString = [data objectForKey:@"color"];

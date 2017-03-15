@@ -20,7 +20,7 @@
 View: Always
 Trigger: 
      Action equals "SetTipAmount"
-     "tipAmount" equals "0"
+     "tipAmount" equals "$0"
 ```
 
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-NoTip-aud.jpg" width="600" />

@@ -25,6 +25,8 @@
 
 2. [Creating Push Messages in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message) (10 mins) - Use AMS to send push messages to specific users.
 
+3. [Customize Push Messages]() (10 mins) - Use AMS to send push messages with custom payload ()
+
 ### Using Analytics for Reporting on Messaging
 
 1. [Reporting Data for Messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use AMS to see reports on how effective messages are for push and in-app messages.

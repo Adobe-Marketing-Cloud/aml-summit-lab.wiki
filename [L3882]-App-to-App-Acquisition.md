@@ -42,8 +42,10 @@ In order to implement App-to-App acquisition, you need to have two apps.  You al
     * Note - this is where we need to use the App ID for the _destination app_.  
 
             [ADBMobile acquisitionCampaignStartForApp:@"799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e" data:nil];
-            
-            [[UIApplication sharedApplication] openURL:[NSURL URLWithString:@"https://itunes.apple.com/au/app/bea-rd-cons/id835196493?mt=8&uo=4"] options:@{} completionHandler:nil];  
+
+            [[UIApplication sharedApplication]
+                openURL:[NSURL URLWithString:@"https://itunes.apple.com/us/app/bea-rd-cons/id835196493?mt=8&uo=4"]
+                options:@{} completionHandler:nil];  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/AppToApp/snippetLinkToBeardcons.png" width="800" />
 
 4. Hit the _run_ button.  

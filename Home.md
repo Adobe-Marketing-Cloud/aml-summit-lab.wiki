@@ -27,5 +27,5 @@ Practice using the Adobe Mobile SDK to create acquisition campaigns. Learn to ta
 Learn how to:
 
 * Build acquisition and engagement link campaigns with Adobe Mobile Services
-* Use acquisition, deep linking, and tracking techniques powered by Adobe Analytics
+* Acquire and retain your app users using marketing links and deep linking
 * Measure and analyze the effectiveness of acquisition and post-download app marketing efforts from paid, owned, and earned media

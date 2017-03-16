@@ -13,19 +13,34 @@ For the purposes of this demo, the app installed on my device has the following 
 ``` Objective-c
 
 - (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-    //[application registerForRemoteNotifications];
-
+	
+    /*
+     * Register for  alert/ badge/ sound types notitifcations.
+     */
     if ([application respondsToSelector:@selector(registerUserNotificationSettings:)]) {
         UIUserNotificationType types = UIUserNotificationTypeAlert | UIUserNotificationTypeBadge | UIUserNotificationTypeSound;
         UIUserNotificationSettings *settings = [UIUserNotificationSettings settingsForTypes:types categories:nil];
         [application registerUserNotificationSettings:settings];
         [application registerForRemoteNotifications];
     }
-    
     [application registerForRemoteNotifications];
     
-...
-...
+        /* Adobe Analytics
+	 *
+	 * 1. turn debug logging on so we can see activity in the Xcode console
+	 * 2. collect lifecycle data with additional data reporting the year
+	 */
+    
+	[ADBMobile setDebugLogging:YES];
+	[ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
+        NSDictionary *contextData = @{@"testName":@"Summit Lab 2017", @"testMessage":@"AMS postbacks are sweet!"};
+        [ADBMobile trackAction:@"demo-postbacks" data:contextData];
+	
+	// initialize our fake data for the app
+        [self loadDestinations];
+        [self loadTransportationModes];    
+    
+    return YES;
 }
 
 ```

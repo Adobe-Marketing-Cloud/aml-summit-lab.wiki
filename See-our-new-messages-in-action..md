@@ -5,5 +5,7 @@
 ## Next Steps
 Congratulations! 
 Go back to [Home Page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Home)
+
 OR
+
 [Configure an In App Message to target users who travel to the bar.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.)

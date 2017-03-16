@@ -1,3 +1,7 @@
+## Overview
+In this section, we'll save the places of interest in Adobe Mobile Services UI.
+
+## Setup
 1. Click on "Places" menu item and then click "Manage Places".
     * This will open the UI for managing Places (Points of Interest) in the UI
     * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/places-menu.png)

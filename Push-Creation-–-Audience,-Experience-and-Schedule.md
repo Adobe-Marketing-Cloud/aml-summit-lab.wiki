@@ -4,9 +4,11 @@ In this section, we will configure the push message we just created. As mentione
 ## Setup
 In order to setup a push message, you have to configure 3 things:
 
-1.) AUDIENCE: The audience is to whom the message will be sent to.  
-2.) EXPERIENCE: The experience defines what the push message will contain. 
-3.) SCHEDULE: The schedule defines when the push message will be delivered.
+1.) **AUDIENCE: **The audience is to whom the message will be sent to.  
+
+2.) **EXPERIENCE: **The experience defines what the push message will contain.
+
+3.) **SCHEDULE:** The schedule defines when the push message will be delivered.
 
 Depending upon how you configure the "EXPERIENCE" section of the push message, you can have 2 kind of push messages:
 * A Basic Push Message
@@ -24,9 +26,6 @@ Please note the "AUDIENCE" and "SCHEDULE" configuration is the same for both bas
 ## Next Steps
 Congratulations! You have completed the section on basic push messaging.
 
-Go back to [Creating a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)
+>NEXT: [Advanced push messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages)
 
-OR
-
-You can continue to work on the next section on [Advanced push messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages)
-
+>PREVIOUS:[Creating a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)

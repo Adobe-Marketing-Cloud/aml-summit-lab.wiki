@@ -32,7 +32,7 @@ In this section, we'll create an in app message to target users based on their l
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-welcometobar-exp.jpg)
 
 ## Next Steps
-Go back to [Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.)
+Go back to [Sending In App Messages based on User Actions.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)
 
 OR
 

@@ -39,8 +39,7 @@ In this section, we will use the SummitMobileLab application and add code for th
 ```
 
 ## Next Steps
-Go back to [Homepage](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Home)
 
-OR
+NEXT: [Add custom tracking of States, Actions, and Locations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)
 
-Continue to [Add custom tracking of States, Actions, and Locations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)
+PREVIOUS: [Homepage](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Home) 

@@ -61,7 +61,7 @@ Then, in the next section, we'll use this tip amount to define some rules and ta
 
 ```
 ## Next Steps
-Go back to [Previous page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.)
+Go back to [Enable the collection of Lifecycle data](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.)
 
 OR
 

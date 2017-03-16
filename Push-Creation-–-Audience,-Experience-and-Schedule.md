@@ -25,7 +25,8 @@ In order to setup a push message, you have to configure 3 things:
   * **Custom Segments:** 
     * A custom segment builder that uses metrics and variables from your current report suite to build out a custom segment for this push message.
 
-2)Experience
+2.) EXPERIENCE
+
 The experience defines what the push message will contain. For now, this is simply the area where you name your push message and define the text that will display to your end user.
 
 * With the Experience tab selected, fill in the following details: 
@@ -51,10 +52,8 @@ For this demo, we will use the TEST functionality.
 
 * Click Send.
 
+3.) SCHEDULE
+
 * You can also schedule a push message to be delivered "now" or at a specified date and time. However, we will not be using this feature in this demo.
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-msg-schedule.jpg)
-
-
-## Next steps
-On to [Experience](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93--Experience)

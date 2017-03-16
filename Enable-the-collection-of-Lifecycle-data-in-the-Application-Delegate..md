@@ -1,9 +1,15 @@
+
+## Objective
+In this section, we will use the SummitMobileLab application and add code for the SDK to collectLifeCycleData.
+
+## Setup
 1. In the "aml-summit-lab" you just downloaded, open SummitMobileLab.xcodeproj
      * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg" width="400" />
 
 2. Navigate to AppDelegate.m located within the SummitMobileLab folder in Xcode.
      * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg" width="400" />
 
+## Implementation Steps
 3. Import the ADBMobile.h header file (~line 17)
 ```Objective-C
 #import "AppDelegate.h"

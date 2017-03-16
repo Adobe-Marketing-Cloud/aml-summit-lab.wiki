@@ -16,4 +16,8 @@ In this section, we'll learn how to create a push message in Adobe Mobile Servic
 
 
 ## Next steps
+Go back to [Update the app to enable push messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Update-the-app-to-enable-push-messaging.)
+
+OR
+
 On to [Push Creation – Audience, Experience and Schedule.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93-Audience,-Experience-and-Schedule)

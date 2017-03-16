@@ -4,9 +4,9 @@ In this section, we will configure the push message we just created. As mentione
 ## Setup
 In order to setup a push message, you have to configure 3 things:
 
-1.) **AUDIENCE: **The audience is to whom the message will be sent to.  
+1.) **AUDIENCE:** The audience is to whom the message will be sent to.  
 
-2.) **EXPERIENCE: **The experience defines what the push message will contain.
+2.) **EXPERIENCE:** The experience defines what the push message will contain.
 
 3.) **SCHEDULE:** The schedule defines when the push message will be delivered.
 

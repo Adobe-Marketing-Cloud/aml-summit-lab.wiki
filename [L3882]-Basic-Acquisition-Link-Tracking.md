@@ -10,6 +10,8 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 
 ## Implementation steps
 ### Enable Acquisition Tracking in the SDK
+To speed things up in the lab, we have already enabled acquisition in the sample app.  We do not need to complete the steps below, but they illustrate the minimum requirements to enable Acquisition tracking in the Adobe SDK.  
+
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/navigation.png" width="400" />
 

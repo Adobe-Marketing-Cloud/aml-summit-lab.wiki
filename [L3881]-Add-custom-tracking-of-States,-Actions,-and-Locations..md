@@ -61,8 +61,6 @@ Then, in the next section, we'll use this tip amount to define some rules and ta
 
 ```
 ## Next Steps
-Go back to [Enable the collection of Lifecycle data](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.)
+> NEXT: [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)
 
-OR
-
-Continue to [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)
+> PREVIOUS: [Enable the collection of Lifecycle data](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.) 

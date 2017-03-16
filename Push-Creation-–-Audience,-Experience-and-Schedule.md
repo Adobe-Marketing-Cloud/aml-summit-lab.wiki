@@ -21,11 +21,6 @@ Please note the "AUDIENCE" and "SCHEDULE" configuration is the same for both bas
 2) [Configure BASIC EXPERIENCE](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Configure-Basic-Experience)
 3) [Run](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Run)
 
-**Advanced Push Message**
-1) [Configure AUDIENCE](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Audience-Configuration)
-2) [Configure ADVANCED EXPERIENCE](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Advanced-Experience-Configuration)
-3) [Run](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Run)
-
 ## Next Steps
 Congratulations! You have completed the section on basic push messaging.
 

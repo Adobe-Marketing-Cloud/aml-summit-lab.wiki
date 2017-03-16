@@ -1,3 +1,10 @@
+## Overview
+In this section, we'll update the app to first enable and then handle push notifications. Please note that push messaging does not work with simulators. So even if you make the following code changes in your app and run it on the simulator, you would not be able to see your push messages coming through. We'll still talk about what the code snippets are for though.
+
+For the purposes of this demo, the app installed on my device has the following code implemented already and thus supports push messages. In order to show the whole workflow end to end, you'll use the provided cert and device token to send push messages you configure directly to the device connected to the screen using the "TEST" feature on Adobe Mobile Services.
+
+## Implementation Steps
+
 * Navigate to AppDelegate.m located within the SummitMobileLab2016 folder in Xcode.
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg)

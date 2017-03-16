@@ -1,4 +1,4 @@
-# Tracking Cross App Promotions
+# Tracking Cross-App Promotions
 
 ## Objective
 Sometimes you want to encourage your users to download one of your other apps.  In a traditional workflow, your acquisition link opens in Safari, then redirects to your app in the app store.  In this lab you will learn how to attribute acquisition from one app to another while bypassing Safari.  You can also achieve 100% attribution using app-to-app acquisition.  In this lab, we will use specific terminology to differentiate between our apps:

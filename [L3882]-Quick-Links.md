@@ -1,5 +1,14 @@
 # Quick Links
 
+### Dynamic Marketing Links
+This section illustrates how you can make small modifications to your URL to change the behavior of your Marketing Links.
+  * Link 1 - This link has information to direct your users to the App Store (for iOS devices) or the Google Play store (for Android devices).  If neither store is appropriate on the device where the link is clicked, your user will be directed to the App Store, which is set as the default store in this link.
+    * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?a_dl=58c9c0045b7887c62b2987f3&a_g_id=com.omniture.beardcons&a_i_id=835196493&a_dd=i  
+  * Link 2 - For this link, we have modified the default store.  Instead of going to the App Store, this link will direct your users to the Google Play store if the appropriate platform store is not detected.  
+    * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?a_dl=58c9c0045b7887c62b2987f3&a_g_id=com.omniture.beardcons&a_i_id=835196493&a_dd=g  
+  * Link 3 - Lastly, we will change the Android app this link points to.  Instead of taking you to Bea[rd]cons, it will now take you to Adobe Photoshop Mix.  
+    * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?a_dl=58c9c0045b7887c62b2987f3&a_g_id=com.adobe.photoshop&a_i_id=835196493&a_dd=g  
+
 ### Universal Link for Bea[rd]cons 
 This is a link that will attempt to open Bea[rd]cons and select a specific beard.  It supports both iOS and Android.  When you click this link...
 

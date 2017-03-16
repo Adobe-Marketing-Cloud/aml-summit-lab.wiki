@@ -1,3 +1,7 @@
+## Overview
+In this section, we'll login in Adobe Mobile Services UI.
+
+# Setup
 1. Open your browser to [Adobe Mobile Services](https://mobilemarketing.adobe.com/)
      * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/login.jpg" height="400" />  
 

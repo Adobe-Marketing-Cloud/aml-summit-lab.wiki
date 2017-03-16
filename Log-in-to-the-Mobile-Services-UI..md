@@ -12,7 +12,7 @@ In this section, we'll login in Adobe Mobile Services UI.
      * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/app-lab-number.png" height="300" />  
 
 ## Next Steps
-Go back to [Previous page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)
+Go back to [Add custom tracking of States, Actions, and Locations.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)
 
 OR
 

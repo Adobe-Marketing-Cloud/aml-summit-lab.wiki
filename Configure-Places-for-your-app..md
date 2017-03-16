@@ -17,8 +17,6 @@ In this section, we'll save the places of interest in Adobe Mobile Services UI.
     * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-ams-poi.jpg)
 
 ## Next Steps
-Go back to [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)
+>NEXT: [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)
 
-OR
-
-On to [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)
+>PREVIOUS: [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)

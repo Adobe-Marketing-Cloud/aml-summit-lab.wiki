@@ -8,9 +8,6 @@
 ## Next Steps
 Congratulations! You have completed the section on basic advanced messaging.
 
-You can continue to work on the next section on []()
+>NEXT: [Home Page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Home)
 
-OR
-
-Go back to [Basic Push Messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)
-
+>PREVIOUS:[Basic Push Messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)

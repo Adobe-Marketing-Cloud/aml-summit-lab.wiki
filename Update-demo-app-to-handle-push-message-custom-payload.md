@@ -12,11 +12,11 @@ In this section, we'll add some code to the app to handle the custom payload tha
 - (void)application:(UIApplication *)application didReceiveRemoteNotification:(NSDictionary *)userInfo {
 	// only send the hit if the app is not active
 	if (application.applicationState != UIApplicationStateActive) {
-		/* Adobe Analytics
-		 *
-		 * 1. when the user opens your app by clicking through your push message, report it to the Adobe SDK
-		 */
-		[ADBMobile trackPushMessageClickThrough:userInfo];
+	/* Adobe Analytics
+	*
+	* 1. when the user opens your app by clicking through your push message, report it to the Adobe SDK
+	*/
+	[ADBMobile trackPushMessageClickThrough:userInfo];
         NSString *customColorString = [userInfo objectForKey:@"color"];
         
         if (customColorString != nil && customColorString.length > 0){
@@ -24,7 +24,7 @@ In this section, we'll add some code to the app to handle the custom payload tha
             UIColor *customColor = allColors[customColorString];
             [self customizeUsingPushData:customColor];
         }
-	}
+    }
 }
 ```
 
@@ -34,21 +34,20 @@ In this section, we'll add some code to the app to handle the custom payload tha
 	fetchCompletionHandler:(void (^)(UIBackgroundFetchResult))completionHandler {
 	// only send the hit if the app is not active
 	if (application.applicationState != UIApplicationStateActive) {
-		/* Adobe Analytics
-		 *
-		 * 1. when the user opens your app by clicking through your push message, report it to the Adobe SDK
-		 */
-		[ADBMobile trackPushMessageClickThrough:userInfo];
+	/* Adobe Analytics
+	*
+	* 1. when the user opens your app by clicking through your push message, report it to the Adobe SDK
+	*/
+	[ADBMobile trackPushMessageClickThrough:userInfo];
         
         NSString *customColorString = [userInfo objectForKey:@"color"];
         if (customColorString != nil && customColorString.length > 0){
             NSDictionary *allColors = TEXT_COLOR_NAMES;
             UIColor *customColor = allColors[customColorString];
             [self customizeUsingPushData:customColor];
-        }
-        
-	}
-	completionHandler(UIBackgroundFetchResultNoData);
+        }    
+   }
+   completionHandler(UIBackgroundFetchResultNoData);
 }
 ```
 

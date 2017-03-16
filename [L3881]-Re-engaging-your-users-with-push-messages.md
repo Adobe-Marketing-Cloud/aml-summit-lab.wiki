@@ -5,6 +5,7 @@ In this exercise, you will:
 
 ## Setup
 * Select your app from the top left dropdown and then click on Manage App Settings in the top left of the menu.
+
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/manage-apps.jpg)
 
 * Scroll all the way down to "Visitor ID Service" section. 
@@ -12,14 +13,16 @@ In this exercise, you will:
    * Logging in with your Adobe ID to Mobile Services and, 
    * Selecting your Marketing Cloud Organization (For the lab walkthrough, we have already done this for you on the app.)
 
+
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/enable-visitor-service.jpg)
 
 * Based on which App Store your app is in, you need to upload the certificates or API keys for each App Store to allow Mobile Services to send push messages to your app on your behalf. 
 
 * For this demo, please upload the cert as follows:
- * Download the cert <INSERT-CERT-LINK-HERE>
- * Drag it to the Private Key section.
- * Click Save and after it is done saving, you should see this confirmation: 
+  * Download the cert <INSERT-CERT-LINK-HERE>
+   * Drag it to the Private Key section.
+   * Click Save and after it is done saving, you should see this confirmation: 
+
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/uploadCert-apple.png)
 
 * You can do the same for google API key as well, but we will not be using that in this demo.

@@ -1,7 +1,15 @@
-1. Navigate to TipDriverViewController.m located within the ViewControllers folder.
-    * We are going to add some Analytics tracking calls to send information about user activities.
-    * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/trip-vc.jpg" height="400" />
+## Objective
+In this section, we are going to add some Analytics tracking calls to send information about user activities. Specifically, we'll write some code that makes a "trackAction" analytics call reporting the tip amount the end user decides to pay.
 
+Then, in the next section, we'll use this tip amount to define some rules and take actions based on this data.
+
+## Setup
+1. Navigate to TipDriverViewController.m located within the ViewControllers folder.
+    
+   * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/trip-vc.jpg" height="400" />
+
+
+## Implementation Steps
 2. Import the ADBMobile.h header file (~line 20)
 ```Objective-C
 #import "TipDriverViewController.h"

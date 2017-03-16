@@ -8,6 +8,6 @@
 ## Next Steps
 Congratulations! You have completed the section on basic advanced messaging.
 
->NEXT: [Home Page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Home)
+>NEXT: [Push-Reporting](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting)
 
 >PREVIOUS:[Basic Push Messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)

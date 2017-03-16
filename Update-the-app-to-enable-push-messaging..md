@@ -82,6 +82,9 @@ For the purposes of this demo, the app installed on my device has the following 
 }
 ```
 
-
 ## Next steps
+Go back to [Re engaging your users with push messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Re-engaging-your-users-with-push-messages)
+
+OR
+
 On to [Create a push message.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)

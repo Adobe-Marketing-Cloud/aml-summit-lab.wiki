@@ -13,18 +13,13 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 1. Navigate to _AppDelegate.m_  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/navAppDelegate.png" width="300" />
 
-2. In the `application:didFinishLaunchingWithOptions:` method, add code to register for AdobeDataCallback events in the SDK.
+2. In the `application:didFinishLaunchingWithOptions:` method, add code to register for AdobeDataCallback events in the SDK.  Inside of the callback, check the `ADBMobileDataEvent` to make sure it is an `ADBMobileDataEventAcquisitionLaunch`. If it is, set our `acquisitionData` variable for use later.
 
         [ADBMobile registerAdobeDataCallback:^(ADBMobileDataEvent event, NSDictionary * _Nullable adobeData) {
-
+            if (event == ADBMobileDataEventAcquisitionLaunch) {
+                _acquisitionData = adobeData;   
+            }
         }];
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/AccessingAcquisitionDataInApp/snippetRegister.png" width="800" />
-
-3. Inside of the callback, check the `ADBMobileDataEvent` to make sure it is an `ADBMobileDataEventAcquisitionLaunch`. If it is, set our `acquisitionData` variable for use later.
-
-        if (event == ADBMobileDataEventAcquisitionLaunch) {
-            _acquisitionData = adobeData;   
-        }
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/AccessingAcquisitionDataInApp/snippetGetAcqData.png" width="800" />
 
 ### Use acquisition data to target a specific audience

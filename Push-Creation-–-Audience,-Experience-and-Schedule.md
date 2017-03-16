@@ -61,12 +61,9 @@ For this demo, we will use the TEST functionality.
 ## Next Steps
 Congratulations! You have completed the section on basic push messaging.
 
-You can continue to work on the next section on [Advanced push messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages)
-
-OR
- 
 Go back to [Creating a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)
 
-OR 
+OR
 
+You can continue to work on the next section on [Advanced push messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages)
 

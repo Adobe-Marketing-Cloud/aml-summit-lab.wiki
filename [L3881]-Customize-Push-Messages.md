@@ -1,5 +1,16 @@
-### Overview
-In this section, we'll see how we can setup a push message to also have some custom content. For the purposes of this demo, we'll configure a push message with a color value in the payload. We'll then update the app to read this color value once it receives the push message. It'd then change the color of the user profile (name and password) text to the color received.
+## Implementation Steps
 
-### Next Step
-[Update the app to handle custom payload](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Update-demo-app-to-handle-push-message-custom-payload)
+**Advanced Push Message**
+1) [Configure AUDIENCE](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Audience-Configuration)
+2) [Configure ADVANCED EXPERIENCE](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Advanced-Experience-Configuration)
+3) [Run](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Message-Run)
+
+## Next Steps
+Congratulations! You have completed the section on basic advanced messaging.
+
+You can continue to work on the next section on []()
+
+OR
+
+Go back to [Basic Push Messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)
+

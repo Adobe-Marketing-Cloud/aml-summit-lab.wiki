@@ -57,3 +57,16 @@ For this demo, we will use the TEST functionality.
 * You can also schedule a push message to be delivered "now" or at a specified date and time. However, we will not be using this feature in this demo.
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-msg-schedule.jpg)
+
+## Next Steps
+Congratulations! You have completed the section on basic push messaging.
+
+You can continue to work on the next section on [Advanced push messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages)
+
+OR
+ 
+Go back to [Creating a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message)
+
+OR 
+
+

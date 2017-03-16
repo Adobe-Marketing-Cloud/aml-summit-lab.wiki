@@ -28,4 +28,8 @@ In this exercise, you will:
 * You can do the same for google API key as well, but we will not be using that in this demo.
 
 ## Next steps
-On to [Update-the-app-to-enable-push-messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Update-the-app-to-enable-push-messaging.)
+Go back to [HomePage](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Home)
+
+OR
+
+Continue to [Update-the-app-to-enable-push-messaging](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Update-the-app-to-enable-push-messaging.)

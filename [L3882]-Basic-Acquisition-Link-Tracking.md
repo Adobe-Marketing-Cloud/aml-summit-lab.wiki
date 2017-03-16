@@ -15,7 +15,7 @@ To speed things up in the lab, we have already enabled acquisition in the sample
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/navigation.png" width="400" />
 
-2. Copy the following lines of code into your config file:
+2. Make sure your config file has a `server` endpoint and `appid` for the app you created in Adobe Mobile Services:
 
         "acquisition": {
             "server": "c00.adobe.com",
@@ -24,7 +24,7 @@ To speed things up in the lab, we have already enabled acquisition in the sample
 
   <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/acquisitionConfig.png" width="600" />
 
-3. In your config file, change the value of `referrerTimeout` from 0 to 5.  
+3. In your config file, make sure the value of `referrerTimeout` is greater than 0.  We recommend using 5.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png" width="400" />
 
 ### Simulate an install based on an Acquisition click-through

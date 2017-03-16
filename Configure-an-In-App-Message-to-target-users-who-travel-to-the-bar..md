@@ -1,5 +1,11 @@
-* Click on the Create Message button
-* Click on the Create In-App button
+## Overview
+In this section, we'll create an in app message to target users based on their location. Specifically, we'll send the in app message to the users who are going to the bar. Please note, the underlying assumption is that your app already has the permission to use location services and you are just passing them on to AMS for track calls.
+
+## Setup
+* Click on the Create Message button.
+* Click on the Create In-App button.
+
+## Implementation Steps
 * Under the AUDIENCE tab:
  * Set Trigger for summit year:
    * First Dropdown: Type "summit.year"

@@ -60,8 +60,6 @@ Buttons
 
 
 ## Next Steps
-Go back to [Configure Places for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Places-for-your-app.)
+>NEXT: [Configure an In-App Message to target users who travel to the bar](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.)
 
-OR 
-
-On to [Configure an In-App Message to target users who travel to the bar](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-an-In-App-Message-to-target-users-who-travel-to-the-bar.)
+>PREVIOUS: [Configure Places for your app.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Places-for-your-app.)

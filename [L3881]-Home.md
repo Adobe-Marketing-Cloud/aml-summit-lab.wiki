@@ -32,7 +32,3 @@
 2. Customize reports in Mobile Services
 
 1. [Reporting Data for Messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use AMS to see reports on how effective messages are for push and in-app messages.
-
-### Using Postbacks to share data
-This would need to be the Open URL
-1. [Sharing data using Postbacks](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Postbacks---Setup) (10 mins) - Use AMS to configure Postbacks and trigger on user actions to share data.

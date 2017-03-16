@@ -78,9 +78,12 @@ You can now see your link in action. Click the **Copy** button next to your new 
 
 If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the GooglePlay store and and iOS phones will link to the Apple App Store.
 
-[Website with link](https://adobe.ly/2nG268C)
+[Website with link](https://adobe.ly/2nG268C)  
 
-
+## Modify your link
+The composition of a Marketing Link follows a very specific formula.  We have set up a few different Marketing Links with slight variations available on the [Quick Links](http://bit.ly/2mt3M5X) page.  Check them out to see how you can dynamically change the behavior of your Marketing Link.  
 
 ## Next steps
-Learn how to use the acquisition link you just created in the [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) lab exercise.
+Learn how to configure your app to do acquisition tracking in the [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) lab exercise.  
+  
+For more information about building Marketing Links manually, checkout out [this lab exercise](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links).

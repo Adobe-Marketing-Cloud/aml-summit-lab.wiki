@@ -18,3 +18,6 @@ In this section we'll be adding the custom payload to the push message in Adobe 
 You can also set "green", "red", "yellow" instead of "blue" in the json.
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/custom-push-payload.jpg)
+
+## Next Steps
+> GO BACK: [Advanced Push Creation](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages)

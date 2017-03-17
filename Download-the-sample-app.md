@@ -27,10 +27,11 @@ Please log in to [Adobe Mobile Services](https://mobilemarketing.adobe.com/) wit
 
 2. Open the zip file, open the SummitMobileLab folder, open the AdobeMobileLibrary folder and copy/paste the ADBMobileConfig.json that you downloaded and overwrite the config file in the project. This will now link your sample app in Xcode to the sample app that you see in Adobe Mobile Services
 
-     <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/adb-config-file.png" height="300" />
+     <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/adb-config-file.png" />
+
 
 3. Now double-click on SummitMobileLab.xcodeproj.  This will launch Xcode and open our sample app
-     <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg" width="400" />
+     <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg" />
      * Click "Open" if prompted to trust the project.
 
 ### Run the Sample App in the Simulator

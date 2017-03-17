@@ -19,15 +19,14 @@ In this section, we will use the SummitMobileLab application and add code for th
 ```
 
 4. Enable lifecycle metrics and enable debug logging
-   * Go to line #52 and delete "/*".
-   * Go to line #64 and delete "*/".
+   * Go to line #49 and delete "/*".
+   * Go to line #57 and delete "*/".
    * It should look as follows:
 
 ```Objective-C
 - (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     
-    /*
-        //Register for  alert/ badge/ sound types notitifcations.
+    /*  [push message] Register app for push notifications of sound/ badge/ alert type.
      
         if ([application respondsToSelector:@selector(registerUserNotificationSettings:)]) {
             UIUserNotificationType types = UIUserNotificationTypeAlert | UIUserNotificationTypeBadge | UIUserNotificationTypeSound;
@@ -39,19 +38,18 @@ In this section, we will use the SummitMobileLab application and add code for th
         [application registerForRemoteNotifications];
     */
     
-    
-        // [in app message] Enable the collection of Lifecycle data.
+     // [in app message] Enable the collection of Lifecycle data.
+
         // 1. turn debug logging on so we can see activity in the Xcode console
-        // 2. collect lifecycle data with additional data reporting the year
-        
         [ADBMobile setDebugLogging:YES];
+
+        // 2. collect lifecycle data with additional data reporting the year
         [ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
-        NSDictionary *contextData = @{@"testName":@"Summit Lab 2017", @"testMessage":@"AMS postbacks are sweet!"};
-        [ADBMobile trackAction:@"demo-postbacks" data:contextData];
-        
-        // initialize our fake data for the app
-        [self loadDestinations];
-        [self loadTransportationModes];
+    
+    
+    // initialize our fake data for the app
+    [self loadDestinations];
+    [self loadTransportationModes];
     
     return YES;
 }

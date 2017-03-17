@@ -61,6 +61,6 @@ Then, in the next section, we'll use this tip amount to define some rules and ta
 
 ```
 ## Next Steps
-> NEXT: [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)
+> NEXT: [Configure Places in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Places-for-your-app.)
 
 > PREVIOUS: [Enable the collection of Lifecycle data](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.) 

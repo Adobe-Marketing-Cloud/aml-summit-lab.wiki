@@ -10,29 +10,48 @@ In this section, we will use the SummitMobileLab application and add code for th
      * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg" width="400" />
 
 ## Implementation Steps
-3. Import the ADBMobile.h header file (~line 17)
+3. Import the ADBMobile.h header file.
+   * Go to line #18.
+    * Uncomment the line "#import "ADBMobile.h" by deleting "//". It should look as follows:
+
 ```Objective-C
-#import "AppDelegate.h"
-#import "TransportationMode.h"
-#import "Destination.h"
 #import "ADBMobile.h"
 ```
 
-4. Enable lifecycle metrics and enable debug logging (~line 34)
+4. Enable lifecycle metrics and enable debug logging
+   * Go to line #52 and delete "/*".
+   * Go to line #64 and delete "*/".
+   * It should look as follows:
 
 ```Objective-C
 - (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-	/* Adobe Analytics
-	 *
-	 * 1. turn debug logging on so we can see activity in the Xcode console
-	 * 2. collect lifecycle data with additional data reporting the year
-	 */
-	[ADBMobile setDebugLogging:YES];
-	[ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
-	
-	// initialize our fake data for the app
-    [self loadDestinations];
-    [self loadTransportationModes];
+    
+    /*
+        //Register for  alert/ badge/ sound types notitifcations.
+     
+        if ([application respondsToSelector:@selector(registerUserNotificationSettings:)]) {
+            UIUserNotificationType types = UIUserNotificationTypeAlert | UIUserNotificationTypeBadge | UIUserNotificationTypeSound;
+            UIUserNotificationSettings *settings = [UIUserNotificationSettings settingsForTypes:types categories:nil];
+            [application registerUserNotificationSettings:settings];
+            [application registerForRemoteNotifications];
+        }
+     
+        [application registerForRemoteNotifications];
+    */
+    
+    
+        // [in app message] Enable the collection of Lifecycle data.
+        // 1. turn debug logging on so we can see activity in the Xcode console
+        // 2. collect lifecycle data with additional data reporting the year
+        
+        [ADBMobile setDebugLogging:YES];
+        [ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
+        NSDictionary *contextData = @{@"testName":@"Summit Lab 2017", @"testMessage":@"AMS postbacks are sweet!"};
+        [ADBMobile trackAction:@"demo-postbacks" data:contextData];
+        
+        // initialize our fake data for the app
+        [self loadDestinations];
+        [self loadTransportationModes];
     
     return YES;
 }

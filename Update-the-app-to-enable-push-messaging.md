@@ -16,8 +16,7 @@ For the purposes of this demo, the app installed on the demo device has the foll
 ``` Objective-c
 - (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     
-    /*  [push message] Register app for push notifications of sound/ badge/ alert type.
-          // [push message] Register app for push notifications of sound/ badge/ alert type.
+     //  [push message] Register app for push notifications of sound/ badge/ alert type.
      
         if ([application respondsToSelector:@selector(registerUserNotificationSettings:)]) {
             UIUserNotificationType types = UIUserNotificationTypeAlert | UIUserNotificationTypeBadge | UIUserNotificationTypeSound;

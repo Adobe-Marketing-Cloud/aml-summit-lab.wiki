@@ -103,13 +103,14 @@ For the purposes of this demo, the app installed on the demo device has the foll
 	}
 }
 ```
-    * For OS version greater than or equal to iOS 7,
-      * Go to line #129 and delete "//"
-      * Go to line #134 and delete "//"
-      * Go to line #135 and delete "//"
-      * It should look as follows:
+    
+ * For OS version greater than or equal to iOS 7,
+   * Go to line #129 and delete "//"
+    * Go to line #134 and delete "//"
+    * Go to line #135 and delete "//"
+    * It should look as follows:
 
-``` Objective-c
+```Objective-c
 // app target >= iOS 7
 - (void)application:(UIApplication *)application didReceiveRemoteNotification:(NSDictionary *)userInfo
 	fetchCompletionHandler:(void (^)(UIBackgroundFetchResult))completionHandler {

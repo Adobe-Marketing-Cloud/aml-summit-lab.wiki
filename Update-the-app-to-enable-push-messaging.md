@@ -9,54 +9,63 @@ For the purposes of this demo, the app installed on the demo device has the foll
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg)
 
-* Register for remote notifications
-``` Objective-c
+* Register for remote notifications.
+  * Go to line #37 and delete "/*"
+  * Go to line #47 and delete "*/"
 
+``` Objective-c
 - (BOOL) application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-	
-    /*
-     * Register for  alert/ badge/ sound types notitifcations.
-     */
-    if ([application respondsToSelector:@selector(registerUserNotificationSettings:)]) {
-        UIUserNotificationType types = UIUserNotificationTypeAlert | UIUserNotificationTypeBadge | UIUserNotificationTypeSound;
-        UIUserNotificationSettings *settings = [UIUserNotificationSettings settingsForTypes:types categories:nil];
-        [application registerUserNotificationSettings:settings];
+    
+    /*  [push message] Register app for push notifications of sound/ badge/ alert type.
+          // [push message] Register app for push notifications of sound/ badge/ alert type.
+     
+        if ([application respondsToSelector:@selector(registerUserNotificationSettings:)]) {
+            UIUserNotificationType types = UIUserNotificationTypeAlert | UIUserNotificationTypeBadge | UIUserNotificationTypeSound;
+            UIUserNotificationSettings *settings = [UIUserNotificationSettings settingsForTypes:types categories:nil];
+            [application registerUserNotificationSettings:settings];
+            [application registerForRemoteNotifications];
+        }
+     
         [application registerForRemoteNotifications];
-    }
-    [application registerForRemoteNotifications];
     
-        /* Adobe Analytics
-	 *
-	 * 1. turn debug logging on so we can see activity in the Xcode console
-	 * 2. collect lifecycle data with additional data reporting the year
-	 */
     
-	[ADBMobile setDebugLogging:YES];
-	[ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
-        NSDictionary *contextData = @{@"testName":@"Summit Lab 2017", @"testMessage":@"AMS postbacks are sweet!"};
-        [ADBMobile trackAction:@"demo-postbacks" data:contextData];
-	
-	// initialize our fake data for the app
-        [self loadDestinations];
-        [self loadTransportationModes];    
+    /* // [in app message] Enable the collection of Lifecycle data.
+
+        // 1. turn debug logging on so we can see activity in the Xcode console
+        [ADBMobile setDebugLogging:YES];
+
+        // 2. collect lifecycle data with additional data reporting the year
+        [ADBMobile collectLifecycleDataWithAdditionalData:@{@"summit.year":@"2017"}];
+    
+    */
+    
+    
+    // initialize our fake data for the app
+    [self loadDestinations];
+    [self loadTransportationModes];
     
     return YES;
 }
-
 ```
 
 * Collect the device’s push token.
+  * Go to line #90 and delete "//".
+   * It should look like as follows.
+  
 ```Objective-c
 - (void) application:(UIApplication *)application didRegisterForRemoteNotificationsWithDeviceToken:(NSData *)deviceToken {
 	/* Adobe Analytics
 	 *
 	 * 1. pass the push token for this device to the Adobe SDK
-	 */
+	 */    
 	[ADBMobile setPushIdentifier:deviceToken];
 }
 ``` 
 
-* (optional) Update device’s push token to keep estimated audience more accurate
+* (optional) Update device’s push token to keep estimated audience more accurate.
+  * Go to line #99 and delete "//".
+  * It should look as follows:
+
 ```Objective-c
 - (void) application:(UIApplication *)application didFailToRegisterForRemoteNotificationsWithError:(NSError *)error {
 	/* Adobe Analytics
@@ -71,6 +80,12 @@ For the purposes of this demo, the app installed on the demo device has the foll
 * Everytime a push notification comes through, do two things:
   * For all push messages: report the click through to the SDK.
   * For handling advanced push message: The application can choose to handle the custom data that might come in with the push message any way it wants. In this example, we are extracting a color value from the custom payload, to apply it to user profile text.
+  * For OS version less than iOS 7,
+    * Go to line #110 and delete "//"
+    * Go to line #115 and delete "//"
+    * Go to line #116 and delete "//"
+    * It should look as follows:
+
 ```Objective-c
 // app target < iOS 7
 - (void)application:(UIApplication *)application didReceiveRemoteNotification:(NSDictionary *)userInfo {
@@ -89,6 +104,11 @@ For the purposes of this demo, the app installed on the demo device has the foll
 	}
 }
 ```
+    * For OS version greater than or equal to iOS 7,
+      * Go to line #129 and delete "//"
+      * Go to line #134 and delete "//"
+      * Go to line #135 and delete "//"
+      * It should look as follows:
 
 ``` Objective-c
 // app target >= iOS 7

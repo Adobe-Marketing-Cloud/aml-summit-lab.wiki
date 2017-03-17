@@ -31,12 +31,12 @@ It should look like this:
     /*
 	 * 1. track the user viewing this page
 	 */
-    //[ADBMobile trackState:@"Tip Driver" data:nil];
+    [ADBMobile trackState:@"Tip Driver" data:nil];
 
     /*
      * 2. track the location of the user after they arrive
      */
-    //[ADBMobile trackLocation:_user.trip.destination.location data:@{@"summit.year":@"2017"}];
+    [ADBMobile trackLocation:_user.trip.destination.location data:@{@"summit.year":@"2017"}];
 	
 	// update the labels in our UI
 	[self updateTextForLabels];
@@ -61,7 +61,7 @@ It should look like this:
 	 *
 	 * 1. track the tip amount selected by the user
 	 */
-	//[ADBMobile trackAction:@"SetTipAmount" data:@{@"tipAmount":tipAmount}];
+	[ADBMobile trackAction:@"SetTipAmount" data:@{@"tipAmount":tipAmount}];
 }
 
 ```

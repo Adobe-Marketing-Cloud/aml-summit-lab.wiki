@@ -10,7 +10,7 @@ For this exercise, it is helpful to have a good understanding of how Marketing L
 
 ## Implementation steps
 ### Enable Acquisition Tracking in the SDK
-To speed things up in the lab, we have already enabled acquisition in the sample app.  We do not need to complete the steps below, but they illustrate the minimum requirements to enable Acquisition tracking in the Adobe SDK.  
+To speed things up in the lab, we have already done most of the steps required to enable acquisition in the sample app.  We only need to complete the final step (step 4) in this section, but the rest are being provided to illustrate the minimum requirements to enable Acquisition tracking in the Adobe SDK.  
 
 1. Open SummitMobileLab -> AdobeMobileLibrary -> ADBMobileConfig.json
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/navigation.png" width="400" />
@@ -19,7 +19,10 @@ To speed things up in the lab, we have already enabled acquisition in the sample
   <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/acquisitionConfig.png" width="600" />
 
 3. In your config file, make sure the value of `referrerTimeout` is greater than 0.  We recommend using 5.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png" width="400" />
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png" width="400" />  
+
+4. In order for our fingerprinter server to accurately attribute our test installs, we need each sample app to have its own `appid`.  To get your `appid`, download your config file from the App Settings page in Mobile Services.  Open the resulting _ADBMobileConfig.json_ file, and copy the value found in `appid` to your Sample App's config file.  
+<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/settingsDownloadConfig.png" width="400" />  
 
 ### Simulate an install based on an Acquisition click-through
 1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.  

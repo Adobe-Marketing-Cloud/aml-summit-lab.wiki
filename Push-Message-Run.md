@@ -19,3 +19,5 @@ ps: Please note that your message might be competing with a lot of other push me
 
 ## Next Steps
 > GO BACK: [Push Creation](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93-Audience,-Experience-and-Schedule)
+
+> GO BACK: [Advanced Push Creation](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages)

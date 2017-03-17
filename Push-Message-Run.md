@@ -16,3 +16,6 @@ ps: Please note that your message might be competing with a lot of other push me
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-msg-post-test.jpg)
 
 * Click Send.
+
+## Next Steps
+> GO BACK: [Push Creation](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Creation-%E2%80%93-Audience,-Experience-and-Schedule)

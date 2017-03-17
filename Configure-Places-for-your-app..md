@@ -19,4 +19,4 @@ In this section, we'll save Places (Points of Interest) in Adobe Mobile Services
 ## Next Steps
 >NEXT: [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)
 
->PREVIOUS: [Log in to the Mobile Services UI.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Log-in-to-the-Mobile-Services-UI.)
+>PREVIOUS: [Add-custom-tracking-of-States,-Actions,-and-Locations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)

@@ -10,14 +10,11 @@ Then, in the next section, we'll use this tip amount to define some rules and ta
 
 
 ## Implementation Steps
-2. Import the ADBMobile.h header file (~line 20)
+2. Import the ADBMobile.h header file
+   * Go to line #20.
+   * Delete the "//" in front of #import "ADBMobile.h". It should look like as:
+
 ```Objective-C
-#import "TipDriverViewController.h"
-#import "MapViewController.h"
-#import "Trip.h"
-#import "User.h"
-#import "Destination.h"
-#import "TransportationMode.h"
 #import "ADBMobile.h"
 ```
 

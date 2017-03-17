@@ -18,19 +18,25 @@ Then, in the next section, we'll use this tip amount to define some rules and ta
 #import "ADBMobile.h"
 ```
 
-3. Add tracking of the Tip Driver view (~line 31)
+3. Add tracking of the Tip Driver view
      * The trackState method will record that the user visited the "Tip Driver" view
+      * Go To Line #29 and delete "//".
      * The trackLocation method will record that the user's location at the time they viewed the "Tip Driver" view
+      * Go To Line #34 and delete "//".
+
+It should look like this:
 
 ```Objective-C
 - (void) viewWillAppear:(BOOL)animated {
-	/* Adobe Analytics
-	 *
+    /*
 	 * 1. track the user viewing this page
-	 * 2. track the location of the user after they arrive
 	 */
-	[ADBMobile trackState:@"Tip Driver" data:nil];
-        [ADBMobile trackLocation:_user.trip.destination.location data:@{@"summit.year":@"2017"}];
+    //[ADBMobile trackState:@"Tip Driver" data:nil];
+
+    /*
+     * 2. track the location of the user after they arrive
+     */
+    //[ADBMobile trackLocation:_user.trip.destination.location data:@{@"summit.year":@"2017"}];
 	
 	// update the labels in our UI
 	[self updateTextForLabels];
@@ -38,11 +44,13 @@ Then, in the next section, we'll use this tip amount to define some rules and ta
 	// change the color of our segment control when a segment is selected
 	[self setupTipControl];
 }
-
 ```
 
 4. Add tracking to report the tip amount by a user (~line 51)
-     * The trackAction method will record what the user tip amount
+     * The trackAction method will record what the user tip amount.
+     * Go to line #52.
+     * Delete the "//" 
+     * It should look as follows:
 
 ```Objective-C
 - (IBAction) setTipAmount:(id)sender {
@@ -53,7 +61,7 @@ Then, in the next section, we'll use this tip amount to define some rules and ta
 	 *
 	 * 1. track the tip amount selected by the user
 	 */
-	[ADBMobile trackAction:@"SetTipAmount" data:@{@"tipAmount":tipAmount}];
+	//[ADBMobile trackAction:@"SetTipAmount" data:@{@"tipAmount":tipAmount}];
 }
 
 ```

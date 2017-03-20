@@ -34,7 +34,7 @@ To speed things up in the lab, we have already done most of the steps required t
         https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?a_dl=58b85f818c07717805f435cf
 
   * Clicking an acquisition link will first take you to an Adobe server.  You will then be auto-redirected to the destination we set up in Adobe Mobile Services.  
-  * **Note** - This acquisition link is configured to take the user to the Bea[rd]cons app in the Apple App Store.   On an iOS Simulator, there is no "App Store", so Safari will give you a message saying the address is invalid.  You can ignore this message.
+  * **Note** - If this acquisition link is configured to take the user to the Apple App Store, Safari will give you a message saying the address is invalid.  This is due to the fact that there is no "App Store" on the iOS Simulator.  You can safely ignore this message.
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/safariError.png" width="300" />
 
 4. In Xcode, Run the app.  

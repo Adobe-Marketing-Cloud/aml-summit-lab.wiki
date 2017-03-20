@@ -29,7 +29,7 @@ To speed things up in the lab, we have already done most of the steps required t
 
 2. Launch Safari in your iOS Simulator.
 
-3. Copy and paste the following Acquisition URL into Safari and hit enter:
+3. Switch over to TextEdit to copy the URL you created in the [Creating an Acquisition Link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services) exercise.  Paste it into Safari and hit enter.  Your link should look something like this:
 
         https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?a_dl=58b85f818c07717805f435cf
 

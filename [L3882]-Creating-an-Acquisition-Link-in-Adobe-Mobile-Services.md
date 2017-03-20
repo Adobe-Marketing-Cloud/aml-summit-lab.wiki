@@ -26,7 +26,7 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
     Let's start by adding an iOS App Store App. From the **Search by Name** field. Search for an app. We chose to add Bea[rd]cons, but any app will do. Click the **Add** button to add the app.
 
-4. Now let's add an Google Play App. Again, use the **Search by Name** field to search for an app and click the **Add** button.
+4. Now let's add a Google Play App. Again, use the **Search by Name** field to search for an app and click the **Add** button.
 
 5. Finally, hit the **Save** button at the top of the screen and you are ready to build a Marketing Link.
 
@@ -80,10 +80,10 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 ## Run It
 You can now see your link in action. Click the **Copy** button next to your new link. Now:
 
-* Open a TextEdit window and paste the URL there. We will want easy access to is later.
-* Open a new tab in your browser and paste in the url. Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
+* Open a TextEdit window and paste the URL there. We will be using the link in the next exercise.
+* Open a new tab in your browser and paste in the URL. Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
 
-If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the GooglePlay store and and iOS phones will link to the Apple App Store.
+If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the Google Play store and and iOS phones will link to the Apple App Store.
 
 Armed with your new link, you can start using it in your marketing. Here, we added the link and QR code to the sample website from the beginning of the exercise:
 ![Sample w/ Link](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CreateLink/sample.with.link.png?raw=true)

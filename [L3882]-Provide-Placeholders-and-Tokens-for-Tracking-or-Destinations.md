@@ -1,4 +1,4 @@
-# Using Token Replacements in your Marketing Links
+# Provide Placeholders and Tokens for Tracking or Destinations
 
 ## Objective
 For most Acquisition use cases, using static context data is all you need. There are times that you want to provide dynamic context data. For example, let's say you have a search field on your website and you want to know what search values led to the user clicking your Marketing Link.

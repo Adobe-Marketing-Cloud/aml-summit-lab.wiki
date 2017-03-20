@@ -64,6 +64,4 @@ For this lab, you will need to have completed the labs on [Acquisition Links](ht
 ## Related Documentation
 Learn more about [tracking deferred deep links](https://marketing.adobe.com/resources/help/en_US/mobile/ios/tracking-deep-links.html) or [tracking third party deep links](https://marketing.adobe.com/resources/help/en_US/mobile/ios/c_tracking-3rd-party-deep-deferred-links.html).
 
-## Next Steps
-Learn how to manually or programmatically create deep links outside of the Mobile Services UI [in the next lab](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links).
 

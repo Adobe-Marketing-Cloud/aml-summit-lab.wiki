@@ -22,7 +22,7 @@ It will be helpful to have a good basic understanding of how to create a deep li
 3. For now, we'll use the default template. Put in an image like:
 
     ![Hoverboard!](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/hoverboard.jpg?raw=true)
-    _https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/hoverboard.jpg?raw=true
+    _https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/hoverboard.jpg?raw=true_
 
 4. Finish filling out the rest of the form:
 

@@ -74,7 +74,7 @@ In this exercise, we will use the Adobe Mobile Services UI to set up your app fo
 
 
 ## Run It
-You can now see your link in action. Click the **Copy** button next to your new link. You can now copy and paste the link and put it in a new tab in your browser. Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
+You can now see your link in action. Click the **Copy** button next to your new link.   We will also want to test this link later, so let's open up a TextEdit window and paste our URL there to have easy access to it.  You can now paste the link and put it in a new tab in your browser.   Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
 
 If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the GooglePlay store and and iOS phones will link to the Apple App Store.
 

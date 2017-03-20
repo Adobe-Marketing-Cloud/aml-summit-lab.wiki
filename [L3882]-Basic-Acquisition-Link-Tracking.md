@@ -21,8 +21,7 @@ To speed things up in the lab, we have already done most of the steps required t
 3. In your config file, make sure the value of `referrerTimeout` is greater than 0.  We recommend using 5.  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/referrerConfig.png" width="400" />  
 
-4. In order for our fingerprinter server to accurately attribute our test installs, we need each sample app to have its own `appid`.  To get your `appid`, download your config file from the App Settings page in Mobile Services.  Open the resulting _ADBMobileConfig.json_ file, and copy the value found in `appid` to your Sample App's config file.  
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/BasicAcquisitionLinkTracking/settingsDownloadConfig.png" width="400" />  
+4. In order for our fingerprinter server to accurately attribute our test installs, we need each sample app to use its own `appid`.  To get your `appid`, [go to this page](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Lab-App-Acquisition-AppId-Values) and copy the value for your app.  Then, paste it in for the `appid` value shown in step 2 above.
 
 ### Simulate an install based on an Acquisition click-through
 1. In order to simulate an "Install", we have to make sure the app is not already on the target device.  Delete the SummitMobileLab application from your iOS Simulator by clicking and holding on the icon, then hitting the "X" in the upper left-hand corner of the icon when it appears.  

@@ -1,7 +1,9 @@
 # Provide Placeholders and Tokens for Tracking or Destinations
 
 ## Objective
-For most Acquisition use cases, using static context data is all you need. There are times that you want to provide dynamic context data. For example, let's say you have a search field on your website and you want to know what search values led to the user clicking your Marketing Link.
+For most Acquisition use cases, using static context data is all you need. There are times that you want to provide dynamic context data. This data can be used for tracking purposes or to change the experience for the end-user.
+
+For example, let's say you paid for Google Ads for the a group of search terms. You would like to know what search term is working the best and change the experience for the user depending on what they searched for.
 
 In this exercise, we will show how you can use a technique called token replacement to send in dynamic context data.
 

@@ -1,7 +1,9 @@
 # Creating Deep Links in Adobe Mobile Services
 
 ## Objective
-In this lab exercise, you will learn how to create a Deep Link in the Adobe Mobile Services UI. A Deep Link will allow you to control the experience the end-user sees when using your Marketing Link.
+Deep Links allow you to control the experience the end-user sees when using your Marketing Link.
+
+In this lab exercise, you will learn how to create a Deep Link in the Adobe Mobile Services UI.  Our sample Deep Link will take the users into a secret exclusive area of our app.
 
 ## Pre-requisites
 For this exercise, it is helpful to have a good understanding of how Marketing Links work. To learn more about Marketing Links, complete the [lab exercise on creating an acquisition link in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-an-Acquisition-Link-in-Adobe-Mobile-Services).

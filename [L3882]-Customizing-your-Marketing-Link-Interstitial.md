@@ -14,15 +14,18 @@ It will be helpful to have a good basic understanding of how to create a deep li
 2. Fill out the form as normal using a name like _Basic Interstitial_. 
 
 3. Before you continue, at the bottom of the form click **Edit Deep Link Interstitial**.
+
     ![Edit](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/edit-deep-link.png?raw=true)
 
    The Deep Link Interstitial window will appear:
+
    ![interstitial modal](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/interstitial2.png)
 
 3. For now, we'll use the default template. Put in an image like:
 
     ![Hoverboard!](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/hoverboard.jpg?raw=true)
-    _https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/hoverboard.jpg?raw=true_
+    
+    _http://bit.ly/2n1MUU8_
 
 4. Finish filling out the rest of the form:
 

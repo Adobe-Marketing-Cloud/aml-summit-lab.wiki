@@ -79,13 +79,13 @@ But putting in all the possible search values would be impossible. For that, we'
 3. Paste the link in a new tab in your browser, but this time, before we hit enter, we are going to append the following on the url:
 
     ```
-    &ctxsearch=zippers
+    &ctxsearch=hoverboard
     ```
 
 4. Now hit enter and note that the url in the browser should have correctly replaced the search token. Mine showed up like this:
 
    ```
-    http://www.adobe.com/search=zipper
+    http://www.adobe.com/search=hoverboard
     ```
 
 ## Conclusion

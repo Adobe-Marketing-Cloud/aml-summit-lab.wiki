@@ -1,9 +1,13 @@
 # Creating an Acquisition Link in Adobe Mobile Services
 
 ## Objective
-In this exercise, we will use the Adobe Mobile Services UI to set up your app for acquisition link tracking. We will then show the process for creating a simple Marketing Link.
+In this exercise, we will use the Adobe Mobile Services UI to set up your app for acquisition link tracking. We will then show the process for creating a really simple Marketing Link.
 
-[Sample Website](https://adobe.ly/2nbHAQE)
+This link will show the simplest form of Acquisition. Clicking the link on a mobile device will open the correct app store and allow the user to download the app.
+
+The link can be used in print campaigns, email campaigns, search ads, or from websites like the following:
+
+![SampleWebsite](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CreateLink/sample.website.png?raw=true)
 
 
 ## Setup
@@ -74,14 +78,15 @@ In this exercise, we will use the Adobe Mobile Services UI to set up your app fo
 
 
 ## Run It
-You can now see your link in action. Click the **Copy** button next to your new link.   We will also want to test this link later, so let's open up a TextEdit window and paste our URL there to have easy access to it.  You can now paste the link and put it in a new tab in your browser.   Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
+You can now see your link in action. Click the **Copy** button next to your new link. Now:
+
+* Open a TextEdit window and paste the URL there. We will want easy access to is later.
+* Open a new tab in your browser and paste in the url. Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
 
 If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the GooglePlay store and and iOS phones will link to the Apple App Store.
 
-[Website with link](https://adobe.ly/2nG268C)  
-
-## Modify your link
-The composition of a Marketing Link follows a very specific formula.  We have set up a few different Marketing Links with slight variations available on the [Quick Links](http://bit.ly/2mt3M5X) page.  Check them out to see how you can dynamically change the behavior of your Marketing Link.  
+Armed with your new link, you can start using it in your marketing. Here, we added the link and QR code to the sample website from the beginning of the exercise:
+![Sample w/ Link](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CreateLink/sample.with.link.png?raw=true)
 
 ## Next steps
 Learn how to configure your app to do acquisition tracking in the [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) lab exercise.  

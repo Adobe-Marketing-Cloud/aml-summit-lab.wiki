@@ -12,7 +12,7 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
 ## Setup
 
-1. To get started, we'll need to log in to Adobe Mobile Services. You should have been provided with login information. Follow those instructions. Once you've logged in, select the app you've been provided from the dropdown in the top-right corner.
+1. To get started, we'll need to log in to Adobe Mobile Services. You should have been provided with login information. Follow those instructions. Once you've logged in, select the app you've been provided from the dropdown in the top-left corner.
 
     ![Select your App](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/all-apps.png)
 

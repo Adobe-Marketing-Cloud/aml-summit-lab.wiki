@@ -89,6 +89,3 @@ ctxa.referrer.campaign.term
 ## More Info
 
 For more information and details on creating manual acquisition links, check out the [Acquisition Documentation](https://marketing.adobe.com/resources/help/en_US/mobile/acquisition_link_manual.html).
-
-## Next steps
-Let's learn how to customize your [Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial)

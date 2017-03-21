@@ -4,7 +4,7 @@
 
 A simple link that we made in the first exercise. This will take you to the app store to download the Bea[rd]cons app:
 
-    * https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d188ea56448d1273ff9083
+* https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d188ea56448d1273ff9083
 
 ### Dynamic Marketing Links
 This section illustrates how you can make small modifications to your URL to change the behavior of your Marketing Links.  

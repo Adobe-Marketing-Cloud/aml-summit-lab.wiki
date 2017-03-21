@@ -17,6 +17,6 @@ In this section, we'll save Places (Points of Interest) in Adobe Mobile Services
     * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-ams-poi.jpg)
 
 ## Next Steps
->NEXT: [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)
+>NEXT: [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Create-an-in-app-message)
 
 >PREVIOUS: [Add-custom-tracking-of-States,-Actions,-and-Locations](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.)

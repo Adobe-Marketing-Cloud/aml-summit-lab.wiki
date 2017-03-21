@@ -9,9 +9,9 @@
 
 1. [Track lifecycle metrics in your app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.) (5 mins) - After installing the SDK in your app, add a couple lines of code to enable default Lifecycle metrics and dimension tracking. This includes such metrics as Launches, First Launches and Upgrades and dimensions like Device Name, App Version and Carrier.
 
-2. [Track custom data in your app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.) (10 mins) - Add additional track calls to the app to measure your own custom metrics and dimensions.
+2. [Track custom and location data in your app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.) (10 mins) - Add additional track calls to the app to measure your own custom metrics and dimensions. Add track location calls to the app to leverage location data for use in messaging.
 
-3. [Track location data in your app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Add-custom-tracking-of-States,-Actions,-and-Locations.) (10 mins) - Location is a powerful tool for providing real-time engagement as well as powerful reporting. Add track location calls to the app and create geofences (Points of Interest) through the Mobile Services UI.
+3. [Configure Places](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Configure-Places-for-your-app.) (10 mins) - Location is a great for providing real-time engagement. Create Places (Points of Interest) through the Mobile Services UI.
 
 ### Use tracked data to set up In-App Messaging automation
 

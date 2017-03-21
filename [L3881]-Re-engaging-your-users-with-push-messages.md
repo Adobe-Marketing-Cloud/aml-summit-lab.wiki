@@ -20,6 +20,7 @@ In this exercise, you will:
 
 * For this demo, please upload the cert as follows:
   * Right click and click "Save Link As.." on the link: [CERT](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/raw/wiki-images/other-files/no-password-Certificates.p12)
+   * Click "OK" when prompted for password. There is no password required.
    * Save the "no-password-Certificates.p12" file on your desktop.   
    * Go back to the UI and drag the certificate file you just downloaded to the Private Key section.
    * Click Save and after it is done saving, you should see this confirmation: 

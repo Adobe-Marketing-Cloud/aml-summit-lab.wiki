@@ -4,7 +4,7 @@
 Learn how to optimize your users' experience between your mobile website and your app by using Universal Links.  
 
 ## Pre-requisites
-In order to configure and test Universal Links in Adobe Mobile Services, you need to have access to a paid Apple Developer account.  Due to this limitations, we are forced to limit the scope of this lab.  We will show how to create Universal Links in the Adobe Mobile Services UI, and speak at a high-level to the setup required for using Universal Links in your app.  
+In order to configure and test Universal Links in Adobe Mobile Services, you need to have access to a paid Apple Developer account.  Due to this limitation, we are forced to shrink the scope of this lab exercise.  We will show how to create Universal Links in the Adobe Mobile Services UI, and speak at a high-level to the setup required for using Universal Links in your app.  
 
 ## Why use Universal Links?
 Universal Links can provide many useful benefits (list provided by [documentation](https://developer.apple.com/library/content/documentation/General/Conceptual/AppSearch/UniversalLinks.html) from Apple's website):

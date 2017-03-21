@@ -14,7 +14,7 @@ In this section, we'll save Places (Points of Interest) in Adobe Mobile Services
 
 4. Click "Save" to finish saving the Places.
     * This will now dynamically update all apps with these Places and we can use them for reporting and messages.
-    * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-ams-poi.jpg)
+    * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/venetian-places.png)
 
 ## Next Steps
 >NEXT: [Send in-app messages.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Create-an-in-app-message)

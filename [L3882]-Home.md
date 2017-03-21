@@ -4,6 +4,12 @@
 
 Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Getting-Started) page for instructions on setting up your environment to complete the lab exercises.
 
+## Quick Links
+
+Some of the features we will learn about today don't demo very well on an iOS Simulator.  Check out the [Quick Links](http://bit.ly/2mt3M5X) page from your mobile device to see these links in action.  
+
+    http://bit.ly/2mt3M5X
+
 ## Adobe Summit Lab Exercises
 
 ### Drive users to the app store and track post-install activity  
@@ -54,10 +60,6 @@ Please visit the [Getting Started](https://github.com/Adobe-Marketing-Cloud/aml-
 2. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK).  
     * _Estimated time to complete: 5 minutes_  
 
-## Quick Links
 
-Some of the features we will learn about today don't demo very well on an iOS Simulator.  Check out the [Quick Links](http://bit.ly/2mt3M5X) page from your mobile device to see these links in action.  
-
-    http://bit.ly/2mt3M5X
 
 

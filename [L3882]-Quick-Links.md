@@ -24,7 +24,8 @@ This section illustrates how you can make small modifications to your URL to cha
 Try clicking on these links from your iOS or Android device.  The first two links take you to Bea[rd]cons, and the last link takes you to the Lightroom app in the app store.  
 
 ### Deep Link
-Here is a sample
+Here is a sample deep link that will open the Bea[rd]cons app and select a perfectly acceptable beard:
+
 https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d1900156448d1273ff90c8
 
 ### Custom Interstitial

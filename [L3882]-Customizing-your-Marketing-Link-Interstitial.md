@@ -52,7 +52,7 @@ The default interstitial is a little bit bland. We can customize it to add a lit
 
 4. This time. We will use the file you downloaded. Drag and drop the file from your desktop to the drop-zone in the modal. The custom interstitial should now appear in the preview window.
 
-    ![Custom](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/custom-file.png?raw=true)
+    ![Custom](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CustomInter/custom-inst.png?raw=true)
 
 5. Click the tablet button in the top right corner to see how the custom interstitial adapts to the provided screen.
 

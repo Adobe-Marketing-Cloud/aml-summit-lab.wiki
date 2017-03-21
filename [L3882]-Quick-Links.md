@@ -23,6 +23,9 @@ This section illustrates how you can make small modifications to your URL to cha
 
 Try clicking on these links from your iOS or Android device.  The first two links take you to Bea[rd]cons, and the last link takes you to the Lightroom app in the app store.  
 
+### Deep Link
+Here is a sample
+https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d1900156448d1273ff90c8
 
 ### Custom Interstitial
 These links show how you can customize the interstitial that appear when using Marketing Links:

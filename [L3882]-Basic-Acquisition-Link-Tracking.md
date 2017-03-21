@@ -1,4 +1,4 @@
-# Basic Acquisition Link Tracking
+# Set up tracking for marketing links
 
 ## Objective
 In this exercise, we will learn about the minimum SDK requirements to enable acquisition link tracking.  We will then demonstrate an app install using the click-through of an acquisition link, and show the resulting data.

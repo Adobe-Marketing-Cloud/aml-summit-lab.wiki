@@ -13,5 +13,7 @@ For your app, since we haven't sent a Push Message, this report will not be avai
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-report-breakdown.png)
 
-## Next steps
-On to [Messaging Reporting.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Messaging-Reporting)
+## Next Steps
+> NEXT: [Custom Reporting]()
+
+> PREVIOUS: [Messaging Reporting.](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Messaging-Reporting)

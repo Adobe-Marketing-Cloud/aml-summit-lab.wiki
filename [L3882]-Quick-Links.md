@@ -28,11 +28,10 @@ These links show how you can customize the interstitial that appear when using M
     * https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d187ee56448d1273ff9077
 
 ### Universal Link for Bea[rd]cons 
-This is a link that will attempt to open Bea[rd]cons and select a specific beard.  It supports both iOS and Android.  When you click this link...
+This is a link that will attempt to open Bea[rd]cons and select a specific beard.  It supports only the iOS version of the app.  When you click this link...
 
 * If you have Bea[rd]cons installed, the app will be launched and select the best beard for you.  
 
-* If you do not have Bea[rd]cons installed, you will be taken to the Bea[rd]cons page on your appropriate app store for your device.
-  * Note - try installing the app, then clicking on the same link.  
+* If you do not have Bea[rd]cons installed, you will be taken to the Bea[rd]cons page in the App Store.  Upon opening the app for the first time, the best beard will be selected for you.
 
 https://530cc03d53dedff85100002f.c00.adobe.com/addItem?ITEM_NAME=Steve&a.deeplink.id=58472a081f7d04dafcf4ae8f&ctxa.launch.campaign.trackingcode=7lyxh92j

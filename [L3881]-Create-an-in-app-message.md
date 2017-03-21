@@ -15,4 +15,4 @@ In this section, we'll see how to create an in app message in Adobe Mobile Servi
 ## Next
 > NEXT: [Configure in app message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)
 
-> PREVIOUS:
+> PREVIOUS: [Configure Places](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Configure-Places-for-your-app.)

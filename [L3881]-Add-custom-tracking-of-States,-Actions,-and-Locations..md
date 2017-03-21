@@ -46,7 +46,7 @@ It should look like this:
 }
 ```
 
-4. Add tracking to report the tip amount by a user (~line 51)
+4. Add tracking to report the tip amount by a user
      * The trackAction method will record what the user tip amount.
      * Go to line #52.
      * Delete the "//" 

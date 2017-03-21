@@ -4,7 +4,7 @@
 This section illustrates how you can make small modifications to your URL to change the behavior of your Marketing Links.  
   
   * Link 1 - This link has information to direct your users to the App Store (for iOS devices) or the Google Play store (for Android devices).  If neither store is appropriate on the device where the link is clicked, your user will be directed to the App Store, which is set as the default store in this link.  
-    * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?&a_g_id=com.omniture.beardcons&a_i_id=835196493&a_dd=i  
+    * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?&a_g_id=com.omniture.Beardcons&a_i_id=835196493&a_dd=i  
 
   * Link 2 - For this link, we have modified the default store.  Instead of going to the App Store, this link will direct your users to the Google Play store if the appropriate platform store is not detected.  
     * change `a_dd=i` to `a_dd=g`

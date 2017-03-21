@@ -10,7 +10,7 @@ Some of the features we will learn about today don't demo very well on an iOS Si
 
     http://bit.ly/2mt3M5X
 
-## Adobe Summit Lab Exercises
+## Lab Exercises
 
 ### Drive users to the app store and track post-install activity  
 

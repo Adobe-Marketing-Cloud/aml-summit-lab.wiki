@@ -10,7 +10,7 @@ For the purposes of this demo, the app installed on the demo device has the foll
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/app-delegate.jpg)
 
 * Register for remote notifications.
-  * Go to line #37 and delete "/*"
+  * Go to line #39 and delete "/*"
   * Go to line #47 and delete "*/"
 
 ``` Objective-c

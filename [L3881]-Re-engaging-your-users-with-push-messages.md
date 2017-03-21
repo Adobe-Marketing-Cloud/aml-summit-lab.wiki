@@ -19,7 +19,7 @@ In this exercise, you will:
 * Based on which App Store your app is in, you need to upload the certificates or API keys for each App Store to allow Mobile Services to send push messages to your app on your behalf. 
 
 * For this demo, please upload the cert as follows:
-  * Download the cert <INSERT-CERT-LINK-HERE>
+  * Download the cert from [here](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/other-files/no-password-Certificates.p12)
    * Drag it to the Private Key section.
    * Click Save and after it is done saving, you should see this confirmation: 
 

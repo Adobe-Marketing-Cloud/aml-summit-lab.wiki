@@ -1,16 +1,5 @@
 ## Overview
-In this section, we'll create and configure an in app message to target all the users of our App who choose $0 as the tip amount.
-
-## Setup
-
-1. Click on "Messaging" menu item and then click "Manage Messages"
-    * ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/msging-manage.jpg)
-
-2. Click on the "Create Message" button on top right.
-    * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/create-message.jpg" width="400" />
-
-3. Click on the "Create In-App" button.
-    * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/createMsg.jpg" width="400" />
+In this section, we'll configure in app message to target users who select "$0" as the tip amount.
 
 ## Implementation Steps
 We are now going to customize an In-App message to target users' based on their actions. An In-App Message has three parts:

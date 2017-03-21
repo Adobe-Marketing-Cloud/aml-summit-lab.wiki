@@ -15,7 +15,16 @@ This section illustrates how you can make small modifications to your URL to cha
     * change `a_i_id=835196493` to `a_i_id=878783582`
     * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?&a_g_id=com.adobe.lrmobile&a_i_id=878783582&a_dd=g  
 
-Try clicking on these links from your iOS or Android device.  Notice that if you're on iOS, all 3 links take you to the Bea[rd]cons app in the App Store.  If you're on an Android device, the first two links take you to Bea[rd]cons, and the last link takes you to the Lightroom app in the Google Play store.  
+Try clicking on these links from your iOS or Android device.  The first two links take you to Bea[rd]cons, and the last link takes you to the Lightroom app in the app store.  
+
+
+### Custom Interstitial
+These links show how you can customize the interstitial that appear when using Marketing Links:
+
+* Link using the default interstitial template:
+    * https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d1868956448d1273ff906c
+* Link using a custom html template:
+    * https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d187ee56448d1273ff9077
 
 ### Universal Link for Bea[rd]cons 
 This is a link that will attempt to open Bea[rd]cons and select a specific beard.  It supports both iOS and Android.  When you click this link...

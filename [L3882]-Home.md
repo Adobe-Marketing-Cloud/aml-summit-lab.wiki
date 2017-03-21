@@ -47,17 +47,17 @@ Some of the features we will learn about today don't demo very well on an iOS Si
 
 ### Intelligently track & route users to your app, the app store, or the web depending on context  
 
-1. ^[Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial).  
+1. ^[Customize your Marketing Link Interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial) - Having a relevant interstitial can play a key role in getting your customers to take your desired action.  Customizing your interstitial is a great way to ensure that what your customer sees is topical and timely.
     * _Estimated time to complete: 10 minutes_  
 
-2. *[Introduction to Universal Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Introduction-to-Universal-Links).  
+2. *[Introduction to Universal Links](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Introduction-to-Universal-Links) - The best experience for a user is to blur the line between app and mobile web.  With Universal links, you can create links that are handled seamlessly by both.
     * _Estimated time to complete: 15 minutes_
 
 ### Further Reading
 1. [Tracking Cross-App Promotions](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Cross-App-Promotions) - Setting up and tracking cross-app promotions can be vital to marketers looking to understand how to best leverage marketing effort. Adobe provides simple in-app methods to seamlessly drive and track cross-app promotions.  
     * _Estimated time to complete: 10 minutes_  
 
-2. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK).  
+2. [Tracking Apple Search Ads in the Adobe SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Tracking-Apple-Search-Ads-in-the-Adobe-SDK) - Measure the effectiveness of your paid Acquisition ads in Adobe Mobile Services.  Learn how to enable a built-in SDK integration with Apple's Search Ads.
     * _Estimated time to complete: 5 minutes_  
 
 

@@ -19,13 +19,36 @@ In this exercise, you will:
 * Based on which App Store your app is in, you need to upload the certificates or API keys for each App Store to allow Mobile Services to send push messages to your app on your behalf. 
 
 * For this demo, please upload the cert as follows:
-  * Right click and click "Save Link As.." on the link: [CERT](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/raw/wiki-images/other-files/no-password-Certificates.p12)
+   * Right click and click "Save Link As.." on the link: [CERT](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/raw/wiki-images/other-files/no-password-Certificates.p12)
+   
    * Click "OK" when prompted for password. There is no password required.
+   
+   ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/cert-password.jpg)
+   
    * Save the "no-password-Certificates.p12" file on your desktop.   
-   * Go back to the UI and drag the certificate file you just downloaded to the Private Key section.
-   * Click Save and after it is done saving, you should see this confirmation: 
-
-![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/uploadCert-apple.png)
+   
+   * Go back to the UI to "Push Services" section under "Manage App Setttings".
+   
+   ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-cert-empty-form.jpg)
+   
+   * Drag the certificate file you just downloaded to the Private Key section.    
+   
+   ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-cert-drag-drop.jpg)
+   
+   * Click the "Save" button right below the form and you should see the following:
+   
+   ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-cert-save-post-drag.jpg)
+   
+   * And then,
+   
+   ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-cert-post-save.jpg)
+   
+   * Finally, click "Save" on the top.
+   
+   ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-cert-final-save.jpg)
+   
+   * If everything goes well, you should see a note at the bottom that says
+   `Development (Sandbox) Apple Push Notification service is configured.`
 
 * You can do the same for google API key as well, but we will not be using that in this demo.
 

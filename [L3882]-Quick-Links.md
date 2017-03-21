@@ -10,9 +10,10 @@ This section illustrates how you can make small modifications to your URL to cha
     * change `a_dd=i` to `a_dd=g`
     * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?&a_g_id=com.omniture.Beardcons&a_i_id=835196493&a_dd=g  
 
-  * Link 3 - Lastly, we will change the Android app this link points to.  Instead of taking you to Bea[rd]cons, it will now take you to the Adobe Lightroom app.  
+  * Link 3 - Lastly, we will change the apps this link points to.  Instead of taking you to Bea[rd]cons, it will now take you to the Adobe Lightroom app.  
     * change `a_g_id=com.omniture.Beardcons` to `a_g_id=com.adobe.lrmobile`
-    * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?&a_g_id=com.adobe.lrmobile&a_i_id=835196493&a_dd=g  
+    * change `a_i_id=835196493` to `a_i_id=878783582`
+    * https://c00.adobe.com/v3/799752ef587558a90ba136ab1766b226f0fd535a35124c3def885dc560ab931e/start?&a_g_id=com.adobe.lrmobile&a_i_id=878783582&a_dd=g  
 
 Try clicking on these links from your iOS or Android device.  Notice that if you're on iOS, all 3 links take you to the Bea[rd]cons app in the App Store.  If you're on an Android device, the first two links take you to Bea[rd]cons, and the last link takes you to the Lightroom app in the Google Play store.  
 

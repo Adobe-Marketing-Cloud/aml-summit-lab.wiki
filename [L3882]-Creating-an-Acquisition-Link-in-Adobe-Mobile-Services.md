@@ -3,7 +3,10 @@
 ## Objective
 In this exercise, we will use the Adobe Mobile Services UI to set up your app for acquisition link tracking. We will then show the process for creating a really simple Marketing Link.
 
-This link will show the simplest form of Acquisition. Clicking the link on a mobile device will open the correct app store and allow the user to download the app.
+This link will show the simplest form of Acquisition. Our simple Marketing Link will do two things:
+
+1. Direct users to the correct app store for the device they are using and
+2. Fingerprint the user’s device so we can correctly determine where the install came from.
 
 The link can be used in print campaigns, email campaigns, search ads, or from websites like the following:
 
@@ -28,7 +31,8 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
 4. Now let's add a Google Play App. Again, use the **Search by Name** field to search for an app and click the **Add** button.
 
-5. Finally, hit the **Save** button at the top of the screen and you are ready to build a Marketing Link.
+5. Finally, hit the **Save** button at the top of the screen. Saving our app settings will change the configuration of the app. Normally, a developer would download the new configuration file from the site and put that file into their project. For simplicity, we will skip that step here.
+
 
 ## Implementation steps
 
@@ -40,9 +44,9 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
     ![Link Builder](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new%20marketing%20link.png)
 
-3. Fill out the **Marketing Link Name** and generate a **Tracking Code**.
+3. Fill out the **Marketing Link Name**. Let's call it _Simple Link_ so we can distinguish our links later. Now generate a **Tracking Code**.
 
-4. Let's create some context data by pressing the **Add Tracking Context Data**. This is extra information that can be added to your Analytics data using processing rules. You can select from a list of commonly used keys, or create your own.
+4. Let's create some context data by pressing the **Add Tracking Context Data**. This is extra information that can be added to your Analytics data using processing rules. You can select from a list of commonly used keys, or create your own. For our example, we'll set the **source** to be _website_.
 
 5. Next, let's create our **Fallback URL**. This is the URL that users are directed to when a destination cannot be matched. Click the **New Web Link** button. Now enter a **Title** and a **Web Link** and hit **Save**.
 
@@ -78,12 +82,12 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
 
 ## Run It
-You can now see your link in action. Click the **Copy** button next to your new link. Now:
-
-* Open a TextEdit window and paste the URL there. We will be using the link in the next exercise.
-* Open a new tab in your browser and paste in the URL. Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
+You can now see your link in action. Click the **Copy** button next to your new link. Now, open a new tab in your browser and paste in the URL. Since you are not on an iOS or Android device, the link will take you to the **Fallback Url** you specified earlier.
 
 If you have a QR reader or Chrome browser installed on your phone, you can scan the QR code. You should be taken to the App Store on your device. If you've configured everything correctly, Android phones will direct to the Google Play store and and iOS phones will link to the Apple App Store.
+
+If you 
+
 
 Armed with your new link, you can start using it in your marketing. Here, we added the link and QR code to the sample website from the beginning of the exercise:
 ![Sample w/ Link](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/CreateLink/sample.with.link.png?raw=true)

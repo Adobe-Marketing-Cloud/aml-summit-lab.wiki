@@ -3,9 +3,10 @@ In this section, we'll configure in app message to target users who select "$0" 
 
 ## Implementation Steps
 We are now going to customize an In-App message to target users' based on their actions. An In-App Message has three parts:
-    * Audience: Who will see the message
-    * Experience: What they will see
-    * Schedule: When the message will be available to be viewed
+
+* Audience: Who will see the message
+* Experience: What they will see
+* Schedule: When the message will be available to be viewed
 
 ### Audience
 

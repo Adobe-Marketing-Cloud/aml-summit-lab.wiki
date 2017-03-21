@@ -23,12 +23,11 @@
 
 1. [Configure Push Messaging for your app](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Re-engaging-your-users-with-push-messages) (15 mins) - Providing Mobile Services with your push information allows Adobe to send Push Messages on your behalf. Updating your app to allow push notifications and track users that click-through allows you to see how effective your push message was.
 
-2. [Create and send a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message) (10 mins) - Use AMS to send push messages to specific users.
+2. [Create and send a push message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Creating-a-push-message) (10 mins) - Use Mobile Services to test and send push messages to specific groups of users.
 
-3. [Customize the experience Use the payload options to customize the message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages) (10 mins) - Use AMS to send push messages with custom payload.
+3. [Customize the experience by using the Push Message payload](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages) (10 mins) - Use Mobile Services to send push messages with custom payload that allows you to customize the app experience for the user.
 
 ### Analyze message performance
-1. Use out of the box reports 
-2. Customize reports in Mobile Services
+1. [Use out of the box Message Reports](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use Mobile Services to see reports on how effective messages are for push and in-app messages.
 
-1. [Reporting Data for Messages](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use AMS to see reports on how effective messages are for push and in-app messages.
+2. [Customize Reports in Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use Mobile Services to see customize out of the box reports to answer your specific questions.

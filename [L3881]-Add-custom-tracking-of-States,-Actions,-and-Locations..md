@@ -66,6 +66,6 @@ It should look like this:
 
 ```
 ## Next Steps
-> NEXT: [Configure Places in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Configure-Places-for-your-app.)
+> NEXT: [Configure Places in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Configure-Places-for-your-app.)
 
 > PREVIOUS: [Enable the collection of Lifecycle data](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Enable-the-collection-of-Lifecycle-data-in-the-Application-Delegate.) 

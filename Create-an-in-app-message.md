@@ -13,6 +13,6 @@ In this section, we'll see how to create an in app message in Adobe Mobile Servi
     * <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/createMsg.jpg" width="400" />
 
 ## Next
-> NEXT:
+> NEXT: [Configure in app message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Sending-In-App-Messages-based-on-User-Actions)
 
 > PREVIOUS:

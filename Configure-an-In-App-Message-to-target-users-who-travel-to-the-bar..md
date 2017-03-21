@@ -2,8 +2,7 @@
 In this section, we'll create an in app message to target users based on their location. Specifically, we'll send the in app message to the users who are going to the bar. Please note, the underlying assumption is that your app already has the permission to use location services and you are just passing them on to AMS for track calls.
 
 ## Setup
-* Click on the Create Message button.
-* Click on the Create In-App button.
+* [Create a new in app message](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Create-an-in-app-message)
 
 ## Implementation Steps
 * Under the AUDIENCE tab:

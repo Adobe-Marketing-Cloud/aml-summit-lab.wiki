@@ -23,6 +23,7 @@ These links show how you can customize the interstitial that appear when using M
 
 * Link using the default interstitial template:
     * https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d1868956448d1273ff906c
+
 * Link using a custom html template:
     * https://c00.adobe.com/v3/3aa746c84012851099bd46ab6921038ac510d161e1dbf83342a37c89c0aecc7c/start?a_dl=58d187ee56448d1273ff9077
 

@@ -28,6 +28,6 @@
 3. [Customize the experience by using the Push Message payload](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3881%5D-Customize-Push-Messages) (10 mins) - Use Mobile Services to send push messages with custom payload that allows you to customize the app experience for the user.
 
 ### Analyze message performance
-1. [Use out of the box Message Reports](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use Mobile Services to see reports on how effective messages are for push and in-app messages.
+1. [Use out of the box Message Reports](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Messaging-Reporting) (5 mins) - Use Mobile Services to see reports on how effective messages are for push and in-app messages.
 
 2. [Customize Reports in Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/Push-Reporting) (5 mins) - Use Mobile Services to see customize out of the box reports to answer your specific questions.

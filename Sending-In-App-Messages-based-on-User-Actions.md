@@ -20,7 +20,7 @@ We are now going to customize an In-App message to target users' based on their 
 
 ### Audience
 
-5. Customize the Audience for the message based on the settings below. We are going to add two Triggers, one based on when an action is sent in for "SetTipAmount" and another when a custom data key of "tipAmount" is sent with a value of "0".
+4. Customize the Audience for the message based on the settings below. We are going to add two Triggers, one based on when an action is sent in for "SetTipAmount" and another when a custom data key of "tipAmount" is sent with a value of "0".
 
 ```
 View: Always

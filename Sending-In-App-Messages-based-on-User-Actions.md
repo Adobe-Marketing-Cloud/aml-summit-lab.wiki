@@ -10,43 +10,40 @@ We are now going to customize an In-App message to target users' based on their 
 
 ### Audience
 
-4. Customize the Audience for the message based on the settings below. We are going to add two Triggers, one based on when an action is sent in for "SetTipAmount" and another when a custom data key of "tipAmount" is sent with a value of "0".
+1. Customize the Audience for the message based on the settings below. We are going to add two Triggers, one based on when an action is sent in for "SetTipAmount" and another when a custom data key of "tipAmount" is sent with a value of "0".
 
-```
-View: Always
-Trigger: 
-     Action equals "SetTipAmount"
-     "tipAmount" equals "$0"
-```
+ * Set Trigger for action "SetTipAmount"
+   * First Dropdown: Type or Select "Action"
+    * Second Dropdown: "equals" under TEXT
+    * Third Dropdown: Type "SetTipAmount"
+ * Set Trigger for tipAmount
+   * First Dropdown: Type "tipAmount"
+    * Second Dropdown: "equals" under TEXT
+    * Third Dropdown: "$0"
 
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-NoTip-aud.jpg" width="600" />
 
 ### Experience
 
-5. Customize the Experience for the message based on the settings below by clicking on the "Experience" tab.
+2. Customize the Experience for the message based on the settings below by clicking on the "Experience" tab.
 
-```
-Name: "Y U No Tip In App Message"
-Message Type: Fullscreen (first option, should say "Fullscreen" below it when selected)
-Display
-    Image URL: "http://www.cfgfactory.com/images/i/52c00fe6b35d0_Y-U-NO-GUY.png"
-Text
-    Header: "Y U NO TIP"
-    Content: "Y U NO TIP"
-Buttons
-    Click-Through Button: "Not tipping, proud of it!"
-    Destination: Select "Custom Link" from the dropdown.
-    Custom Link: "http://bfy.tw/4Y83"
-    Cancel Button: "Sorry, let me try again...."
-```
+ * Set Name: "Y U No Tip In App Message"
+ * Set Message Type: Fullscreen (first option, should say "Fullscreen" below it when selected)
+ * Set Image URL: "http://www.cfgfactory.com/images/i/52c00fe6b35d0_Y-U-NO-GUY.png"
+ * Set Header: "Y U NO TIP"
+ * Set Content: "Y U NO TIP"
+ * Set Click-Through Button: "Not tipping, proud of it!"
+ * Set Destination: Select "Custom Link" from the dropdown.
+ * Set Custom Link: "http://bfy.tw/4Y83"
+ * Set Cancel Button: "Sorry, let me try again...."
 
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/inapp-ams-experience.jpg" width="600" />
 
 ### Schedule
 
-6. If you click on the Schedule tab, you can see that the message will always display. We are going to leave these as is for the lab.
+3. If you click on the Schedule tab, you can see that the message will always display. We are going to leave these as is for the lab.
 
-7. Click the "Save & Activate" button on top right. This will dynamically send the message to all apps.
+4. Click the "Save & Activate" button on top right. This will dynamically send the message to all apps.
 
 
 ## Next Steps

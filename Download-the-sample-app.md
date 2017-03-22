@@ -34,6 +34,8 @@ Please log in to [Adobe Mobile Services](https://mobilemarketing.adobe.com/) wit
      <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/Proj/proj-folder.jpg" />
      * Click "Open" if prompted to trust the project.
 
+4. Show Line Numbers: Xcode -> Preferences -> Text Editing -> Line Numbers
+
 ### Run the Sample App in the Simulator
 
 1. Change the Simulator type to iPhone 7 

@@ -23,7 +23,7 @@ In this exercise, you will:
    
    * Click the Download button to download the "Certificates.p12" file.
    
-   * If "OK" when prompted for password. There is no password required.
+   * If prompted for password, click "OK". There is no password required.
    
    ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/cert-password.jpg)
    

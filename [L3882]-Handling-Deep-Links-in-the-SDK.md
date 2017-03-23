@@ -84,4 +84,4 @@ If you have not created a deep link in the Mobile Services UI, enter in the foll
 11. Enjoy your complimentary trips to and from the _**Secret Lounge**_!
 
 ## Next steps
-Want to deep link for customers who haven't even installed your app yet?  Check out the lab exercise on [Deferred Deep Linking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Deferred-Deep-Linking).
+Learn how to [Customize your Marketing Link interstitial](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Customizing-your-Marketing-Link-Interstitial).

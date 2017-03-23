@@ -40,7 +40,7 @@ These links show how you can customize the interstitial that appear when using M
 ### Universal Link for Bea[rd]cons 
 This is a link that will attempt to open Bea[rd]cons and select a specific beard.  It supports only the iOS version of the app.  When you click this link...
 
-* If you have Bea[rd]cons installed, the app will be launched and select the best beard for you.  
+* If you have Bea[rd]cons installed, the app will be launched.  
 
 * If you do not have Bea[rd]cons installed, you will be taken to the Bea[rd]cons page in the App Store.  Upon opening the app for the first time, the best beard will be selected for you.
 

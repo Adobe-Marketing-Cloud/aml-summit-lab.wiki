@@ -72,10 +72,11 @@ Copy the following code into the `prepareForSegue:sender:` method:
 
 8. Go back to the home screen and open Safari on the Simulator
 
-9. If you completed the [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) lab exercise, you can paste the resulting URL to trigger the deep link.  Alternatively, enter in the following URL and navigate to it:
+9. If you completed the [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) lab exercise, you can paste the resulting URL to trigger the deep link.  
+
+If you have not created a deep link in the Mobile Services UI, enter in the following URL and navigate to it:
 
         com.adobe.summitlab://secretOffer
-<img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/HandlingDeepLinksInTheSDK/safariSecretOffer.png" width="400" />
 
 10. Allow iOS to open the page in SummitMobileLab app by hitting the _Open_ button
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/HandlingDeepLinksInTheSDK/safariOpenApp.png" width="300" />

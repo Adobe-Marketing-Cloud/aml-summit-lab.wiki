@@ -78,7 +78,7 @@ If you have not created a deep link in the Mobile Services UI, enter in the foll
 
         com.adobe.summitlab://secretOffer
 
-10. Allow iOS to open the page in SummitMobileLab app by hitting the _Open_ button
+10. Depending on which method you used in step 9, you may see an interstitial in the web.  If you do, click the button to open the app.  You will get a message in Safari asking you if you want to open the page in SummitMobileLab.  Hit the _Open_ button.
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/HandlingDeepLinksInTheSDK/safariOpenApp.png" width="300" />
 
 11. Enjoy your complimentary trips to and from the _**Secret Lounge**_!

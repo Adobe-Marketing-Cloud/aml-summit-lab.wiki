@@ -50,7 +50,7 @@ Now we are going to show how you can replace the _search_ value directly in the 
 
 5. In the popup, enter _search_ for the **Key** and what ever you'd like in the **Value** field:
 
-    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TokenReplace/ContextModal.png?raw=true)
+    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TokenReplace/ContextModal.png)
 
 6. **Save** and then click **Next** at the bottom of the form.
 

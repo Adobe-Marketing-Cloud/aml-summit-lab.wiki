@@ -30,7 +30,7 @@ One of the easiest way to illustrate how this works is to use a simple _Web Link
 
   Here is what our completed form looks like:
 
-    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TokenReplace/LinkDest.png?raw=true)
+    ![LinkDest](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/TokenReplace/LinkDest.png)
 
 5. Save!
 

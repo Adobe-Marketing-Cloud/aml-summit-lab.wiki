@@ -94,5 +94,3 @@ Armed with your new link, you can start using it in your marketing. Here, we add
 
 ## Next steps
 Learn how to configure your app to do acquisition tracking in the [Basic Acquisition Link Tracking](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Basic-Acquisition-Link-Tracking) lab exercise.  
-  
-For more information about building Marketing Links manually, checkout out [this lab exercise](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Manually-Creating-Marketing-Links).

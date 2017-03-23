@@ -46,4 +46,4 @@ To speed things up in the lab, we have already done most of the steps required t
 Read more about Mobile App Acquisition [in the iOS SDK documentation](https://marketing.adobe.com/resources/help/en_US/mobile/ios/acquisition.html).
 
 ## Next steps
-Alternatively, learn how to leverage the acquisition data you've collected to make business decisions in your app in the [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) exercise.
+Learn how to leverage the acquisition data you've collected to make business decisions in your app in the [Accessing Acquisition Data in your App](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Accessing-Acquisition-Data-in-your-App) exercise.

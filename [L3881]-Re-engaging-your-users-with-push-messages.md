@@ -19,7 +19,7 @@ In this exercise, you will:
 * Based on which App Store your app is in, you need to upload the certificates or API keys for each App Store to allow Mobile Services to send push messages to your app on your behalf. 
 
 * For this demo, please upload the cert as follows:
-   * Click on the link: [CERT](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/other-files/Certificates.p12)
+   * Click on the link to learn how to generate an apple certificate: [LINK](https://quickblox.com/developers/How_to_create_APNS_certificates)
    
    * Click the Download button to download the "Certificates.p12" file.
    

@@ -11,7 +11,7 @@ ps: Please note that your message might be competing with a lot of other push me
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-msg-test.jpg)
 
-* Copy and paste this Device Token when prompted: **7a5ebaca2e1d25727c687bbcdc57313461e6606fb03f2ec0976b0ce6fe0355d2**
+* Copy and paste this Device Token of the app installed on your device, when prompted.
 
 ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/push-msg-post-test.jpg)
 

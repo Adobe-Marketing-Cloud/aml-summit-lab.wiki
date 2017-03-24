@@ -33,7 +33,7 @@ Some of the features we will learn about today don't demo very well on an iOS Si
 
 ### Route users to app functionality and content
 
-1. *[Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - Just like the web, your users are looking for relevant content and functionality. Routing them to the exact spot in the app they want to be saves them time, churn, and effort. With deep links - you can do just that and track it all to know which deep links are giving you the most bang for the buck.  
+1. [Creating Deep Links in Adobe Mobile Services](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Creating-Deep-Links-in-Adobe-Mobile-Services) - Just like the web, your users are looking for relevant content and functionality. Routing them to the exact spot in the app they want to be saves them time, churn, and effort. With deep links - you can do just that and track it all to know which deep links are giving you the most bang for the buck.  
     * _Estimated time to complete: 10 minutes_  
 
 2. [Handling Deep Links in the SDK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/wiki/%5BL3882%5D-Handling-Deep-Links-in-the-SDK) - Once your app is configured for deep linking, the Adobe SDK needs a little more information before it can start tracking context around deep links.  

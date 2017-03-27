@@ -30,7 +30,7 @@ For this exercise, you need to have completed the [Basic Acquisition Link Tracki
 
         NSDictionary *contextData = @{
             @"trip.destination":_user.trip.destination.name,
-            @"acquisitionCampaign":[[AppDelegate acquisitionData] objectForKey:@"a.referrer.campaign.name"]
+            @"acquisitionCampaign":[[AppDelegate acquisitionData] objectForKey:@"a.referrer.campaign.name"] ?: @""
         };
         [ADBMobile trackState:@"Tip Driver" data:contextData];  
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/AccessingAcquisitionDataInApp/acqContextData.png" width="800" />

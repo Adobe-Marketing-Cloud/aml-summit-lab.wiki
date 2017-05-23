@@ -1,5 +1,5 @@
 ## Download the Sample App
-1. Download the source for the sample app here: [Summit Sample App Source Code](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/archive/L3882-v1.0.zip)  
+1. Download the source for the sample app here: [Summit Sample App Source Code](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/archive/L3882-v1.1.zip)  
 
 2. Open the zip file and double-click on SummitMobileLab.xcodeproj.  This will launch Xcode and open our sample app:  
   <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/GettingStarted/xcodeproj.png" width="400" />  

@@ -21,7 +21,9 @@ In this exercise, you will:
 * For this demo, please upload the cert as follows:
    * Click on the link to the apple push certificate we've already created for the lab app: [LINK](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/other-files/Certificates.p12)
    
-   * Click the Download button to download the "Certificates.p12" file.
+   * Right click the Download button and click "Save Link As" to download the "Certificates.p12" file.
+
+   ![](https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3881/UI/right-click-cert.jpg)
    
    * If prompted for password, click "OK". There is no password required.
    

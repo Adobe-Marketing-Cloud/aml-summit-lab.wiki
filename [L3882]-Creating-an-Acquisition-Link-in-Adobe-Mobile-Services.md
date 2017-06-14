@@ -23,7 +23,7 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
     ![Enabling Acquisition](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/acquisition_options.png)
 
-3. Now, before we save, let's add a couple of apps to link to. Scroll to the **Add App Store Button**. It should be just below the first section in the settings:
+3. Now, before we save, let's add a couple of apps to link to. Scroll to the **Add App Store App** link. It should be just below the first section in the settings:
 
     <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/addAppStoreApp.png" width="400" />
 

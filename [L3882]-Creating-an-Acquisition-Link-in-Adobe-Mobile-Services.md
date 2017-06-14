@@ -27,7 +27,7 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
     ![AddAppStore](https://marketing.adobe.com/resources/help/en_US/mobile/graphics/new_app.png)
 
-    Let's start by adding an iOS App Store App. From the **Search by Name** field. Search for an app. We chose to add Bea[rd]cons, but any app will do. Click the **Add** button to add the app.
+    Let's start by adding an iOS App Store App.  Paste the following App ID for Bea[rd]cons into the **Store App ID** field: `835196493`.  Click the **Add** button to save the app.
 
 4. Now let's add a Google Play App. Again, use the **Search by Name** field to search for an app and click the **Add** button.
 

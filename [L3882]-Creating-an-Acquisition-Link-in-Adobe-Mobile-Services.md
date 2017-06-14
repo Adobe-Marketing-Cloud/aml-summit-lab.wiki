@@ -27,13 +27,16 @@ The link can be used in print campaigns, email campaigns, search ads, or from we
 
     <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/addAppStoreApp.png" width="400" />
 
+
 4. Let's start by adding an iOS App Store App.  Paste the following App ID for Bea[rd]cons into the **Store App ID** field: `835196493`.  Click the **Add** button to save the app.
 
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/addAppleApp.png" width="600" />
 
+
 5. Now let's add a Google Play App.  Make sure you select `Google Play` from the **App Store** dropdown.  This time, we're going to paste the following identifier into the **Package Name** field: `com.omniture.Beardcons`.  Click the **Add** button to finish the job.
 
 <img src="https://github.com/Adobe-Marketing-Cloud/aml-summit-lab/blob/wiki-images/wiki-images/L3882/Shared/addAndroidApp.png" width="400" />
+
 
 6. Finally, hit the **Save** button at the top of the screen. Saving our app settings will change the configuration of the app. Normally, a developer would download the new configuration file from the site and put that file into their project. For simplicity, we will skip that step here.
 
